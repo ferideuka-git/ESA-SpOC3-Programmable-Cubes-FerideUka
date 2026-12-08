@@ -1,0 +1,33 @@
+{
+  "scenario": "Enterprise",
+  "experiment": "alternate_group_lns_state_target_cycle",
+  "alternate_start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\complete_target_cycle_search\\group_lns\\group_route_lns_Enterprise_seed_2026_20261204T175113_174694Z\\enterprise_seed_2026.json",
+  "preserved_global_best": 1227,
+  "alternate_start_exact_placements": 1227,
+  "occupant_cube": 318,
+  "incoming_cube": 1252,
+  "target": [
+    16,
+    27,
+    9
+  ],
+  "search": {
+    "search_kind": "interleaved_global_legal_move_beam",
+    "cooperative_depth": 2,
+    "beam_nodes_expanded": 24,
+    "accepted_states": 420,
+    "rejected_actions": 0,
+    "route_probes": 0,
+    "route_nodes_expanded": 0,
+    "best_focus_distance": 3,
+    "best_assignment_cost": 1271,
+    "best_pattern_cost": 7.75,
+    "search_complete": false
+  },
+  "proposals": 428,
+  "accepted": 428,
+  "rejected": 0,
+  "suffix": [],
+  "reported_score": 1227,
+  "status": "no_chain_found"
+}

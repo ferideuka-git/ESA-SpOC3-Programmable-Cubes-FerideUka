@@ -1,0 +1,103 @@
+{
+  "scenario": "JWST",
+  "optimization": "official predicate precheck before simulator clone",
+  "result_under_test": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261207T225012_471402Z\\jwst_scaffold_mobility_candidate.json",
+  "sampled_states": 4,
+  "sampled_action_pairs": 576,
+  "legal": 141,
+  "rejected": 435,
+  "predicate_status_matches_apply_single_update_step": true,
+  "legal_cloned_transition_matches_reference": true,
+  "inverse_moves_accepted_and_restore_positions_and_semantic_neighbor_surround_sets": 141,
+  "note": "Cache list ordering can differ after inverse, so equivalence compares each neighbor/surrounding list as a set; exact cube positions must match.",
+  "walk_seed": 20261208,
+  "walk_actions": [
+    [
+      570,
+      2
+    ],
+    [
+      251,
+      1
+    ],
+    [
+      415,
+      4
+    ],
+    [
+      97,
+      0
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      467,
+      2
+    ],
+    [
+      171,
+      1
+    ],
+    [
+      77,
+      1
+    ],
+    [
+      170,
+      2
+    ],
+    [
+      397,
+      5
+    ],
+    [
+      188,
+      5
+    ],
+    [
+      57,
+      4
+    ],
+    [
+      176,
+      5
+    ],
+    [
+      69,
+      4
+    ]
+  ],
+  "per_state": [
+    {
+      "state": "verified_final",
+      "sampled_cube_count": 24,
+      "action_pairs": 144,
+      "legal": 32,
+      "rejected": 112
+    },
+    {
+      "state": "walk_4",
+      "sampled_cube_count": 24,
+      "action_pairs": 144,
+      "legal": 55,
+      "rejected": 89
+    },
+    {
+      "state": "walk_9",
+      "sampled_cube_count": 24,
+      "action_pairs": 144,
+      "legal": 26,
+      "rejected": 118
+    },
+    {
+      "state": "walk_14",
+      "sampled_cube_count": 24,
+      "action_pairs": 144,
+      "legal": 28,
+      "rejected": 116
+    }
+  ],
+  "elapsed_seconds": 21.201211699750274
+}

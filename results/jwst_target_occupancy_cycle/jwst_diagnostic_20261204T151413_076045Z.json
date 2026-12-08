@@ -1,0 +1,42 @@
+{
+  "experiment": "JWST_wrong_type_target_occupancy_cycle",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "baseline_commands": 2592,
+  "planned_group": [
+    96,
+    488,
+    231
+  ],
+  "dependency": {
+    "blocker_cube": 96,
+    "blocker_move": 4,
+    "focus_cube": 488,
+    "focus_type": 2,
+    "focus_target": [
+      9,
+      15,
+      2
+    ],
+    "replacement_cube": 231,
+    "replacement_target": [
+      9,
+      13,
+      2
+    ]
+  },
+  "route_search": {
+    "nodes": 1,
+    "proposals": 6,
+    "accepted": 0,
+    "rejected": 6,
+    "simulator_initialization_seconds": 0.02787490002810955,
+    "path_reposition_moves": 0,
+    "reset_fallbacks": 0
+  },
+  "focus_route_found": false,
+  "focus_route": [],
+  "elapsed_search_seconds": 0.06693780003115535,
+  "status": "focus_route_not_found_with_other_cubes_fixed"
+}

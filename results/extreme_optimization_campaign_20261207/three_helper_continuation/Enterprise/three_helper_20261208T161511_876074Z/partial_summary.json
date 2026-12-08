@@ -1,0 +1,159 @@
+{
+  "algorithm": "third-helper target unlock continuation",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "baseline_placements": 1236,
+  "statistics": {
+    "starting_placements": 1236,
+    "pair_focus_cases": 6,
+    "helper_proposals": 12128,
+    "legal_helper_moves": 2379,
+    "rejected_helper_moves": 9749,
+    "unique_helper_states": 2162,
+    "helper_states_with_temporary_placement_loss": 1999,
+    "helper_states_without_placement_loss": 163,
+    "route_attempts": 40,
+    "routes_found": 0,
+    "verified_gains": 0
+  },
+  "completed_focus_cases": [
+    {
+      "prefix": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          4
+        ]
+      ],
+      "focus": 806,
+      "goal_count": 15,
+      "nearest_goals": [
+        [
+          15,
+          32,
+          9
+        ],
+        [
+          15,
+          31,
+          9
+        ],
+        [
+          15,
+          33,
+          9
+        ],
+        [
+          15,
+          30,
+          9
+        ]
+      ],
+      "helper_pool_size": 48,
+      "root_legal_focus_moves": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "depths": [
+        {
+          "depth": 1,
+          "generated": 45,
+          "retained": 10,
+          "best_score": 34
+        },
+        {
+          "depth": 2,
+          "generated": 432,
+          "retained": 10,
+          "best_score": 33
+        },
+        {
+          "depth": 3,
+          "generated": 526,
+          "retained": 10,
+          "best_score": 33
+        }
+      ],
+      "unique_helper_states": 1003
+    }
+  ],
+  "active_case": {
+    "prefix": [
+      [
+        802,
+        5
+      ],
+      [
+        750,
+        4
+      ]
+    ],
+    "focus": 832,
+    "goal_count": 18,
+    "nearest_goals": [
+      [
+        22,
+        4,
+        7
+      ],
+      [
+        20,
+        6,
+        9
+      ],
+      [
+        24,
+        4,
+        7
+      ],
+      [
+        19,
+        4,
+        7
+      ]
+    ],
+    "helper_pool_size": 48,
+    "root_legal_focus_moves": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "depths": [
+      {
+        "depth": 1,
+        "generated": 57,
+        "retained": 10,
+        "best_score": 21
+      },
+      {
+        "depth": 2,
+        "generated": 535,
+        "retained": 10,
+        "best_score": 21
+      },
+      {
+        "depth": 3,
+        "generated": 567,
+        "retained": 10,
+        "best_score": 21
+      }
+    ]
+  },
+  "checkpoint_paths": [
+    "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_continuation\\Enterprise\\three_helper_20261208T161511_876074Z\\checkpoints\\case_806_2_depth_1.json",
+    "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_continuation\\Enterprise\\three_helper_20261208T161511_876074Z\\checkpoints\\case_806_2_depth_2.json",
+    "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_continuation\\Enterprise\\three_helper_20261208T161511_876074Z\\checkpoints\\case_806_2_depth_3.json",
+    "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_continuation\\Enterprise\\three_helper_20261208T161511_876074Z\\checkpoints\\case_832_2_depth_1.json",
+    "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_continuation\\Enterprise\\three_helper_20261208T161511_876074Z\\checkpoints\\case_832_2_depth_2.json",
+    "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_continuation\\Enterprise\\three_helper_20261208T161511_876074Z\\checkpoints\\case_832_2_depth_3.json"
+  ],
+  "elapsed_seconds": 66.69649720191956,
+  "time_limit_seconds": 90.0
+}

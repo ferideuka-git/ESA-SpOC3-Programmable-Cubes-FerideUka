@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-08",
+  "cli_verification": [
+    {
+      "scenario": "ISS",
+      "result_file": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\occupied_target_chain_planner_resumable\\occupied_target_chain_ISS_seed_2026_148_verified_20261124T171921_501414Z\\iss_result.json",
+      "cube_count": 148,
+      "typed_target_count": 148,
+      "misplaced": 0,
+      "commands": 1058,
+      "command_limit": 6000,
+      "all_commands_accepted": true,
+      "saved_and_udp_positions_match_replay": true,
+      "saved_count_matches": true,
+      "saved_fitness": -0.9769864785420341,
+      "official_udp_fitness": -0.9769864785420341,
+      "fitness_matches": true,
+      "all_positions_and_types_match_target": true,
+      "verification_status": "PASS"
+    },
+    {
+      "scenario": "JWST",
+      "result_file": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_route_sweep\\JWST_548_deadline_audited\\single_cube_route_sweep_JWST_seed_2026_20261208T191504_317630Z\\jwst_seed_2026_result.json",
+      "cube_count": 643,
+      "typed_target_count": 553,
+      "misplaced": 90,
+      "commands": 26580,
+      "command_limit": 30000,
+      "all_commands_accepted": true,
+      "saved_and_udp_positions_match_replay": true,
+      "saved_count_matches": true,
+      "saved_fitness": -0.6934004444444444,
+      "official_udp_fitness": -0.6934004444444444,
+      "fitness_matches": true,
+      "all_positions_and_types_match_target": false,
+      "verification_status": "PASS"
+    },
+    {
+      "scenario": "Enterprise",
+      "result_file": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+      "cube_count": 1472,
+      "typed_target_count": 1236,
+      "misplaced": 236,
+      "commands": 4536,
+      "command_limit": 100000,
+      "all_commands_accepted": true,
+      "saved_and_udp_positions_match_replay": true,
+      "saved_count_matches": true,
+      "saved_fitness": -0.7857228169014084,
+      "official_udp_fitness": -0.7857228169014084,
+      "fitness_matches": true,
+      "all_positions_and_types_match_target": false,
+      "verification_status": "PASS"
+    }
+  ],
+  "python_syntax_files": 52,
+  "python_syntax": "PASS",
+  "pip_check": "No broken requirements found.",
+  "readme_local_links": "PASS",
+  "visualizer_html_exists": true,
+  "visualizer_screenshots": [
+    "visualizations\\final_submission_20261208\\screenshots\\enterprise_initial_target_verified_final.png",
+    "visualizations\\final_submission_20261208\\screenshots\\iss_initial_target_verified_final.png",
+    "visualizations\\final_submission_20261208\\screenshots\\jwst_initial_target_verified_final.png"
+  ],
+  "viewer_builder_help": "PASS",
+  "viewer_javascript_syntax": "PASS",
+  "viewer_mock_dom_runtime": "PASS (3 scenarios, Initial/Target/Final for each, type filter, cube ID search, pointer hover)",
+  "static_screenshots": "3 PNGs present; file signatures valid; visually inspected",
+  "interactive_html": "visualizations\\final_submission_20261208\\interactive_cube_viewer.html",
+  "native_browser_ui_test": "Not run: bundled computer-use Node kernel could not initialize (missing kernel assets); Node DOM smoke test passed"
+}

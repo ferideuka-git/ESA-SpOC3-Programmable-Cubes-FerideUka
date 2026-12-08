@@ -1,0 +1,131 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\enterprise_global_best_start.json",
+  "group": [
+    572,
+    165,
+    801,
+    620,
+    1203,
+    625,
+    950
+  ],
+  "focus_cubes": [
+    572,
+    165
+  ],
+  "baseline_exact_typed_placements": 1227,
+  "assignment_cost": 1732,
+  "goal_variants": 4,
+  "parameters": {
+    "proposal_limit": 1800,
+    "state_limit": 220,
+    "max_depth": 18,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          17,
+          29,
+          9
+        ],
+        [
+          15,
+          29,
+          9
+        ]
+      ],
+      "proposals": 1344,
+      "legal_transitions": 356,
+      "rejected_transitions": 988,
+      "expanded_states": 32,
+      "unique_states": 224,
+      "max_depth": 4,
+      "goal_tests": 32,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 356,
+      "reset_restores": 0
+    },
+    {
+      "focus_goal_positions": [
+        [
+          16,
+          30,
+          9
+        ],
+        [
+          15,
+          29,
+          9
+        ]
+      ],
+      "proposals": 1134,
+      "legal_transitions": 330,
+      "rejected_transitions": 804,
+      "expanded_states": 27,
+      "unique_states": 231,
+      "max_depth": 4,
+      "goal_tests": 27,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 330,
+      "reset_restores": 0
+    },
+    {
+      "focus_goal_positions": [
+        [
+          22,
+          30,
+          3
+        ],
+        [
+          15,
+          29,
+          9
+        ]
+      ],
+      "proposals": 1260,
+      "legal_transitions": 328,
+      "rejected_transitions": 932,
+      "expanded_states": 30,
+      "unique_states": 226,
+      "max_depth": 5,
+      "goal_tests": 30,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 328,
+      "reset_restores": 0
+    },
+    {
+      "focus_goal_positions": [
+        [
+          17,
+          29,
+          9
+        ],
+        [
+          15,
+          28,
+          9
+        ]
+      ],
+      "proposals": 1218,
+      "legal_transitions": 326,
+      "rejected_transitions": 892,
+      "expanded_states": 29,
+      "unique_states": 223,
+      "max_depth": 4,
+      "goal_tests": 29,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 326,
+      "reset_restores": 0
+    }
+  ],
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\unconstrained_helpers\\goal_first_forward_Enterprise_20261205T143548_993689Z\\enterprise_goal_first_forward.json"
+}

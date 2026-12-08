@@ -1,0 +1,5292 @@
+{
+  "algorithm": "exact one-cube-run path rewriting",
+  "route_engine": "dfs",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\three_move_segments\\JWST\\jwst_shortened_20261208T141911_145303Z.json",
+  "starting_exact_typed_placements": 544,
+  "final_exact_typed_placements": 544,
+  "exact_placement_gain": 0,
+  "source_commands": 29996,
+  "candidate_commands": 29950,
+  "commands_saved": 46,
+  "runs_eligible": 462,
+  "runs_with_shortening_lower_bound": 295,
+  "runs_searched": 295,
+  "ranked_runs_skipped": 0,
+  "successful_segment_replacements": 46,
+  "tested_segments": [
+    {
+      "rank": 0,
+      "start_command": 2571,
+      "end_command_exclusive": 2584,
+      "cube_id": 641,
+      "old_length": 13,
+      "manhattan_lower_bound": 7,
+      "expanded_states": 13,
+      "legal_transitions": 112,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.3043268001638353,
+      "result": "time_limit"
+    },
+    {
+      "rank": 1,
+      "start_command": 2007,
+      "end_command_exclusive": 2019,
+      "cube_id": 539,
+      "old_length": 12,
+      "manhattan_lower_bound": 7,
+      "expanded_states": 11,
+      "legal_transitions": 77,
+      "rejected_transitions": 24,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21052000019699335,
+      "result": "time_limit"
+    },
+    {
+      "rank": 2,
+      "start_command": 1607,
+      "end_command_exclusive": 1618,
+      "cube_id": 512,
+      "old_length": 11,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 11,
+      "legal_transitions": 55,
+      "rejected_transitions": 37,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22508480027318,
+      "result": "time_limit"
+    },
+    {
+      "rank": 3,
+      "start_command": 2019,
+      "end_command_exclusive": 2030,
+      "cube_id": 540,
+      "old_length": 11,
+      "manhattan_lower_bound": 6,
+      "expanded_states": 9,
+      "legal_transitions": 57,
+      "rejected_transitions": 23,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.221993800252676,
+      "result": "time_limit"
+    },
+    {
+      "rank": 4,
+      "start_command": 2059,
+      "end_command_exclusive": 2070,
+      "cube_id": 12,
+      "old_length": 11,
+      "manhattan_lower_bound": 5,
+      "expanded_states": 10,
+      "legal_transitions": 81,
+      "rejected_transitions": 13,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22685989970341325,
+      "result": "time_limit"
+    },
+    {
+      "rank": 5,
+      "start_command": 2549,
+      "end_command_exclusive": 2560,
+      "cube_id": 260,
+      "old_length": 11,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 6,
+      "legal_transitions": 50,
+      "rejected_transitions": 11,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21426809998229146,
+      "result": "time_limit"
+    },
+    {
+      "rank": 6,
+      "start_command": 2560,
+      "end_command_exclusive": 2571,
+      "cube_id": 400,
+      "old_length": 11,
+      "manhattan_lower_bound": 5,
+      "expanded_states": 10,
+      "legal_transitions": 61,
+      "rejected_transitions": 27,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2205384997650981,
+      "result": "time_limit"
+    },
+    {
+      "rank": 7,
+      "start_command": 29945,
+      "end_command_exclusive": 29956,
+      "cube_id": 157,
+      "old_length": 11,
+      "manhattan_lower_bound": 8,
+      "expanded_states": 22,
+      "legal_transitions": 148,
+      "rejected_transitions": 49,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22166769998148084,
+      "result": "time_limit"
+    },
+    {
+      "rank": 8,
+      "start_command": 1892,
+      "end_command_exclusive": 1902,
+      "cube_id": 148,
+      "old_length": 10,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 15,
+      "legal_transitions": 113,
+      "rejected_transitions": 29,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21381000010296702,
+      "result": "time_limit"
+    },
+    {
+      "rank": 9,
+      "start_command": 1982,
+      "end_command_exclusive": 1992,
+      "cube_id": 509,
+      "old_length": 10,
+      "manhattan_lower_bound": 5,
+      "expanded_states": 11,
+      "legal_transitions": 92,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21698620030656457,
+      "result": "time_limit"
+    },
+    {
+      "rank": 10,
+      "start_command": 1997,
+      "end_command_exclusive": 2007,
+      "cube_id": 533,
+      "old_length": 10,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 15,
+      "legal_transitions": 86,
+      "rejected_transitions": 45,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2186439000070095,
+      "result": "time_limit"
+    },
+    {
+      "rank": 11,
+      "start_command": 2437,
+      "end_command_exclusive": 2447,
+      "cube_id": 326,
+      "old_length": 10,
+      "manhattan_lower_bound": 6,
+      "expanded_states": 8,
+      "legal_transitions": 50,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2314260001294315,
+      "result": "time_limit"
+    },
+    {
+      "rank": 12,
+      "start_command": 29957,
+      "end_command_exclusive": 29967,
+      "cube_id": 459,
+      "old_length": 10,
+      "manhattan_lower_bound": 6,
+      "expanded_states": 13,
+      "legal_transitions": 103,
+      "rejected_transitions": 21,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.20982459979131818,
+      "result": "time_limit"
+    },
+    {
+      "rank": 13,
+      "start_command": 29967,
+      "end_command_exclusive": 29977,
+      "cube_id": 251,
+      "old_length": 10,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 9,
+      "legal_transitions": 71,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.23874410009011626,
+      "result": "time_limit"
+    },
+    {
+      "rank": 14,
+      "start_command": 1927,
+      "end_command_exclusive": 1936,
+      "cube_id": 254,
+      "old_length": 9,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 8,
+      "legal_transitions": 61,
+      "rejected_transitions": 12,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21689929999411106,
+      "result": "time_limit"
+    },
+    {
+      "rank": 15,
+      "start_command": 2050,
+      "end_command_exclusive": 2059,
+      "cube_id": 9,
+      "old_length": 9,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 18,
+      "legal_transitions": 121,
+      "rejected_transitions": 46,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22036979999393225,
+      "result": "time_limit"
+    },
+    {
+      "rank": 16,
+      "start_command": 2389,
+      "end_command_exclusive": 2398,
+      "cube_id": 478,
+      "old_length": 9,
+      "manhattan_lower_bound": 6,
+      "expanded_states": 8,
+      "legal_transitions": 54,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22360010026022792,
+      "result": "time_limit"
+    },
+    {
+      "rank": 17,
+      "start_command": 2419,
+      "end_command_exclusive": 2428,
+      "cube_id": 295,
+      "old_length": 9,
+      "manhattan_lower_bound": 5,
+      "expanded_states": 12,
+      "legal_transitions": 78,
+      "rejected_transitions": 31,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21356379985809326,
+      "result": "time_limit"
+    },
+    {
+      "rank": 18,
+      "start_command": 2428,
+      "end_command_exclusive": 2437,
+      "cube_id": 514,
+      "old_length": 9,
+      "manhattan_lower_bound": 7,
+      "expanded_states": 10,
+      "legal_transitions": 73,
+      "rejected_transitions": 19,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2155451998114586,
+      "result": "time_limit"
+    },
+    {
+      "rank": 19,
+      "start_command": 2463,
+      "end_command_exclusive": 2472,
+      "cube_id": 610,
+      "old_length": 9,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 14,
+      "legal_transitions": 101,
+      "rejected_transitions": 33,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21870040008798242,
+      "result": "time_limit"
+    },
+    {
+      "rank": 20,
+      "start_command": 2478,
+      "end_command_exclusive": 2487,
+      "cube_id": 157,
+      "old_length": 9,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 7,
+      "legal_transitions": 52,
+      "rejected_transitions": 12,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21657200017943978,
+      "result": "time_limit"
+    },
+    {
+      "rank": 21,
+      "start_command": 29977,
+      "end_command_exclusive": 29986,
+      "cube_id": 299,
+      "old_length": 9,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 11,
+      "legal_transitions": 78,
+      "rejected_transitions": 22,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2188319000415504,
+      "result": "time_limit"
+    },
+    {
+      "rank": 22,
+      "start_command": 1870,
+      "end_command_exclusive": 1878,
+      "cube_id": 65,
+      "old_length": 8,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 11,
+      "legal_transitions": 69,
+      "rejected_transitions": 26,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2189707001671195,
+      "result": "time_limit"
+    },
+    {
+      "rank": 23,
+      "start_command": 1916,
+      "end_command_exclusive": 1924,
+      "cube_id": 71,
+      "old_length": 8,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 25,
+      "legal_transitions": 182,
+      "rejected_transitions": 52,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2157771997153759,
+      "result": "time_limit"
+    },
+    {
+      "rank": 24,
+      "start_command": 1963,
+      "end_command_exclusive": 1971,
+      "cube_id": 467,
+      "old_length": 8,
+      "manhattan_lower_bound": 6,
+      "expanded_states": 15,
+      "legal_transitions": 119,
+      "rejected_transitions": 28,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2163125998340547,
+      "result": "time_limit"
+    },
+    {
+      "rank": 25,
+      "start_command": 2036,
+      "end_command_exclusive": 2044,
+      "cube_id": 462,
+      "old_length": 8,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 11,
+      "legal_transitions": 71,
+      "rejected_transitions": 29,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2108114999718964,
+      "result": "time_limit"
+    },
+    {
+      "rank": 26,
+      "start_command": 2368,
+      "end_command_exclusive": 2376,
+      "cube_id": 594,
+      "old_length": 8,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 28,
+      "legal_transitions": 189,
+      "rejected_transitions": 67,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21449030004441738,
+      "result": "time_limit"
+    },
+    {
+      "rank": 27,
+      "start_command": 2411,
+      "end_command_exclusive": 2419,
+      "cube_id": 190,
+      "old_length": 8,
+      "manhattan_lower_bound": 7,
+      "expanded_states": 10,
+      "legal_transitions": 84,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2228818000294268,
+      "result": "time_limit"
+    },
+    {
+      "rank": 28,
+      "start_command": 2447,
+      "end_command_exclusive": 2455,
+      "cube_id": 424,
+      "old_length": 8,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 10,
+      "legal_transitions": 60,
+      "rejected_transitions": 30,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2121935999020934,
+      "result": "time_limit"
+    },
+    {
+      "rank": 29,
+      "start_command": 2455,
+      "end_command_exclusive": 2463,
+      "cube_id": 219,
+      "old_length": 8,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 10,
+      "legal_transitions": 68,
+      "rejected_transitions": 24,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21093620033934712,
+      "result": "time_limit"
+    },
+    {
+      "rank": 30,
+      "start_command": 1863,
+      "end_command_exclusive": 1870,
+      "cube_id": 39,
+      "old_length": 7,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 7,
+      "legal_transitions": 65,
+      "rejected_transitions": 7,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21571030002087355,
+      "result": "time_limit"
+    },
+    {
+      "rank": 31,
+      "start_command": 1878,
+      "end_command_exclusive": 1885,
+      "cube_id": 87,
+      "old_length": 7,
+      "manhattan_lower_bound": 5,
+      "expanded_states": 15,
+      "legal_transitions": 121,
+      "rejected_transitions": 23,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21393499989062548,
+      "result": "time_limit"
+    },
+    {
+      "rank": 32,
+      "start_command": 2138,
+      "end_command_exclusive": 2145,
+      "cube_id": 31,
+      "old_length": 7,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 25,
+      "legal_transitions": 183,
+      "rejected_transitions": 55,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21800130000337958,
+      "result": "time_limit"
+    },
+    {
+      "rank": 33,
+      "start_command": 2404,
+      "end_command_exclusive": 2411,
+      "cube_id": 364,
+      "old_length": 7,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 11,
+      "legal_transitions": 100,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.20545449992641807,
+      "result": "time_limit"
+    },
+    {
+      "rank": 34,
+      "start_command": 2487,
+      "end_command_exclusive": 2494,
+      "cube_id": 268,
+      "old_length": 7,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 17,
+      "legal_transitions": 150,
+      "rejected_transitions": 22,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2169689000584185,
+      "result": "time_limit"
+    },
+    {
+      "rank": 35,
+      "start_command": 2505,
+      "end_command_exclusive": 2512,
+      "cube_id": 351,
+      "old_length": 7,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 13,
+      "legal_transitions": 95,
+      "rejected_transitions": 28,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.20961619960144162,
+      "result": "time_limit"
+    },
+    {
+      "rank": 36,
+      "start_command": 2512,
+      "end_command_exclusive": 2519,
+      "cube_id": 572,
+      "old_length": 7,
+      "manhattan_lower_bound": 6,
+      "expanded_states": 23,
+      "legal_transitions": 182,
+      "rejected_transitions": 39,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21612980030477047,
+      "result": "time_limit"
+    },
+    {
+      "rank": 37,
+      "start_command": 2529,
+      "end_command_exclusive": 2536,
+      "cube_id": 203,
+      "old_length": 7,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 4,
+      "legal_transitions": 33,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.24066330026835203,
+      "result": "time_limit"
+    },
+    {
+      "rank": 38,
+      "start_command": 2536,
+      "end_command_exclusive": 2543,
+      "cube_id": 262,
+      "old_length": 7,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 13,
+      "legal_transitions": 97,
+      "rejected_transitions": 20,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21247200015932322,
+      "result": "time_limit"
+    },
+    {
+      "rank": 39,
+      "start_command": 1828,
+      "end_command_exclusive": 1834,
+      "cube_id": 294,
+      "old_length": 6,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 29,
+      "legal_transitions": 213,
+      "rejected_transitions": 60,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21894400008022785,
+      "result": "time_limit"
+    },
+    {
+      "rank": 40,
+      "start_command": 1857,
+      "end_command_exclusive": 1863,
+      "cube_id": 27,
+      "old_length": 6,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 13,
+      "legal_transitions": 116,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2157303998246789,
+      "result": "time_limit"
+    },
+    {
+      "rank": 41,
+      "start_command": 1904,
+      "end_command_exclusive": 1910,
+      "cube_id": 168,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 14,
+      "legal_transitions": 95,
+      "rejected_transitions": 31,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21933549968525767,
+      "result": "time_limit"
+    },
+    {
+      "rank": 42,
+      "start_command": 1939,
+      "end_command_exclusive": 1945,
+      "cube_id": 286,
+      "old_length": 6,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 15,
+      "legal_transitions": 110,
+      "rejected_transitions": 31,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21922559989616275,
+      "result": "time_limit"
+    },
+    {
+      "rank": 43,
+      "start_command": 1951,
+      "end_command_exclusive": 1957,
+      "cube_id": 371,
+      "old_length": 6,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 11,
+      "legal_transitions": 80,
+      "rejected_transitions": 20,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22201120015233755,
+      "result": "time_limit"
+    },
+    {
+      "rank": 44,
+      "start_command": 1976,
+      "end_command_exclusive": 1982,
+      "cube_id": 503,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 9,
+      "legal_transitions": 55,
+      "rejected_transitions": 23,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21866940008476377,
+      "result": "time_limit"
+    },
+    {
+      "rank": 45,
+      "start_command": 2030,
+      "end_command_exclusive": 2036,
+      "cube_id": 633,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 14,
+      "legal_transitions": 70,
+      "rejected_transitions": 43,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21420609997585416,
+      "result": "time_limit"
+    },
+    {
+      "rank": 46,
+      "start_command": 2044,
+      "end_command_exclusive": 2050,
+      "cube_id": 635,
+      "old_length": 6,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 8,
+      "legal_transitions": 63,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21892770007252693,
+      "result": "time_limit"
+    },
+    {
+      "rank": 47,
+      "start_command": 2098,
+      "end_command_exclusive": 2104,
+      "cube_id": 470,
+      "old_length": 6,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 15,
+      "legal_transitions": 77,
+      "rejected_transitions": 50,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.221830400172621,
+      "result": "time_limit"
+    },
+    {
+      "rank": 48,
+      "start_command": 2119,
+      "end_command_exclusive": 2125,
+      "cube_id": 551,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 19,
+      "legal_transitions": 147,
+      "rejected_transitions": 39,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22027239995077252,
+      "result": "time_limit"
+    },
+    {
+      "rank": 49,
+      "start_command": 2398,
+      "end_command_exclusive": 2404,
+      "cube_id": 107,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 13,
+      "legal_transitions": 102,
+      "rejected_transitions": 25,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21377369994297624,
+      "result": "time_limit"
+    },
+    {
+      "rank": 50,
+      "start_command": 2472,
+      "end_command_exclusive": 2478,
+      "cube_id": 93,
+      "old_length": 6,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 10,
+      "legal_transitions": 96,
+      "rejected_transitions": 6,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21849780017510056,
+      "result": "time_limit"
+    },
+    {
+      "rank": 51,
+      "start_command": 2499,
+      "end_command_exclusive": 2505,
+      "cube_id": 182,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 10,
+      "legal_transitions": 78,
+      "rejected_transitions": 17,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22241099970415235,
+      "result": "time_limit"
+    },
+    {
+      "rank": 52,
+      "start_command": 2519,
+      "end_command_exclusive": 2525,
+      "cube_id": 607,
+      "old_length": 6,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 22,
+      "legal_transitions": 179,
+      "rejected_transitions": 36,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21796749997884035,
+      "result": "time_limit"
+    },
+    {
+      "rank": 53,
+      "start_command": 2543,
+      "end_command_exclusive": 2549,
+      "cube_id": 76,
+      "old_length": 6,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 13,
+      "legal_transitions": 122,
+      "rejected_transitions": 8,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22094940021634102,
+      "result": "time_limit"
+    },
+    {
+      "rank": 54,
+      "start_command": 29926,
+      "end_command_exclusive": 29932,
+      "cube_id": 74,
+      "old_length": 6,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 13,
+      "legal_transitions": 111,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21789960004389286,
+      "result": "time_limit"
+    },
+    {
+      "rank": 55,
+      "start_command": 29938,
+      "end_command_exclusive": 29944,
+      "cube_id": 379,
+      "old_length": 6,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 10,
+      "legal_transitions": 88,
+      "rejected_transitions": 8,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21791809983551502,
+      "result": "time_limit"
+    },
+    {
+      "rank": 56,
+      "start_command": 1823,
+      "end_command_exclusive": 1828,
+      "cube_id": 165,
+      "old_length": 5,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 13,
+      "legal_transitions": 75,
+      "rejected_transitions": 32,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2211959999985993,
+      "result": "time_limit"
+    },
+    {
+      "rank": 57,
+      "start_command": 1837,
+      "end_command_exclusive": 1842,
+      "cube_id": 370,
+      "old_length": 5,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 14,
+      "legal_transitions": 73,
+      "rejected_transitions": 46,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21799329994246364,
+      "result": "time_limit"
+    },
+    {
+      "rank": 58,
+      "start_command": 1845,
+      "end_command_exclusive": 1850,
+      "cube_id": 554,
+      "old_length": 5,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 23,
+      "legal_transitions": 201,
+      "rejected_transitions": 32,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21450520027428865,
+      "result": "time_limit"
+    },
+    {
+      "rank": 59,
+      "start_command": 1885,
+      "end_command_exclusive": 1890,
+      "cube_id": 123,
+      "old_length": 5,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 16,
+      "legal_transitions": 109,
+      "rejected_transitions": 40,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2165914000943303,
+      "result": "time_limit"
+    },
+    {
+      "rank": 60,
+      "start_command": 1971,
+      "end_command_exclusive": 1976,
+      "cube_id": 497,
+      "old_length": 5,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 10,
+      "legal_transitions": 57,
+      "rejected_transitions": 30,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.20755340019240975,
+      "result": "time_limit"
+    },
+    {
+      "rank": 61,
+      "start_command": 1992,
+      "end_command_exclusive": 1997,
+      "cube_id": 518,
+      "old_length": 5,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 12,
+      "legal_transitions": 78,
+      "rejected_transitions": 28,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22008190024644136,
+      "result": "time_limit"
+    },
+    {
+      "rank": 62,
+      "start_command": 2346,
+      "end_command_exclusive": 2351,
+      "cube_id": 399,
+      "old_length": 5,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 7,
+      "legal_transitions": 62,
+      "rejected_transitions": 9,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21854820009320974,
+      "result": "time_limit"
+    },
+    {
+      "rank": 63,
+      "start_command": 2355,
+      "end_command_exclusive": 2360,
+      "cube_id": 224,
+      "old_length": 5,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 11,
+      "legal_transitions": 80,
+      "rejected_transitions": 25,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21830390021204948,
+      "result": "time_limit"
+    },
+    {
+      "rank": 64,
+      "start_command": 2360,
+      "end_command_exclusive": 2365,
+      "cube_id": 271,
+      "old_length": 5,
+      "manhattan_lower_bound": 4,
+      "expanded_states": 12,
+      "legal_transitions": 109,
+      "rejected_transitions": 8,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21881800005212426,
+      "result": "time_limit"
+    },
+    {
+      "rank": 65,
+      "start_command": 2376,
+      "end_command_exclusive": 2381,
+      "cube_id": 55,
+      "old_length": 5,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 16,
+      "legal_transitions": 113,
+      "rejected_transitions": 37,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2173925000242889,
+      "result": "time_limit"
+    },
+    {
+      "rank": 66,
+      "start_command": 2494,
+      "end_command_exclusive": 2499,
+      "cube_id": 88,
+      "old_length": 5,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 13,
+      "legal_transitions": 114,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21835400024428964,
+      "result": "time_limit"
+    },
+    {
+      "rank": 67,
+      "start_command": 1593,
+      "end_command_exclusive": 1597,
+      "cube_id": 150,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 19,
+      "legal_transitions": 154,
+      "rejected_transitions": 31,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21723349997773767,
+      "result": "time_limit"
+    },
+    {
+      "rank": 68,
+      "start_command": 1599,
+      "end_command_exclusive": 1603,
+      "cube_id": 258,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 11,
+      "legal_transitions": 46,
+      "rejected_transitions": 43,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21022790018469095,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 69,
+      "start_command": 1853,
+      "end_command_exclusive": 1857,
+      "cube_id": 18,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 13,
+      "legal_transitions": 74,
+      "rejected_transitions": 36,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21561329998075962,
+      "result": "time_limit"
+    },
+    {
+      "rank": 70,
+      "start_command": 1945,
+      "end_command_exclusive": 1949,
+      "cube_id": 300,
+      "old_length": 4,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 13,
+      "legal_transitions": 107,
+      "rejected_transitions": 23,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21982220001518726,
+      "result": "time_limit"
+    },
+    {
+      "rank": 71,
+      "start_command": 1957,
+      "end_command_exclusive": 1961,
+      "cube_id": 394,
+      "old_length": 4,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 13,
+      "legal_transitions": 82,
+      "rejected_transitions": 31,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21825480042025447,
+      "result": "time_limit"
+    },
+    {
+      "rank": 72,
+      "start_command": 2113,
+      "end_command_exclusive": 2117,
+      "cube_id": 77,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 10,
+      "legal_transitions": 66,
+      "rejected_transitions": 19,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2162774996832013,
+      "result": "time_limit"
+    },
+    {
+      "rank": 73,
+      "start_command": 2130,
+      "end_command_exclusive": 2134,
+      "cube_id": 135,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 18,
+      "legal_transitions": 130,
+      "rejected_transitions": 39,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2191240000538528,
+      "result": "time_limit"
+    },
+    {
+      "rank": 74,
+      "start_command": 2159,
+      "end_command_exclusive": 2163,
+      "cube_id": 459,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 24,
+      "rejected_transitions": 24,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11429499974474311,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 75,
+      "start_command": 2313,
+      "end_command_exclusive": 2317,
+      "cube_id": 283,
+      "old_length": 4,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 17,
+      "legal_transitions": 129,
+      "rejected_transitions": 37,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21238340018317103,
+      "result": "time_limit"
+    },
+    {
+      "rank": 76,
+      "start_command": 2340,
+      "end_command_exclusive": 2344,
+      "cube_id": 99,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 11,
+      "legal_transitions": 67,
+      "rejected_transitions": 29,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22237300034612417,
+      "result": "time_limit"
+    },
+    {
+      "rank": 77,
+      "start_command": 2351,
+      "end_command_exclusive": 2355,
+      "cube_id": 498,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 9,
+      "legal_transitions": 66,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22093460010364652,
+      "result": "time_limit"
+    },
+    {
+      "rank": 78,
+      "start_command": 2381,
+      "end_command_exclusive": 2385,
+      "cube_id": 614,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 12,
+      "legal_transitions": 94,
+      "rejected_transitions": 21,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21327069960534573,
+      "result": "time_limit"
+    },
+    {
+      "rank": 79,
+      "start_command": 2385,
+      "end_command_exclusive": 2389,
+      "cube_id": 256,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 15,
+      "legal_transitions": 118,
+      "rejected_transitions": 28,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.22008030023425817,
+      "result": "time_limit"
+    },
+    {
+      "rank": 80,
+      "start_command": 2525,
+      "end_command_exclusive": 2529,
+      "cube_id": 419,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 15,
+      "legal_transitions": 138,
+      "rejected_transitions": 20,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21493999985978007,
+      "result": "time_limit"
+    },
+    {
+      "rank": 81,
+      "start_command": 2585,
+      "end_command_exclusive": 2589,
+      "cube_id": 4,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 14,
+      "legal_transitions": 104,
+      "rejected_transitions": 26,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21835059998556972,
+      "result": "time_limit"
+    },
+    {
+      "rank": 82,
+      "start_command": 29933,
+      "end_command_exclusive": 29937,
+      "cube_id": 382,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 19,
+      "legal_transitions": 150,
+      "rejected_transitions": 39,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21700550010427833,
+      "result": "time_limit"
+    },
+    {
+      "rank": 83,
+      "start_command": 29988,
+      "end_command_exclusive": 29992,
+      "cube_id": 555,
+      "old_length": 4,
+      "manhattan_lower_bound": 3,
+      "expanded_states": 16,
+      "legal_transitions": 132,
+      "rejected_transitions": 30,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.2089310004375875,
+      "result": "time_limit"
+    },
+    {
+      "rank": 84,
+      "start_command": 1511,
+      "end_command_exclusive": 1514,
+      "cube_id": 264,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 7,
+      "legal_transitions": 56,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11709569999948144,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 85,
+      "start_command": 1552,
+      "end_command_exclusive": 1555,
+      "cube_id": 156,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 24,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.13324510026723146,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 86,
+      "start_command": 1569,
+      "end_command_exclusive": 1572,
+      "cube_id": 156,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 24,
+      "rejected_transitions": 18,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.16166479978710413,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 87,
+      "start_command": 1575,
+      "end_command_exclusive": 1578,
+      "cube_id": 156,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 4,
+      "legal_transitions": 14,
+      "rejected_transitions": 17,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.17122090002521873,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 88,
+      "start_command": 1582,
+      "end_command_exclusive": 1585,
+      "cube_id": 515,
+      "old_length": 3,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 5,
+      "legal_transitions": 34,
+      "rejected_transitions": 13,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11209599999710917,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 89,
+      "start_command": 1588,
+      "end_command_exclusive": 1591,
+      "cube_id": 289,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 34,
+      "rejected_transitions": 13,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.1252937000244856,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 90,
+      "start_command": 1618,
+      "end_command_exclusive": 1621,
+      "cube_id": 482,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 4,
+      "legal_transitions": 28,
+      "rejected_transitions": 10,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11261270008981228,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 91,
+      "start_command": 1625,
+      "end_command_exclusive": 1628,
+      "cube_id": 156,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 22,
+      "rejected_transitions": 19,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11847159964963794,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 92,
+      "start_command": 1820,
+      "end_command_exclusive": 1823,
+      "cube_id": 133,
+      "old_length": 3,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 5,
+      "legal_transitions": 30,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08118540002033114,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 93,
+      "start_command": 1834,
+      "end_command_exclusive": 1837,
+      "cube_id": 348,
+      "old_length": 3,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 4,
+      "legal_transitions": 28,
+      "rejected_transitions": 10,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07715089991688728,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 94,
+      "start_command": 1842,
+      "end_command_exclusive": 1845,
+      "cube_id": 392,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 40,
+      "rejected_transitions": 10,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07206520019099116,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 95,
+      "start_command": 1924,
+      "end_command_exclusive": 1927,
+      "cube_id": 230,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 50,
+      "rejected_transitions": 11,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.1437448998913169,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 96,
+      "start_command": 1936,
+      "end_command_exclusive": 1939,
+      "cube_id": 282,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 34,
+      "rejected_transitions": 13,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.13619240000844002,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 97,
+      "start_command": 2070,
+      "end_command_exclusive": 2073,
+      "cube_id": 33,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 51,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.23051059991121292,
+      "result": "time_limit"
+    },
+    {
+      "rank": 98,
+      "start_command": 2083,
+      "end_command_exclusive": 2086,
+      "cube_id": 628,
+      "old_length": 3,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 5,
+      "legal_transitions": 32,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.13085839990526438,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 99,
+      "start_command": 2093,
+      "end_command_exclusive": 2096,
+      "cube_id": 240,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 4,
+      "legal_transitions": 22,
+      "rejected_transitions": 13,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.10343859996646643,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 100,
+      "start_command": 2109,
+      "end_command_exclusive": 2112,
+      "cube_id": 40,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 8,
+      "legal_transitions": 66,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11857359996065497,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 101,
+      "start_command": 2147,
+      "end_command_exclusive": 2150,
+      "cube_id": 336,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 30,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.19716909993439913,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 102,
+      "start_command": 2150,
+      "end_command_exclusive": 2153,
+      "cube_id": 626,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 60,
+      "rejected_transitions": 6,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.15124500030651689,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 103,
+      "start_command": 2164,
+      "end_command_exclusive": 2167,
+      "cube_id": 400,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 56,
+      "rejected_transitions": 8,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.14148809993639588,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 104,
+      "start_command": 2243,
+      "end_command_exclusive": 2246,
+      "cube_id": 479,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 7,
+      "legal_transitions": 70,
+      "rejected_transitions": 7,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.13409759989008307,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 105,
+      "start_command": 2251,
+      "end_command_exclusive": 2254,
+      "cube_id": 175,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 30,
+      "rejected_transitions": 15,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.11735149985179305,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 106,
+      "start_command": 2337,
+      "end_command_exclusive": 2340,
+      "cube_id": 161,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 44,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.21900419984012842,
+      "result": "time_limit"
+    },
+    {
+      "rank": 107,
+      "start_command": 2365,
+      "end_command_exclusive": 2368,
+      "cube_id": 327,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 5,
+      "legal_transitions": 46,
+      "rejected_transitions": 7,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.10710270004346967,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 108,
+      "start_command": 9412,
+      "end_command_exclusive": 9415,
+      "cube_id": 180,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 48,
+      "rejected_transitions": 12,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08756099967285991,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 109,
+      "start_command": 16296,
+      "end_command_exclusive": 16299,
+      "cube_id": 143,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 50,
+      "rejected_transitions": 11,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.09137549996376038,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 110,
+      "start_command": 19775,
+      "end_command_exclusive": 19778,
+      "cube_id": 30,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 3,
+      "legal_transitions": 8,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07662519998848438,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 111,
+      "start_command": 19804,
+      "end_command_exclusive": 19807,
+      "cube_id": 30,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 3,
+      "legal_transitions": 8,
+      "rejected_transitions": 14,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07322120014578104,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 112,
+      "start_command": 29993,
+      "end_command_exclusive": 29996,
+      "cube_id": 48,
+      "old_length": 3,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 6,
+      "legal_transitions": 48,
+      "rejected_transitions": 12,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.10332260001450777,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 113,
+      "start_command": 8,
+      "end_command_exclusive": 10,
+      "cube_id": 29,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04644650034606457,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 114,
+      "start_command": 57,
+      "end_command_exclusive": 59,
+      "cube_id": 11,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.046302299946546555,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 115,
+      "start_command": 712,
+      "end_command_exclusive": 714,
+      "cube_id": 398,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.043278499972075224,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 116,
+      "start_command": 1186,
+      "end_command_exclusive": 1188,
+      "cube_id": 53,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          53,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04338379995897412,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 117,
+      "start_command": 1291,
+      "end_command_exclusive": 1293,
+      "cube_id": 210,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04863130021840334,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 118,
+      "start_command": 1392,
+      "end_command_exclusive": 1394,
+      "cube_id": 393,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05007999995723367,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 119,
+      "start_command": 1546,
+      "end_command_exclusive": 1548,
+      "cube_id": 156,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.047700599767267704,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 120,
+      "start_command": 1563,
+      "end_command_exclusive": 1565,
+      "cube_id": 156,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05546499975025654,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 121,
+      "start_command": 1652,
+      "end_command_exclusive": 1654,
+      "cube_id": 156,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.053542499896138906,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 122,
+      "start_command": 1657,
+      "end_command_exclusive": 1659,
+      "cube_id": 156,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05703289993107319,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 123,
+      "start_command": 1661,
+      "end_command_exclusive": 1663,
+      "cube_id": 156,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04671060014516115,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 124,
+      "start_command": 1731,
+      "end_command_exclusive": 1733,
+      "cube_id": 405,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04130379995331168,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 125,
+      "start_command": 1747,
+      "end_command_exclusive": 1749,
+      "cube_id": 386,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05400469992309809,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 126,
+      "start_command": 1751,
+      "end_command_exclusive": 1753,
+      "cube_id": 248,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04743920033797622,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 127,
+      "start_command": 1770,
+      "end_command_exclusive": 1772,
+      "cube_id": 451,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04933660011738539,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 128,
+      "start_command": 1785,
+      "end_command_exclusive": 1787,
+      "cube_id": 540,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.048633300233632326,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 129,
+      "start_command": 1787,
+      "end_command_exclusive": 1789,
+      "cube_id": 642,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04620769992470741,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 130,
+      "start_command": 1794,
+      "end_command_exclusive": 1796,
+      "cube_id": 29,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05117020010948181,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 131,
+      "start_command": 1809,
+      "end_command_exclusive": 1811,
+      "cube_id": 547,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04474119981750846,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 132,
+      "start_command": 1814,
+      "end_command_exclusive": 1816,
+      "cube_id": 154,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04883750015869737,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 133,
+      "start_command": 1816,
+      "end_command_exclusive": 1818,
+      "cube_id": 445,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04749180004000664,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 134,
+      "start_command": 1890,
+      "end_command_exclusive": 1892,
+      "cube_id": 125,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05572619987651706,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 135,
+      "start_command": 1902,
+      "end_command_exclusive": 1904,
+      "cube_id": 152,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08613489987328649,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 136,
+      "start_command": 1949,
+      "end_command_exclusive": 1951,
+      "cube_id": 339,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.1345389001071453,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 137,
+      "start_command": 2074,
+      "end_command_exclusive": 2076,
+      "cube_id": 335,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07094560004770756,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 138,
+      "start_command": 2091,
+      "end_command_exclusive": 2093,
+      "cube_id": 4,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.043399699963629246,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 139,
+      "start_command": 2172,
+      "end_command_exclusive": 2174,
+      "cube_id": 186,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05344719998538494,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 140,
+      "start_command": 2209,
+      "end_command_exclusive": 2211,
+      "cube_id": 34,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06384780025109649,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 141,
+      "start_command": 2217,
+      "end_command_exclusive": 2219,
+      "cube_id": 340,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06038790009915829,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 142,
+      "start_command": 2226,
+      "end_command_exclusive": 2228,
+      "cube_id": 34,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05686510028317571,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 143,
+      "start_command": 2233,
+      "end_command_exclusive": 2235,
+      "cube_id": 479,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05101299984380603,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 144,
+      "start_command": 2237,
+      "end_command_exclusive": 2239,
+      "cube_id": 122,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04961410025134683,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 145,
+      "start_command": 2274,
+      "end_command_exclusive": 2276,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0707438001409173,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 146,
+      "start_command": 2276,
+      "end_command_exclusive": 2278,
+      "cube_id": 57,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0751603003591299,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 147,
+      "start_command": 2279,
+      "end_command_exclusive": 2281,
+      "cube_id": 57,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06688879989087582,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 148,
+      "start_command": 2282,
+      "end_command_exclusive": 2284,
+      "cube_id": 470,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08608310017734766,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 149,
+      "start_command": 2286,
+      "end_command_exclusive": 2288,
+      "cube_id": 485,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06175810005515814,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 150,
+      "start_command": 2307,
+      "end_command_exclusive": 2309,
+      "cube_id": 185,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05159820010885596,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 151,
+      "start_command": 2328,
+      "end_command_exclusive": 2330,
+      "cube_id": 175,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 3,
+      "rejected_transitions": 4,
+      "route": [
+        [
+          175,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04615690000355244,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 152,
+      "start_command": 2332,
+      "end_command_exclusive": 2334,
+      "cube_id": 358,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04994209995493293,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 153,
+      "start_command": 3087,
+      "end_command_exclusive": 3089,
+      "cube_id": 292,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.058814499992877245,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 154,
+      "start_command": 3768,
+      "end_command_exclusive": 3770,
+      "cube_id": 396,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.09785629995167255,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 155,
+      "start_command": 4197,
+      "end_command_exclusive": 4199,
+      "cube_id": 276,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.10514859994873405,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 156,
+      "start_command": 4650,
+      "end_command_exclusive": 4652,
+      "cube_id": 292,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          292,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.06610130006447434,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 157,
+      "start_command": 4875,
+      "end_command_exclusive": 4877,
+      "cube_id": 1,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04966650018468499,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 158,
+      "start_command": 5403,
+      "end_command_exclusive": 5405,
+      "cube_id": 381,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          381,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04143549967557192,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 159,
+      "start_command": 5514,
+      "end_command_exclusive": 5516,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06209379993379116,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 160,
+      "start_command": 5668,
+      "end_command_exclusive": 5670,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07409950019791722,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 161,
+      "start_command": 5670,
+      "end_command_exclusive": 5672,
+      "cube_id": 346,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 1,
+      "route": [
+        [
+          346,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.048132899682968855,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 162,
+      "start_command": 6006,
+      "end_command_exclusive": 6008,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07817099988460541,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 163,
+      "start_command": 6051,
+      "end_command_exclusive": 6053,
+      "cube_id": 204,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.059454699978232384,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 164,
+      "start_command": 6075,
+      "end_command_exclusive": 6077,
+      "cube_id": 147,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          147,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.0424881000071764,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 165,
+      "start_command": 6563,
+      "end_command_exclusive": 6565,
+      "cube_id": 35,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06194479996338487,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 166,
+      "start_command": 6934,
+      "end_command_exclusive": 6936,
+      "cube_id": 334,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05160990031436086,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 167,
+      "start_command": 7027,
+      "end_command_exclusive": 7029,
+      "cube_id": 436,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          436,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.05328000010922551,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 168,
+      "start_command": 7286,
+      "end_command_exclusive": 7288,
+      "cube_id": 565,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.059991899877786636,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 169,
+      "start_command": 7559,
+      "end_command_exclusive": 7561,
+      "cube_id": 192,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05905440030619502,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 170,
+      "start_command": 7595,
+      "end_command_exclusive": 7597,
+      "cube_id": 294,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          294,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.042525299824774265,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 171,
+      "start_command": 7652,
+      "end_command_exclusive": 7654,
+      "cube_id": 502,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          502,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04459589999169111,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 172,
+      "start_command": 7983,
+      "end_command_exclusive": 7985,
+      "cube_id": 414,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06957419961690903,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 173,
+      "start_command": 8108,
+      "end_command_exclusive": 8110,
+      "cube_id": 515,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.048102600034326315,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 174,
+      "start_command": 8370,
+      "end_command_exclusive": 8372,
+      "cube_id": 589,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05280160019174218,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 175,
+      "start_command": 8414,
+      "end_command_exclusive": 8416,
+      "cube_id": 595,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08537890017032623,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 176,
+      "start_command": 9024,
+      "end_command_exclusive": 9026,
+      "cube_id": 262,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.09001540020108223,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 177,
+      "start_command": 9376,
+      "end_command_exclusive": 9378,
+      "cube_id": 488,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06489069992676377,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 178,
+      "start_command": 9525,
+      "end_command_exclusive": 9527,
+      "cube_id": 519,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          519,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04714220017194748,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 179,
+      "start_command": 9557,
+      "end_command_exclusive": 9559,
+      "cube_id": 215,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05097510013729334,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 180,
+      "start_command": 9631,
+      "end_command_exclusive": 9633,
+      "cube_id": 488,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04514870001003146,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 181,
+      "start_command": 10161,
+      "end_command_exclusive": 10163,
+      "cube_id": 193,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          193,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04469130001962185,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 182,
+      "start_command": 10226,
+      "end_command_exclusive": 10228,
+      "cube_id": 464,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.042332399636507034,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 183,
+      "start_command": 10664,
+      "end_command_exclusive": 10666,
+      "cube_id": 538,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.059212000109255314,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 184,
+      "start_command": 10677,
+      "end_command_exclusive": 10679,
+      "cube_id": 538,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06145119993016124,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 185,
+      "start_command": 10821,
+      "end_command_exclusive": 10823,
+      "cube_id": 576,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          576,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.03624949976801872,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 186,
+      "start_command": 11092,
+      "end_command_exclusive": 11094,
+      "cube_id": 611,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07371389959007502,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 187,
+      "start_command": 11489,
+      "end_command_exclusive": 11491,
+      "cube_id": 78,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.19054469978436828,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 188,
+      "start_command": 11612,
+      "end_command_exclusive": 11614,
+      "cube_id": 372,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.1371444002725184,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 189,
+      "start_command": 11714,
+      "end_command_exclusive": 11716,
+      "cube_id": 623,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05440340004861355,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 190,
+      "start_command": 11924,
+      "end_command_exclusive": 11926,
+      "cube_id": 588,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05797669989988208,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 191,
+      "start_command": 11971,
+      "end_command_exclusive": 11973,
+      "cube_id": 380,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06769679998978972,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 192,
+      "start_command": 12100,
+      "end_command_exclusive": 12102,
+      "cube_id": 438,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05483540007844567,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 193,
+      "start_command": 12148,
+      "end_command_exclusive": 12150,
+      "cube_id": 48,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.050269399769604206,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 194,
+      "start_command": 12198,
+      "end_command_exclusive": 12200,
+      "cube_id": 465,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          465,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.03993270033970475,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 195,
+      "start_command": 12502,
+      "end_command_exclusive": 12504,
+      "cube_id": 296,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04246630007401109,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 196,
+      "start_command": 12610,
+      "end_command_exclusive": 12612,
+      "cube_id": 234,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          234,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04124200018122792,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 197,
+      "start_command": 12830,
+      "end_command_exclusive": 12832,
+      "cube_id": 298,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06151350028812885,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 198,
+      "start_command": 13301,
+      "end_command_exclusive": 13303,
+      "cube_id": 346,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06251840014010668,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 199,
+      "start_command": 13337,
+      "end_command_exclusive": 13339,
+      "cube_id": 384,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06735049979761243,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 200,
+      "start_command": 14513,
+      "end_command_exclusive": 14515,
+      "cube_id": 494,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          494,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.053379100281745195,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 201,
+      "start_command": 14862,
+      "end_command_exclusive": 14864,
+      "cube_id": 379,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05671219993382692,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 202,
+      "start_command": 14956,
+      "end_command_exclusive": 14958,
+      "cube_id": 143,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0417256997898221,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 203,
+      "start_command": 15105,
+      "end_command_exclusive": 15107,
+      "cube_id": 184,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          184,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.044163300190120935,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 204,
+      "start_command": 15180,
+      "end_command_exclusive": 15182,
+      "cube_id": 74,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.061110000126063824,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 205,
+      "start_command": 15301,
+      "end_command_exclusive": 15303,
+      "cube_id": 158,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04645569995045662,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 206,
+      "start_command": 15462,
+      "end_command_exclusive": 15464,
+      "cube_id": 294,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          294,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04018379980698228,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 207,
+      "start_command": 15708,
+      "end_command_exclusive": 15710,
+      "cube_id": 488,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          488,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.041989299934357405,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 208,
+      "start_command": 16326,
+      "end_command_exclusive": 16328,
+      "cube_id": 215,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06739820027723908,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 209,
+      "start_command": 16534,
+      "end_command_exclusive": 16536,
+      "cube_id": 40,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05490970006212592,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 210,
+      "start_command": 16614,
+      "end_command_exclusive": 16616,
+      "cube_id": 263,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.052542200312018394,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 211,
+      "start_command": 16748,
+      "end_command_exclusive": 16750,
+      "cube_id": 511,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05856039980426431,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 212,
+      "start_command": 16899,
+      "end_command_exclusive": 16901,
+      "cube_id": 197,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          197,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04979719966650009,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 213,
+      "start_command": 16977,
+      "end_command_exclusive": 16979,
+      "cube_id": 143,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04589529987424612,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 214,
+      "start_command": 17007,
+      "end_command_exclusive": 17009,
+      "cube_id": 1,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          1,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.05201949970796704,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 215,
+      "start_command": 17196,
+      "end_command_exclusive": 17198,
+      "cube_id": 39,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          39,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04626709967851639,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 216,
+      "start_command": 17217,
+      "end_command_exclusive": 17219,
+      "cube_id": 277,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06735639972612262,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 217,
+      "start_command": 17335,
+      "end_command_exclusive": 17337,
+      "cube_id": 165,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          165,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04138909978792071,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 218,
+      "start_command": 17381,
+      "end_command_exclusive": 17383,
+      "cube_id": 450,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          450,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.05243599973618984,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 219,
+      "start_command": 17639,
+      "end_command_exclusive": 17641,
+      "cube_id": 357,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          357,
+          1
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.05381680000573397,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 220,
+      "start_command": 17667,
+      "end_command_exclusive": 17669,
+      "cube_id": 459,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06677639996632934,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 221,
+      "start_command": 18022,
+      "end_command_exclusive": 18024,
+      "cube_id": 109,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.09086110023781657,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 222,
+      "start_command": 18114,
+      "end_command_exclusive": 18116,
+      "cube_id": 609,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05280430009588599,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 223,
+      "start_command": 18153,
+      "end_command_exclusive": 18155,
+      "cube_id": 109,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05772810010239482,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 224,
+      "start_command": 18223,
+      "end_command_exclusive": 18225,
+      "cube_id": 413,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 1,
+      "route": [
+        [
+          413,
+          1
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.05280870012938976,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 225,
+      "start_command": 18333,
+      "end_command_exclusive": 18335,
+      "cube_id": 382,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04302309965714812,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 226,
+      "start_command": 18417,
+      "end_command_exclusive": 18419,
+      "cube_id": 47,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04061800008639693,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 227,
+      "start_command": 18518,
+      "end_command_exclusive": 18520,
+      "cube_id": 100,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06781559996306896,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 228,
+      "start_command": 18614,
+      "end_command_exclusive": 18616,
+      "cube_id": 224,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 1,
+      "route": [
+        [
+          224,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.047140799928456545,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 229,
+      "start_command": 18778,
+      "end_command_exclusive": 18780,
+      "cube_id": 158,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          158,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.040624700020998716,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 230,
+      "start_command": 19047,
+      "end_command_exclusive": 19049,
+      "cube_id": 614,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08676860015839338,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 231,
+      "start_command": 19432,
+      "end_command_exclusive": 19434,
+      "cube_id": 293,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          293,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.0854148999787867,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 232,
+      "start_command": 19553,
+      "end_command_exclusive": 19555,
+      "cube_id": 374,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06397220026701689,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 233,
+      "start_command": 19670,
+      "end_command_exclusive": 19672,
+      "cube_id": 449,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08625000016763806,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 234,
+      "start_command": 19809,
+      "end_command_exclusive": 19811,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0479072998277843,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 235,
+      "start_command": 19833,
+      "end_command_exclusive": 19835,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05100509990006685,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 236,
+      "start_command": 19849,
+      "end_command_exclusive": 19851,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04353920044377446,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 237,
+      "start_command": 19864,
+      "end_command_exclusive": 19866,
+      "cube_id": 30,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05430039996281266,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 238,
+      "start_command": 20190,
+      "end_command_exclusive": 20192,
+      "cube_id": 472,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05011920025572181,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 239,
+      "start_command": 20223,
+      "end_command_exclusive": 20225,
+      "cube_id": 355,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.053407200146466494,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 240,
+      "start_command": 20693,
+      "end_command_exclusive": 20695,
+      "cube_id": 84,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05540970014408231,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 241,
+      "start_command": 20719,
+      "end_command_exclusive": 20721,
+      "cube_id": 502,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          502,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.06211439985781908,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 242,
+      "start_command": 21610,
+      "end_command_exclusive": 21612,
+      "cube_id": 96,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06855460023507476,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 243,
+      "start_command": 21677,
+      "end_command_exclusive": 21679,
+      "cube_id": 538,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07666009990498424,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 244,
+      "start_command": 21925,
+      "end_command_exclusive": 21927,
+      "cube_id": 589,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          589,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.042534600012004375,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 245,
+      "start_command": 22127,
+      "end_command_exclusive": 22129,
+      "cube_id": 52,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0405260999687016,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 246,
+      "start_command": 22756,
+      "end_command_exclusive": 22758,
+      "cube_id": 234,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          234,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04505229974165559,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 247,
+      "start_command": 22812,
+      "end_command_exclusive": 22814,
+      "cube_id": 521,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          521,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.03754479996860027,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 248,
+      "start_command": 22983,
+      "end_command_exclusive": 22985,
+      "cube_id": 638,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 1,
+      "route": [
+        [
+          638,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.0473776999861002,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 249,
+      "start_command": 23271,
+      "end_command_exclusive": 23273,
+      "cube_id": 38,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04465669998899102,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 250,
+      "start_command": 23294,
+      "end_command_exclusive": 23296,
+      "cube_id": 488,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.044869099743664265,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 251,
+      "start_command": 23359,
+      "end_command_exclusive": 23361,
+      "cube_id": 12,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.055045200046151876,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 252,
+      "start_command": 23712,
+      "end_command_exclusive": 23714,
+      "cube_id": 258,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          258,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.03879800019785762,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 253,
+      "start_command": 23809,
+      "end_command_exclusive": 23811,
+      "cube_id": 483,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.03793219989165664,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 254,
+      "start_command": 24775,
+      "end_command_exclusive": 24777,
+      "cube_id": 215,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.042327099945396185,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 255,
+      "start_command": 24848,
+      "end_command_exclusive": 24850,
+      "cube_id": 243,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          243,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04163950029760599,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 256,
+      "start_command": 24917,
+      "end_command_exclusive": 24919,
+      "cube_id": 284,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07638629991561174,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 257,
+      "start_command": 25129,
+      "end_command_exclusive": 25131,
+      "cube_id": 234,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 2,
+      "rejected_transitions": 5,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05170049984008074,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 258,
+      "start_command": 25288,
+      "end_command_exclusive": 25290,
+      "cube_id": 35,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07919399999082088,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 259,
+      "start_command": 25351,
+      "end_command_exclusive": 25353,
+      "cube_id": 385,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0942277000285685,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 260,
+      "start_command": 25381,
+      "end_command_exclusive": 25383,
+      "cube_id": 177,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07499449979513884,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 261,
+      "start_command": 25613,
+      "end_command_exclusive": 25615,
+      "cube_id": 92,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06161599978804588,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 262,
+      "start_command": 25803,
+      "end_command_exclusive": 25805,
+      "cube_id": 225,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06752669997513294,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 263,
+      "start_command": 26044,
+      "end_command_exclusive": 26046,
+      "cube_id": 96,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06996149988844991,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 264,
+      "start_command": 26386,
+      "end_command_exclusive": 26388,
+      "cube_id": 447,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06844589998945594,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 265,
+      "start_command": 26418,
+      "end_command_exclusive": 26420,
+      "cube_id": 592,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06443359982222319,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 266,
+      "start_command": 26422,
+      "end_command_exclusive": 26424,
+      "cube_id": 448,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08576899999752641,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 267,
+      "start_command": 26680,
+      "end_command_exclusive": 26682,
+      "cube_id": 382,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07472869986668229,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 268,
+      "start_command": 26694,
+      "end_command_exclusive": 26696,
+      "cube_id": 217,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.060606200248003006,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 269,
+      "start_command": 26777,
+      "end_command_exclusive": 26779,
+      "cube_id": 382,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          382,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.06004539970308542,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 270,
+      "start_command": 27007,
+      "end_command_exclusive": 27009,
+      "cube_id": 180,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          180,
+          4
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.04869770025834441,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 271,
+      "start_command": 27065,
+      "end_command_exclusive": 27067,
+      "cube_id": 108,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          108,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.06298290006816387,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 272,
+      "start_command": 27212,
+      "end_command_exclusive": 27214,
+      "cube_id": 108,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07851980021223426,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 273,
+      "start_command": 27225,
+      "end_command_exclusive": 27227,
+      "cube_id": 248,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          248,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.06017549987882376,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 274,
+      "start_command": 27284,
+      "end_command_exclusive": 27286,
+      "cube_id": 243,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07380709983408451,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 275,
+      "start_command": 27311,
+      "end_command_exclusive": 27313,
+      "cube_id": 593,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0621225000359118,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 276,
+      "start_command": 27366,
+      "end_command_exclusive": 27368,
+      "cube_id": 124,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07197210006415844,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 277,
+      "start_command": 27399,
+      "end_command_exclusive": 27401,
+      "cube_id": 40,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08643519971519709,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 278,
+      "start_command": 27569,
+      "end_command_exclusive": 27571,
+      "cube_id": 305,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 3,
+      "rejected_transitions": 4,
+      "route": [
+        [
+          305,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.0480617000721395,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 279,
+      "start_command": 27722,
+      "end_command_exclusive": 27724,
+      "cube_id": 108,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07973320037126541,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 280,
+      "start_command": 27773,
+      "end_command_exclusive": 27775,
+      "cube_id": 395,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.06005239998921752,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 281,
+      "start_command": 28144,
+      "end_command_exclusive": 28146,
+      "cube_id": 299,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 1,
+      "route": [
+        [
+          299,
+          2
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.07130319997668266,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 282,
+      "start_command": 28153,
+      "end_command_exclusive": 28155,
+      "cube_id": 328,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 10,
+      "rejected_transitions": 1,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.08906150003895164,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 283,
+      "start_command": 28230,
+      "end_command_exclusive": 28232,
+      "cube_id": 380,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          380,
+          1
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.058625600300729275,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 284,
+      "start_command": 28426,
+      "end_command_exclusive": 28428,
+      "cube_id": 555,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          555,
+          0
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.053947999607771635,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 285,
+      "start_command": 28772,
+      "end_command_exclusive": 28774,
+      "cube_id": 108,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 3,
+      "route": [
+        [
+          108,
+          5
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.05935590015724301,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 286,
+      "start_command": 28955,
+      "end_command_exclusive": 28957,
+      "cube_id": 215,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.07407480012625456,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 287,
+      "start_command": 29027,
+      "end_command_exclusive": 29029,
+      "cube_id": 461,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 7,
+      "rejected_transitions": 0,
+      "route": [
+        [
+          461,
+          3
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.06992350006476045,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 288,
+      "start_command": 29041,
+      "end_command_exclusive": 29043,
+      "cube_id": 325,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 4,
+      "rejected_transitions": 4,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.111769899725914,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 289,
+      "start_command": 29056,
+      "end_command_exclusive": 29058,
+      "cube_id": 395,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 5,
+      "rejected_transitions": 2,
+      "route": [
+        [
+          395,
+          1
+        ]
+      ],
+      "new_length": 1,
+      "elapsed_seconds": 0.08756389981135726,
+      "result": "shorter_route_found"
+    },
+    {
+      "rank": 290,
+      "start_command": 29388,
+      "end_command_exclusive": 29390,
+      "cube_id": 422,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 12,
+      "rejected_transitions": 0,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.13295029988512397,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 291,
+      "start_command": 29569,
+      "end_command_exclusive": 29571,
+      "cube_id": 555,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.04924720013514161,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 292,
+      "start_command": 29661,
+      "end_command_exclusive": 29663,
+      "cube_id": 380,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 6,
+      "rejected_transitions": 3,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.05701770028099418,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 293,
+      "start_command": 29715,
+      "end_command_exclusive": 29717,
+      "cube_id": 466,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.056935000233352184,
+      "result": "frontier_exhausted_or_budget"
+    },
+    {
+      "rank": 294,
+      "start_command": 29801,
+      "end_command_exclusive": 29803,
+      "cube_id": 325,
+      "old_length": 2,
+      "manhattan_lower_bound": 1,
+      "expanded_states": 1,
+      "legal_transitions": 8,
+      "rejected_transitions": 2,
+      "route": null,
+      "new_length": null,
+      "elapsed_seconds": 0.0841381000354886,
+      "result": "frontier_exhausted_or_budget"
+    }
+  ],
+  "proposed_segment_replacements": [
+    {
+      "start": 1186,
+      "end": 1188,
+      "cube_id": 53,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          53,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 2328,
+      "end": 2330,
+      "cube_id": 175,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          175,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 4650,
+      "end": 4652,
+      "cube_id": 292,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          292,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 5403,
+      "end": 5405,
+      "cube_id": 381,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          381,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 5670,
+      "end": 5672,
+      "cube_id": 346,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          346,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 6075,
+      "end": 6077,
+      "cube_id": 147,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          147,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 7027,
+      "end": 7029,
+      "cube_id": 436,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          436,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 7595,
+      "end": 7597,
+      "cube_id": 294,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          294,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 7652,
+      "end": 7654,
+      "cube_id": 502,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          502,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 9525,
+      "end": 9527,
+      "cube_id": 519,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          519,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 10161,
+      "end": 10163,
+      "cube_id": 193,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          193,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 10821,
+      "end": 10823,
+      "cube_id": 576,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          576,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 12198,
+      "end": 12200,
+      "cube_id": 465,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          465,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 12610,
+      "end": 12612,
+      "cube_id": 234,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          234,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 14513,
+      "end": 14515,
+      "cube_id": 494,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          494,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 15105,
+      "end": 15107,
+      "cube_id": 184,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          184,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 15462,
+      "end": 15464,
+      "cube_id": 294,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          294,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 15708,
+      "end": 15710,
+      "cube_id": 488,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          488,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 16899,
+      "end": 16901,
+      "cube_id": 197,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          197,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 17007,
+      "end": 17009,
+      "cube_id": 1,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 17196,
+      "end": 17198,
+      "cube_id": 39,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          39,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 17335,
+      "end": 17337,
+      "cube_id": 165,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          165,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 17381,
+      "end": 17383,
+      "cube_id": 450,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          450,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 17639,
+      "end": 17641,
+      "cube_id": 357,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          357,
+          1
+        ]
+      ]
+    },
+    {
+      "start": 18223,
+      "end": 18225,
+      "cube_id": 413,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          413,
+          1
+        ]
+      ]
+    },
+    {
+      "start": 18614,
+      "end": 18616,
+      "cube_id": 224,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          224,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 18778,
+      "end": 18780,
+      "cube_id": 158,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          158,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 19432,
+      "end": 19434,
+      "cube_id": 293,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          293,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 20719,
+      "end": 20721,
+      "cube_id": 502,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          502,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 21925,
+      "end": 21927,
+      "cube_id": 589,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          589,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 22756,
+      "end": 22758,
+      "cube_id": 234,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          234,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 22812,
+      "end": 22814,
+      "cube_id": 521,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          521,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 22983,
+      "end": 22985,
+      "cube_id": 638,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          638,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 23712,
+      "end": 23714,
+      "cube_id": 258,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          258,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 24848,
+      "end": 24850,
+      "cube_id": 243,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          243,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 26777,
+      "end": 26779,
+      "cube_id": 382,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          382,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 27007,
+      "end": 27009,
+      "cube_id": 180,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          180,
+          4
+        ]
+      ]
+    },
+    {
+      "start": 27065,
+      "end": 27067,
+      "cube_id": 108,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          108,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 27225,
+      "end": 27227,
+      "cube_id": 248,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          248,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 27569,
+      "end": 27571,
+      "cube_id": 305,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          305,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 28144,
+      "end": 28146,
+      "cube_id": 299,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          299,
+          2
+        ]
+      ]
+    },
+    {
+      "start": 28230,
+      "end": 28232,
+      "cube_id": 380,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          380,
+          1
+        ]
+      ]
+    },
+    {
+      "start": 28426,
+      "end": 28428,
+      "cube_id": 555,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          555,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 28772,
+      "end": 28774,
+      "cube_id": 108,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          108,
+          5
+        ]
+      ]
+    },
+    {
+      "start": 29027,
+      "end": 29029,
+      "cube_id": 461,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          461,
+          3
+        ]
+      ]
+    },
+    {
+      "start": 29056,
+      "end": 29058,
+      "cube_id": 395,
+      "old_length": 2,
+      "new_length": 1,
+      "route": [
+        [
+          395,
+          1
+        ]
+      ]
+    }
+  ],
+  "expanded_states": 1447,
+  "legal_transitions": 10474,
+  "rejected_transitions": 3029,
+  "budget_exhausted": false,
+  "elapsed_seconds": 46.6732714176178,
+  "monotonic_elapsed_seconds": 46.686999999918044,
+  "official_command_limit": 30000,
+  "verification_status": "PASS",
+  "candidate_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\multi_segment_rewrite\\JWST\\jwst_shortened_20261208T142453_690594Z.json",
+  "limits": {
+    "min_run_length": 2,
+    "max_runs": 5000,
+    "nodes_per_run": 100,
+    "total_nodes": 50000,
+    "time_limit_seconds": 120.0,
+    "route_engine": "dfs",
+    "route_time_limit_seconds": 0.2
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "experiment": "fresh_same_type_shuttle_cooperative_beam",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "excluded_tested_group_count": 15,
+  "ranking": {
+    "shuttle_legal": 304,
+    "shuttle_rejected": 971,
+    "fresh_group_count": 324,
+    "scan_timed_out": true,
+    "scan_seconds": 50.531491100089625
+  },
+  "parameters": {
+    "groups_tested": 2,
+    "beam_width": 16,
+    "max_depth": 8,
+    "per_group_proposal_limit": 700,
+    "search_seconds_limit": 30
+  },
+  "attempts": [
+    {
+      "rank": 1,
+      "shuttle": [
+        111,
+        4
+      ],
+      "freed_target": [
+        21,
+        20,
+        6
+      ],
+      "destination": [
+        20,
+        20,
+        5
+      ],
+      "focus": 1361,
+      "focus_distance": 1,
+      "precondition_cost": 0.0,
+      "stats": {
+        "proposals": 700,
+        "accepted": 181,
+        "rejected": 519,
+        "beam_nodes": 172,
+        "max_depth_reached": 2
+      },
+      "metrics": {
+        "best_focus_distance": 1,
+        "best_precondition_cost": 0.0,
+        "best_node_score": 2.5,
+        "checkpoint_score": 2.5,
+        "root_node_score": 3.15,
+        "path_kind": "exact_match_improvement"
+      },
+      "macro_path": [
+        [
+          111,
+          5
+        ]
+      ],
+      "result_matches_in_branch": 1227,
+      "net_gain_vs_global": 0
+    },
+    {
+      "rank": 2,
+      "shuttle": [
+        112,
+        1
+      ],
+      "freed_target": [
+        19,
+        16,
+        3
+      ],
+      "destination": [
+        18,
+        17,
+        3
+      ],
+      "focus": 1224,
+      "focus_distance": 2,
+      "precondition_cost": 0.0,
+      "stats": {
+        "proposals": 19,
+        "accepted": 1,
+        "rejected": 18,
+        "beam_nodes": 1,
+        "max_depth_reached": 1
+      },
+      "metrics": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 0.0,
+        "best_node_score": 5.65,
+        "checkpoint_score": 5.65,
+        "root_node_score": 5.65,
+        "path_kind": "exact_match_improvement"
+      },
+      "macro_path": [
+        [
+          112,
+          0
+        ]
+      ],
+      "result_matches_in_branch": 1227,
+      "net_gain_vs_global": 0
+    }
+  ],
+  "verified_improvement": false,
+  "best_verified_result": null
+}

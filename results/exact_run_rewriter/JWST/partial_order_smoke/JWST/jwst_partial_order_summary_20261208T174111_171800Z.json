@@ -1,0 +1,152 @@
+{
+  "algorithm": "exact partial-order inverse cancellation",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\mixed_cube_windows_4cube\\JWST\\jwst_group_shortened_20261208T143945_886934Z.json",
+  "starting_exact_typed_placements": 544,
+  "final_exact_typed_placements": 544,
+  "placement_gain": 0,
+  "source_commands": 29928,
+  "candidate_commands": 29918,
+  "commands_saved": 0,
+  "minimum_savings_required": 1,
+  "max_span": 3,
+  "max_passes": 1,
+  "cancellation_count": 5,
+  "candidate_windows_tested": 5,
+  "cancellations": [
+    {
+      "pass": 1,
+      "start": 495,
+      "end_exclusive": 498,
+      "cube": 245,
+      "removed_pair": [
+        [
+          245,
+          4
+        ],
+        [
+          245,
+          5
+        ]
+      ],
+      "intervening_actions": [
+        [
+          411,
+          0
+        ]
+      ],
+      "commands_saved": 2
+    },
+    {
+      "pass": 1,
+      "start": 654,
+      "end_exclusive": 657,
+      "cube": 120,
+      "removed_pair": [
+        [
+          120,
+          1
+        ],
+        [
+          120,
+          0
+        ]
+      ],
+      "intervening_actions": [
+        [
+          108,
+          5
+        ]
+      ],
+      "commands_saved": 2
+    },
+    {
+      "pass": 1,
+      "start": 1164,
+      "end_exclusive": 1167,
+      "cube": 55,
+      "removed_pair": [
+        [
+          55,
+          0
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "intervening_actions": [
+        [
+          290,
+          2
+        ]
+      ],
+      "commands_saved": 2
+    },
+    {
+      "pass": 1,
+      "start": 1525,
+      "end_exclusive": 1528,
+      "cube": 57,
+      "removed_pair": [
+        [
+          57,
+          4
+        ],
+        [
+          57,
+          5
+        ]
+      ],
+      "intervening_actions": [
+        [
+          576,
+          0
+        ]
+      ],
+      "commands_saved": 2
+    },
+    {
+      "pass": 1,
+      "start": 1553,
+      "end_exclusive": 1556,
+      "cube": 156,
+      "removed_pair": [
+        [
+          156,
+          1
+        ],
+        [
+          156,
+          0
+        ]
+      ],
+      "intervening_actions": [
+        [
+          190,
+          4
+        ]
+      ],
+      "commands_saved": 2
+    }
+  ],
+  "passes": [
+    {
+      "pass": 1,
+      "source_commands": 29928,
+      "commands_after_pass": 29918,
+      "commands_saved": 10,
+      "candidate_windows": 160,
+      "candidate_windows_tested": 5,
+      "non_equivalent_or_illegal_windows": 0,
+      "source_commands_replayed": 29928,
+      "timed_out": false
+    }
+  ],
+  "verification": "INSUFFICIENT_TIME_FOR_INDEPENDENT_REPLAY",
+  "candidate_result": null,
+  "stop_reason": "pass_limit_or_no_more_candidates",
+  "elapsed_seconds": 5.548721551895142,
+  "monotonic_elapsed_seconds": 5.54700000025332,
+  "time_limit_seconds": 45.0
+}

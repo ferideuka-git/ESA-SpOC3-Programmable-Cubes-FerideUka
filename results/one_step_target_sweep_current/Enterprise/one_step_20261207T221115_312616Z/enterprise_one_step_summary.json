@@ -1,0 +1,14 @@
+{
+  "algorithm": "one-step legal move exact placement sweep",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536
+  },
+  "candidates_examined": 1416,
+  "legal_moves": 286,
+  "strict_gains_found": 0,
+  "best_gain": null,
+  "candidate": null
+}

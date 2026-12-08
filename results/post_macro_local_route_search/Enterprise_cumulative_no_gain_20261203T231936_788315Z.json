@@ -1,0 +1,201 @@
+{
+  "experiment": "localized_direct_routes_after_cumulative_verified_macros",
+  "scenario": "Enterprise",
+  "starting_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\targeted_exact_route_search_20261203\\Enterprise\\macro_search\\enterprise_1226_verified_20261203T231053_497493Z.json",
+  "comparison_state": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_Enterprise_seed_99999_20261203T214243_091182Z\\enterprise_seed_99999_result.json",
+  "starting_exact_placements": 1226,
+  "search": {
+    "changed_cube_ids": [
+      57,
+      132,
+      293,
+      382,
+      457,
+      510,
+      1097,
+      1150
+    ],
+    "local_candidates": 10,
+    "routes_tested": 10,
+    "nodes": 247,
+    "proposals": 1482,
+    "accepted": 955,
+    "rejected": 527,
+    "time_limit_seconds": 18,
+    "elapsed_seconds": 0.896,
+    "timed_out": false
+  },
+  "attempts": [
+    {
+      "cube_id": 510,
+      "type": 3,
+      "distance_to_empty_target": 3,
+      "distance_to_changed_area": 0,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 80,
+        "proposals": 480,
+        "accepted": 343,
+        "rejected": 137,
+        "simulator_initialization_seconds": 0.056343600153923035,
+        "path_reposition_moves": 271,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 1150,
+      "type": 4,
+      "distance_to_empty_target": 11,
+      "distance_to_changed_area": 0,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 80,
+        "proposals": 480,
+        "accepted": 311,
+        "rejected": 169,
+        "simulator_initialization_seconds": 0.044666299829259515,
+        "path_reposition_moves": 391,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 444,
+      "type": 0,
+      "distance_to_empty_target": 3,
+      "distance_to_changed_area": 2,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.04079629993066192,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 485,
+      "type": 3,
+      "distance_to_empty_target": 5,
+      "distance_to_changed_area": 2,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.0423486998770386,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 815,
+      "type": 2,
+      "distance_to_empty_target": 18,
+      "distance_to_changed_area": 2,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 80,
+        "proposals": 480,
+        "accepted": 301,
+        "rejected": 179,
+        "simulator_initialization_seconds": 0.060867999913170934,
+        "path_reposition_moves": 369,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 793,
+      "type": 0,
+      "distance_to_empty_target": 2,
+      "distance_to_changed_area": 3,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.037645200034603477,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 1276,
+      "type": 3,
+      "distance_to_empty_target": 2,
+      "distance_to_changed_area": 3,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.04084899998269975,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 375,
+      "type": 0,
+      "distance_to_empty_target": 3,
+      "distance_to_changed_area": 3,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.04560049995779991,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 780,
+      "type": 0,
+      "distance_to_empty_target": 4,
+      "distance_to_changed_area": 3,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.03453380009159446,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube_id": 635,
+      "type": 6,
+      "distance_to_empty_target": 10,
+      "distance_to_changed_area": 3,
+      "route_found": false,
+      "route_length": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.03826179984025657,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    }
+  ],
+  "verified_gain": null
+}

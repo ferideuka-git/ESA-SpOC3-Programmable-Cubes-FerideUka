@@ -1,0 +1,3 @@
+generation,beam_nodes_expanded,candidate_states,beam_size_next,beam_width_limit,max_exact_matches_seen,best_verified_matches,max_reachable_focus_goals,best_assignment_cost,proposals,legal_proposals,rejected_proposals,route_cache_hits,unique_states_seen,elapsed_seconds
+1,1,7,4,6,782,782,0,3019,1000,370,630,9,8,22.646527800010517
+2,4,11,4,6,782,782,0,3019,2500,924,1576,28,19,88.30662629997823

@@ -1,0 +1,28 @@
+{
+  "experiment": "extended_restoration_of_cube375_target_macro",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\targeted_exact_route_search_20261203\\Enterprise\\macro_search\\enterprise_1225_verified_20261203T224043_795203Z.json",
+  "baseline_exact_placements": 1225,
+  "focus_cube": 375,
+  "focus_target": [
+    21,
+    29,
+    4
+  ],
+  "search_counters": {
+    "search_nodes": 137,
+    "target_actions_accepted": 0,
+    "target_actions_rejected": 0,
+    "helper_actions_proposed": 137,
+    "helper_actions_accepted": 137,
+    "helper_actions_rejected": 0,
+    "restore_actions_accepted": 0,
+    "complete_target_macros": 0,
+    "verified_placement_gains": 0
+  },
+  "terminals_found": 0,
+  "terminals_analyzed": 0,
+  "terminals": [],
+  "verified_improvement": null,
+  "elapsed_seconds": 10.031
+}

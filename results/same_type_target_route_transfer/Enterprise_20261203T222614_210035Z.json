@@ -1,0 +1,199 @@
+{
+  "experiment": "same_type_target_shuttle_then_single_cube_route",
+  "scenario": "Enterprise",
+  "starting_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_Enterprise_seed_99999_20261203T214243_091182Z\\enterprise_seed_99999_result.json",
+  "starting_placements": 1223,
+  "search": {
+    "baseline_matches": 1223,
+    "legal_shuttles_ranked": 288,
+    "shuttle_candidates_tested": 4,
+    "focus_routes_tested": 8,
+    "route_nodes": 107,
+    "route_proposals": 642,
+    "route_accepted": 375,
+    "route_rejected": 267,
+    "time_limit_seconds": 18,
+    "timed_out": false,
+    "elapsed_search_seconds": 1.417,
+    "new_best_found": false
+  },
+  "attempts": [
+    {
+      "shuttle_cube_id": 1097,
+      "shuttle_move_id": 5,
+      "freed_target": [
+        23,
+        28,
+        3
+      ],
+      "focus_cube_id": 57,
+      "focus_start_distance": 1,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.07593520008958876,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 1097,
+      "shuttle_move_id": 5,
+      "freed_target": [
+        23,
+        28,
+        3
+      ],
+      "focus_cube_id": 793,
+      "focus_start_distance": 3,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.06472079991362989,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 1443,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        21,
+        7,
+        7
+      ],
+      "focus_cube_id": 1171,
+      "focus_start_distance": 1,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.07073060004040599,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 1443,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        21,
+        7,
+        7
+      ],
+      "focus_cube_id": 250,
+      "focus_start_distance": 4,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 100,
+        "proposals": 600,
+        "accepted": 375,
+        "rejected": 225,
+        "simulator_initialization_seconds": 0.06056110002100468,
+        "path_reposition_moves": 485,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 44,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        29,
+        10,
+        7
+      ],
+      "focus_cube_id": 535,
+      "focus_start_distance": 2,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.06256980006583035,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 44,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        29,
+        10,
+        7
+      ],
+      "focus_cube_id": 481,
+      "focus_start_distance": 3,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.07630089996382594,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 226,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        23,
+        19,
+        4
+      ],
+      "focus_cube_id": 610,
+      "focus_start_distance": 2,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.07356689986772835,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "shuttle_cube_id": 226,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        23,
+        19,
+        4
+      ],
+      "focus_cube_id": 1285,
+      "focus_start_distance": 3,
+      "path_found": false,
+      "route": null,
+      "route_stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.07362600020132959,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    }
+  ],
+  "verified_macro": null
+}

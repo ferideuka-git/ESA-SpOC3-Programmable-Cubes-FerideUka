@@ -1,0 +1,16 @@
+{
+  "scenario": "JWST",
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261208T000030_808529Z\\jwst_scaffold_mobility_candidate.json",
+  "sha256": "42dd55bbe35d6d6270c1b5a41696d82299b7c826b4ef66ab81ebdfe288431e22",
+  "correct_cubes": 538,
+  "total_cubes": 643,
+  "commands": 29959,
+  "command_limit": 30000,
+  "all_commands_accepted": true,
+  "saved_positions_match": true,
+  "udp_positions_match": true,
+  "fitness_saved": -0.6473063925925926,
+  "fitness_replayed": -0.6473063925925926,
+  "all_positions_and_types_match_target": false,
+  "elapsed_seconds": 13.866673900280148
+}

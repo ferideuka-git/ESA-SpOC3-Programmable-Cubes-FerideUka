@@ -1,0 +1,6 @@
+iteration,proposals,legal,rejected,destroy_op,repair_op,group_size,parking_routes,repair_routes,macro_commands,candidate_matches,current_matches,best_matches,candidate_blockers,candidate_assignment_cost,temperature,accepted,new_best_rank,archive_size
+1,73,8,65,regional_group,target_frontier,53,4,0,4,779,779,781,48,3029,2.2,1,0,3
+2,173,12,161,free_target_shell,open_same_type_goals,63,0,1,1,779,779,781,47,3029,2.2,1,0,4
+3,273,25,248,regional_group,open_same_type_goals,44,3,1,5,777,779,781,46,3030,2.2,0,0,5
+4,351,30,321,regional_group,target_frontier,46,2,0,2,778,778,781,47,3031,1.534888,1,0,6
+5,400,32,368,free_target_shell,open_same_type_goals,63,1,1,2,777,778,781,47,3032,1.534888,0,0,7

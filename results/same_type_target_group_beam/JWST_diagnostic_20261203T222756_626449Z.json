@@ -1,0 +1,54 @@
+{
+  "experiment": "neutral_same_type_target_shuttle_then_precondition_group_beam",
+  "scenario": "JWST",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_exact_placements": 508,
+  "shuttle": {
+    "cube_id": 116,
+    "move_id": 0,
+    "legal": true,
+    "freed_target": [
+      8,
+      10,
+      2
+    ],
+    "destination": [
+      8,
+      11,
+      2
+    ]
+  },
+  "focus_cube_id": 374,
+  "focus_type": 1,
+  "focus_start": [
+    8,
+    10,
+    1
+  ],
+  "focus_start_distance": 1,
+  "limits": {
+    "seconds": 14,
+    "proposals": 3000,
+    "beam_width": 8,
+    "depth": 8,
+    "active_limit": 40
+  },
+  "search": {
+    "proposals": 1412,
+    "accepted": 248,
+    "rejected": 1164,
+    "beam_nodes": 213,
+    "max_depth_reached": 2
+  },
+  "beam_details": {
+    "best_focus_distance": 1,
+    "best_precondition_cost": 0.0,
+    "best_node_score": 2.5,
+    "checkpoint_score": 2.5,
+    "root_node_score": 9.5,
+    "path_kind": "heuristic_checkpoint"
+  },
+  "net_gain_found": false,
+  "final_exact_placements": 508,
+  "reason": "bounded coordinated-group beam found no net exact-placement improvement"
+}

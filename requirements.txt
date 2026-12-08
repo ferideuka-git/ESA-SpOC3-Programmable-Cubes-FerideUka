@@ -1,0 +1,6 @@
+# Verified with CPython 3.11.4 on Windows x64.
+# Direct third-party imports used by the project Python source files.
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+numba==0.68.1

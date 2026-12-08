@@ -1,0 +1,134 @@
+{
+  "algorithm": "Goal-first group arrangement with bidirectional ESA-validated search",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\jwst_global_best_start.json",
+  "dependency_group": [
+    78,
+    263
+  ],
+  "group_initial_positions": {
+    "78": [
+      12,
+      8,
+      7
+    ],
+    "263": [
+      12,
+      8,
+      3
+    ]
+  },
+  "group_assigned_target_positions": {
+    "78": [
+      12,
+      8,
+      3
+    ],
+    "263": [
+      13,
+      9,
+      4
+    ]
+  },
+  "global_assignment_cost": 754,
+  "baseline_exact_typed_placements": 508,
+  "goal_variants_tried": [
+    {
+      "goal_positions": [
+        [
+          12,
+          8,
+          3
+        ],
+        [
+          13,
+          9,
+          4
+        ]
+      ],
+      "proposals": 108,
+      "legal_transitions": 2,
+      "rejected_transitions": 106,
+      "expanded_forward": 1,
+      "expanded_backward": 1,
+      "states_forward": 3,
+      "states_backward": 1,
+      "inverse_restores": 2,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 0,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 1,
+      "max_backward_depth": 0,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          12,
+          8,
+          2
+        ],
+        [
+          13,
+          9,
+          4
+        ]
+      ],
+      "proposals": 300,
+      "legal_transitions": 6,
+      "rejected_transitions": 294,
+      "expanded_forward": 1,
+      "expanded_backward": 3,
+      "states_forward": 3,
+      "states_backward": 3,
+      "inverse_restores": 2,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 4,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 1,
+      "max_backward_depth": 2,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          12,
+          10,
+          4
+        ],
+        [
+          13,
+          9,
+          4
+        ]
+      ],
+      "proposals": 108,
+      "legal_transitions": 2,
+      "rejected_transitions": 106,
+      "expanded_forward": 1,
+      "expanded_backward": 1,
+      "states_forward": 3,
+      "states_backward": 1,
+      "inverse_restores": 2,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 0,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 1,
+      "max_backward_depth": 0,
+      "meeting": false,
+      "status": "no_meeting"
+    }
+  ],
+  "parameters": {
+    "proposals_per_goal": 900,
+    "states_per_goal": 1400,
+    "max_depth_per_side": 4,
+    "max_goal_variants": 3,
+    "fixed_outside_group": true
+  },
+  "elapsed_search_seconds": 0.40364659996703267,
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\goal_first_JWST_seed_2026_20261205T123044_402723Z\\jwst_goal_first_result.json"
+}

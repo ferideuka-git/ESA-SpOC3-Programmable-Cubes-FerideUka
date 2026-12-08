@@ -1,0 +1,4030 @@
+{
+  "audited_result_files": 43,
+  "replay_pass_count": 43,
+  "replay_fail_count": 0,
+  "completed_search_runs": 42,
+  "zero_proposal_runs": 1,
+  "fitness_calls_during_independent_audit": 43,
+  "results": [
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_Enterprise_group48_seed_2026_20261121T231519_997296Z\\enterprise_group48_seed_2026.json",
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2028,
+      "replay_accepted": 2028,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.38968582159624426,
+      "official_fitness_replayed": -0.38968582159624426,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 467,
+      "rejected_proposals": 1933,
+      "acceptance_rate": 0.19458333333333333,
+      "elapsed_seconds": 111.76335370005108,
+      "fitness_evaluations_in_run": 2,
+      "macros": 10,
+      "joint_nodes_expanded": 10,
+      "route_nodes_expanded": 66,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 4,
+        "release_correct_shell": 4,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_Enterprise_group48_seed_2026_20261121T232807_619250Z\\enterprise_group48_seed_2026.json",
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2034,
+      "replay_accepted": 2034,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896771830985916,
+      "official_fitness_replayed": -0.3896771830985916,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 271,
+      "rejected_proposals": 2129,
+      "acceptance_rate": 0.11291666666666667,
+      "elapsed_seconds": 70.40303819999099,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 46,
+      "route_nodes_expanded": 64,
+      "repeated_states": 3,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 3,
+        "release_correct_shell": 1,
+        "type_region_bundle": 4
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_Enterprise_group48_seed_2026_20261122T024022_551340Z\\enterprise_group48_seed_2026.json",
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2026,
+      "replay_accepted": 2026,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896887010954617,
+      "official_fitness_replayed": -0.3896887010954617,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": false,
+      "run_status": "NO_PROPOSALS_TIME_LIMIT",
+      "proposals": 0,
+      "legal_proposals": 0,
+      "rejected_proposals": 0,
+      "acceptance_rate": 0,
+      "elapsed_seconds": 10823.995220300043,
+      "fitness_evaluations_in_run": 2,
+      "macros": 0,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 0,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_retry_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_retry_20261122\\cooperative_Enterprise_group48_seed_2026_20261122T182105_087146Z\\enterprise_group48_seed_2026.json",
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2034,
+      "replay_accepted": 2034,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896771830985916,
+      "official_fitness_replayed": -0.3896771830985916,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 270,
+      "rejected_proposals": 2130,
+      "acceptance_rate": 0.1125,
+      "elapsed_seconds": 81.75471410003956,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 46,
+      "route_nodes_expanded": 64,
+      "repeated_states": 3,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 3,
+        "release_correct_shell": 1,
+        "type_region_bundle": 4
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_Enterprise_group48_seed_12345_20261121T231145_260233Z\\enterprise_group48_seed_12345.json",
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2028,
+      "replay_accepted": 2028,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.38968582159624426,
+      "official_fitness_replayed": -0.38968582159624426,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 471,
+      "rejected_proposals": 1929,
+      "acceptance_rate": 0.19625,
+      "elapsed_seconds": 107.90862899995409,
+      "fitness_evaluations_in_run": 2,
+      "macros": 10,
+      "joint_nodes_expanded": 10,
+      "route_nodes_expanded": 63,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 4,
+        "release_correct_shell": 0,
+        "type_region_bundle": 6
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_Enterprise_group48_seed_12345_20261121T232548_447481Z\\enterprise_group48_seed_12345.json",
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2029,
+      "replay_accepted": 2029,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896843818466355,
+      "official_fitness_replayed": -0.3896843818466355,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 233,
+      "rejected_proposals": 2167,
+      "acceptance_rate": 0.09708333333333333,
+      "elapsed_seconds": 61.57729070005007,
+      "fitness_evaluations_in_run": 2,
+      "macros": 6,
+      "joint_nodes_expanded": 48,
+      "route_nodes_expanded": 49,
+      "repeated_states": 3,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 1,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_Enterprise_group48_seed_12345_20261121T233803_187033Z\\enterprise_group48_seed_12345.json",
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2029,
+      "replay_accepted": 2029,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896843818466355,
+      "official_fitness_replayed": -0.3896843818466355,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 233,
+      "rejected_proposals": 2167,
+      "acceptance_rate": 0.09708333333333333,
+      "elapsed_seconds": 61.97256949997973,
+      "fitness_evaluations_in_run": 2,
+      "macros": 6,
+      "joint_nodes_expanded": 48,
+      "route_nodes_expanded": 49,
+      "repeated_states": 3,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 1,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_balanced_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_balanced_experiments_20261121\\cooperative_Enterprise_group12_seed_52123_20261121T230114_055286Z\\enterprise_group12_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 12,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2026,
+      "replay_accepted": 2026,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896887010954617,
+      "official_fitness_replayed": -0.3896887010954617,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 279,
+      "rejected_proposals": 2121,
+      "acceptance_rate": 0.11625,
+      "elapsed_seconds": 60.629354599979706,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 60,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 0,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_balanced_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_balanced_experiments_20261121\\cooperative_Enterprise_group24_seed_52123_20261121T230216_069707Z\\enterprise_group24_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 24,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2026,
+      "replay_accepted": 2026,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896887010954617,
+      "official_fitness_replayed": -0.3896887010954617,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 454,
+      "rejected_proposals": 1946,
+      "acceptance_rate": 0.18916666666666668,
+      "elapsed_seconds": 79.98490969999693,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 52,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 1,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_balanced_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_balanced_experiments_20261121\\cooperative_Enterprise_group48_seed_52123_20261121T230340_091979Z\\enterprise_group48_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2026,
+      "replay_accepted": 2026,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896887010954617,
+      "official_fitness_replayed": -0.3896887010954617,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 481,
+      "rejected_proposals": 1919,
+      "acceptance_rate": 0.20041666666666666,
+      "elapsed_seconds": 75.93806680000853,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 38,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 2,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_Enterprise_group48_seed_52123_20261121T230906_596796Z\\enterprise_group48_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2031,
+      "replay_accepted": 2031,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896815023474179,
+      "official_fitness_replayed": -0.3896815023474179,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 432,
+      "rejected_proposals": 1968,
+      "acceptance_rate": 0.18,
+      "elapsed_seconds": 90.03594059997704,
+      "fitness_evaluations_in_run": 2,
+      "macros": 10,
+      "joint_nodes_expanded": 10,
+      "route_nodes_expanded": 67,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 3,
+        "type_region_bundle": 6
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_Enterprise_group48_seed_52123_20261121T232347_435154Z\\enterprise_group48_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2029,
+      "replay_accepted": 2029,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896843818466355,
+      "official_fitness_replayed": -0.3896843818466355,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 397,
+      "rejected_proposals": 2003,
+      "acceptance_rate": 0.16541666666666666,
+      "elapsed_seconds": 75.01974510005675,
+      "fitness_evaluations_in_run": 2,
+      "macros": 7,
+      "joint_nodes_expanded": 47,
+      "route_nodes_expanded": 59,
+      "repeated_states": 3,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 3,
+        "release_correct_shell": 2,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_size_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_size_experiments_20261121\\cooperative_Enterprise_group12_seed_52123_20261121T225533_758791Z\\enterprise_group12_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 12,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2027,
+      "replay_accepted": 2027,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896872613458529,
+      "official_fitness_replayed": -0.3896872613458529,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1500,
+      "legal_proposals": 99,
+      "rejected_proposals": 1401,
+      "acceptance_rate": 0.066,
+      "elapsed_seconds": 25.187444200040773,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 50,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 0,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_size_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_size_experiments_20261121\\cooperative_Enterprise_group24_seed_52123_20261121T225601_210220Z\\enterprise_group24_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 24,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2026,
+      "replay_accepted": 2026,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896887010954617,
+      "official_fitness_replayed": -0.3896887010954617,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1500,
+      "legal_proposals": 200,
+      "rejected_proposals": 1300,
+      "acceptance_rate": 0.13333333333333333,
+      "elapsed_seconds": 27.237535299966112,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 41,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 1,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_size_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_size_experiments_20261121\\cooperative_Enterprise_group48_seed_52123_20261121T225631_337838Z\\enterprise_group48_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2026,
+      "replay_accepted": 2026,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896887010954617,
+      "official_fitness_replayed": -0.3896887010954617,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1500,
+      "legal_proposals": 270,
+      "rejected_proposals": 1230,
+      "acceptance_rate": 0.18,
+      "elapsed_seconds": 30.811955699929968,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 34,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 1,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_Enterprise_group48_seed_52123_20261121T233615_397061Z\\enterprise_group48_seed_52123.json",
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "full_target": false,
+      "commands": 2029,
+      "replay_accepted": 2029,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.3896843818466355,
+      "official_fitness_replayed": -0.3896843818466355,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 395,
+      "rejected_proposals": 2005,
+      "acceptance_rate": 0.16458333333333333,
+      "elapsed_seconds": 51.233232800033875,
+      "fitness_evaluations_in_run": 2,
+      "macros": 7,
+      "joint_nodes_expanded": 47,
+      "route_nodes_expanded": 59,
+      "repeated_states": 3,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 3,
+        "release_correct_shell": 2,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_ISS_group48_seed_2026_20261121T231342_295442Z\\iss_group48_seed_2026.json",
+      "scenario": "ISS",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 897,
+      "replay_accepted": 897,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853504409171076,
+      "official_fitness_replayed": -0.853504409171076,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 380,
+      "rejected_proposals": 820,
+      "acceptance_rate": 0.31666666666666665,
+      "elapsed_seconds": 14.78698400000576,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 8,
+      "route_nodes_expanded": 45,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 3,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_ISS_group48_seed_2026_20261121T232654_183194Z\\iss_group48_seed_2026.json",
+      "scenario": "ISS",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 897,
+      "replay_accepted": 897,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853504409171076,
+      "official_fitness_replayed": -0.853504409171076,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 378,
+      "rejected_proposals": 822,
+      "acceptance_rate": 0.315,
+      "elapsed_seconds": 6.959322200040333,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 24,
+      "route_nodes_expanded": 34,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 3,
+        "type_region_bundle": 0
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_ISS_group48_seed_2026_20261121T233904_512209Z\\iss_group48_seed_2026.json",
+      "scenario": "ISS",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 897,
+      "replay_accepted": 897,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853504409171076,
+      "official_fitness_replayed": -0.853504409171076,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 378,
+      "rejected_proposals": 822,
+      "acceptance_rate": 0.315,
+      "elapsed_seconds": 4.8874723999761045,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 24,
+      "route_nodes_expanded": 34,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 3,
+        "type_region_bundle": 0
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_ISS_group48_seed_12345_20261121T231039_128127Z\\iss_group48_seed_12345.json",
+      "scenario": "ISS",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 897,
+      "replay_accepted": 897,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853504409171076,
+      "official_fitness_replayed": -0.853504409171076,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 344,
+      "rejected_proposals": 856,
+      "acceptance_rate": 0.2866666666666667,
+      "elapsed_seconds": 7.560197400045581,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 8,
+      "route_nodes_expanded": 38,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 6,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_ISS_group48_seed_12345_20261121T232504_839937Z\\iss_group48_seed_12345.json",
+      "scenario": "ISS",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 898,
+      "replay_accepted": 898,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853482657260435,
+      "official_fitness_replayed": -0.853482657260435,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 410,
+      "rejected_proposals": 790,
+      "acceptance_rate": 0.3416666666666667,
+      "elapsed_seconds": 6.809515499975532,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 24,
+      "route_nodes_expanded": 29,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 2,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_ISS_group48_seed_12345_20261121T233707_278912Z\\iss_group48_seed_12345.json",
+      "scenario": "ISS",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 898,
+      "replay_accepted": 898,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853482657260435,
+      "official_fitness_replayed": -0.853482657260435,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 407,
+      "rejected_proposals": 793,
+      "acceptance_rate": 0.33916666666666667,
+      "elapsed_seconds": 4.086602800060064,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 24,
+      "route_nodes_expanded": 29,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 2,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_ISS_group48_seed_52123_20261121T230752_190069Z\\iss_group48_seed_52123.json",
+      "scenario": "ISS",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 897,
+      "replay_accepted": 897,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853504409171076,
+      "official_fitness_replayed": -0.853504409171076,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 379,
+      "rejected_proposals": 821,
+      "acceptance_rate": 0.31583333333333335,
+      "elapsed_seconds": 7.101469999994151,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 8,
+      "route_nodes_expanded": 40,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 0,
+        "type_region_bundle": 6
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_patched_smoke_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_patched_smoke_20261122\\cooperative_ISS_group48_seed_52123_20261121T230708_384379Z\\iss_group48_seed_52123.json",
+      "scenario": "ISS",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 897,
+      "replay_accepted": 897,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853504409171076,
+      "official_fitness_replayed": -0.853504409171076,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 300,
+      "legal_proposals": 53,
+      "rejected_proposals": 247,
+      "acceptance_rate": 0.17666666666666667,
+      "elapsed_seconds": 3.046635700040497,
+      "fitness_evaluations_in_run": 2,
+      "macros": 3,
+      "joint_nodes_expanded": 3,
+      "route_nodes_expanded": 9,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_ISS_group48_seed_52123_20261121T232220_772009Z\\iss_group48_seed_52123.json",
+      "scenario": "ISS",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 898,
+      "replay_accepted": 898,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853482657260435,
+      "official_fitness_replayed": -0.853482657260435,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 352,
+      "rejected_proposals": 848,
+      "acceptance_rate": 0.29333333333333333,
+      "elapsed_seconds": 7.1032141000032425,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 24,
+      "route_nodes_expanded": 24,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 1,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_ISS_group48_seed_52123_20261121T233511_681160Z\\iss_group48_seed_52123.json",
+      "scenario": "ISS",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "full_target": false,
+      "commands": 898,
+      "replay_accepted": 898,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.853482657260435,
+      "official_fitness_replayed": -0.853482657260435,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 1200,
+      "legal_proposals": 355,
+      "rejected_proposals": 845,
+      "acceptance_rate": 0.29583333333333334,
+      "elapsed_seconds": 5.2226107000606135,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 24,
+      "route_nodes_expanded": 24,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 1,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_match": false
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_JWST_group48_seed_2026_20261121T231358_967642Z\\jwst_group48_seed_2026.json",
+      "scenario": "JWST",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1789,
+      "replay_accepted": 1789,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.47547905925925926,
+      "official_fitness_replayed": -0.47547905925925926,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 972,
+      "rejected_proposals": 3828,
+      "acceptance_rate": 0.2025,
+      "elapsed_seconds": 71.08472489996348,
+      "fitness_evaluations_in_run": 2,
+      "macros": 16,
+      "joint_nodes_expanded": 16,
+      "route_nodes_expanded": 129,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 6,
+        "release_correct_shell": 5,
+        "type_region_bundle": 5
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_JWST_group48_seed_2026_20261121T232706_078762Z\\jwst_group48_seed_2026.json",
+      "scenario": "JWST",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1788,
+      "replay_accepted": 1788,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.47548382222222224,
+      "official_fitness_replayed": -0.47548382222222224,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 937,
+      "rejected_proposals": 3863,
+      "acceptance_rate": 0.19520833333333334,
+      "elapsed_seconds": 55.00327289989218,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 95,
+      "route_nodes_expanded": 94,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 4,
+        "release_correct_shell": 4,
+        "type_region_bundle": 0
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_JWST_group48_seed_2026_20261121T233916_017449Z\\jwst_group48_seed_2026.json",
+      "scenario": "JWST",
+      "seed": 2026,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1788,
+      "replay_accepted": 1788,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.47548382222222224,
+      "official_fitness_replayed": -0.47548382222222224,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 931,
+      "rejected_proposals": 3869,
+      "acceptance_rate": 0.19395833333333334,
+      "elapsed_seconds": 51.89668330003042,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 95,
+      "route_nodes_expanded": 94,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 4,
+        "release_correct_shell": 4,
+        "type_region_bundle": 0
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_JWST_group48_seed_12345_20261121T231051_661030Z\\jwst_group48_seed_12345.json",
+      "scenario": "JWST",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1789,
+      "replay_accepted": 1789,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.47547905925925926,
+      "official_fitness_replayed": -0.47547905925925926,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 955,
+      "rejected_proposals": 3845,
+      "acceptance_rate": 0.19895833333333332,
+      "elapsed_seconds": 48.46126909996383,
+      "fitness_evaluations_in_run": 2,
+      "macros": 16,
+      "joint_nodes_expanded": 16,
+      "route_nodes_expanded": 126,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 4,
+        "type_region_bundle": 10
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_JWST_group48_seed_12345_20261121T232515_319029Z\\jwst_group48_seed_12345.json",
+      "scenario": "JWST",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1788,
+      "replay_accepted": 1788,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.47548382222222224,
+      "official_fitness_replayed": -0.47548382222222224,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 941,
+      "rejected_proposals": 3859,
+      "acceptance_rate": 0.19604166666666667,
+      "elapsed_seconds": 30.764646199997514,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 96,
+      "route_nodes_expanded": 85,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 3,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_JWST_group48_seed_12345_20261121T233714_780645Z\\jwst_group48_seed_12345.json",
+      "scenario": "JWST",
+      "seed": 12345,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1788,
+      "replay_accepted": 1788,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.47548382222222224,
+      "official_fitness_replayed": -0.47548382222222224,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 942,
+      "rejected_proposals": 3858,
+      "acceptance_rate": 0.19625,
+      "elapsed_seconds": 39.92532389995176,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 96,
+      "route_nodes_expanded": 85,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 3,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_balanced_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_balanced_experiments_20261121\\cooperative_JWST_group12_seed_52123_20261121T225940_454055Z\\jwst_group12_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 12,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 771,
+      "rejected_proposals": 4029,
+      "acceptance_rate": 0.160625,
+      "elapsed_seconds": 26.48758259997703,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 111,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 0,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_balanced_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_balanced_experiments_20261121\\cooperative_JWST_group24_seed_52123_20261121T230009_816850Z\\jwst_group24_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 24,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 930,
+      "rejected_proposals": 3870,
+      "acceptance_rate": 0.19375,
+      "elapsed_seconds": 25.56637089990545,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 77,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 0,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_balanced_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_balanced_experiments_20261121\\cooperative_JWST_group48_seed_52123_20261121T230037_930107Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 1083,
+      "rejected_proposals": 3717,
+      "acceptance_rate": 0.225625,
+      "elapsed_seconds": 27.843625800102018,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 76,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 1,
+        "type_region_bundle": 2
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_deep_adaptive_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_deep_adaptive_experiments_20261122\\cooperative_JWST_group48_seed_52123_20261121T230804_959848Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 1040,
+      "rejected_proposals": 3760,
+      "acceptance_rate": 0.21666666666666667,
+      "elapsed_seconds": 56.28196419996675,
+      "fitness_evaluations_in_run": 2,
+      "macros": 16,
+      "joint_nodes_expanded": 16,
+      "route_nodes_expanded": 139,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 7,
+        "release_correct_shell": 6,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_diverse_beam_smoke_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_diverse_beam_smoke_20261122\\cooperative_JWST_group48_seed_52123_20261121T233443_783907Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 600,
+      "legal_proposals": 189,
+      "rejected_proposals": 411,
+      "acceptance_rate": 0.315,
+      "elapsed_seconds": 8.934058699989691,
+      "fitness_evaluations_in_run": 2,
+      "macros": 2,
+      "joint_nodes_expanded": 12,
+      "route_nodes_expanded": 18,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 1,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_beam_experiments_20261122\\cooperative_JWST_group48_seed_52123_20261121T232235_192039Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 1207,
+      "rejected_proposals": 3593,
+      "acceptance_rate": 0.25145833333333334,
+      "elapsed_seconds": 68.26379099988844,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 95,
+      "route_nodes_expanded": 88,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 4,
+        "release_correct_shell": 1,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_pruned_smoke_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_pruned_smoke_20261122\\cooperative_JWST_group48_seed_52123_20261121T232112_142933Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 600,
+      "legal_proposals": 196,
+      "rejected_proposals": 404,
+      "acceptance_rate": 0.32666666666666666,
+      "elapsed_seconds": 18.033604299998842,
+      "fitness_evaluations_in_run": 2,
+      "macros": 2,
+      "joint_nodes_expanded": 12,
+      "route_nodes_expanded": 18,
+      "repeated_states": 1,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 0,
+        "release_correct_shell": 1,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_size_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_size_experiments_20261121\\cooperative_JWST_group12_seed_52123_20261121T225436_208025Z\\jwst_group12_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 12,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 448,
+      "rejected_proposals": 1952,
+      "acceptance_rate": 0.18666666666666668,
+      "elapsed_seconds": 15.661939200013876,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 70,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 1,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_size_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_size_experiments_20261121\\cooperative_JWST_group24_seed_52123_20261121T225454_935273Z\\jwst_group24_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 24,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 426,
+      "rejected_proposals": 1974,
+      "acceptance_rate": 0.1775,
+      "elapsed_seconds": 16.467556199990213,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 66,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 2,
+        "release_correct_shell": 1,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_size_experiments_20261121",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_size_experiments_20261121\\cooperative_JWST_group48_seed_52123_20261121T225514_433359Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": null,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 2400,
+      "legal_proposals": 455,
+      "rejected_proposals": 1945,
+      "acceptance_rate": 0.18958333333333333,
+      "elapsed_seconds": 15.820210499921814,
+      "fitness_evaluations_in_run": 2,
+      "macros": 4,
+      "joint_nodes_expanded": 0,
+      "route_nodes_expanded": 57,
+      "repeated_states": 0,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 1,
+        "release_correct_shell": 2,
+        "type_region_bundle": 1
+      },
+      "operator_match_improvements": {},
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "experiment": "cooperative_type_region_stratified_beam_experiments_20261122",
+      "result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\cooperative_type_region_stratified_beam_experiments_20261122\\cooperative_JWST_group48_seed_52123_20261121T233520_475604Z\\jwst_group48_seed_52123.json",
+      "scenario": "JWST",
+      "seed": 52123,
+      "group_size": 48,
+      "repair_action_pool_size": 8,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "full_target": false,
+      "commands": 1787,
+      "replay_accepted": 1787,
+      "replay_rejected": 0,
+      "official_fitness_saved": -0.4754885851851852,
+      "official_fitness_replayed": -0.4754885851851852,
+      "fitness_match": true,
+      "saved_positions_match": true,
+      "udp_positions_match": true,
+      "replay_status": "PASS",
+      "optimization_executed": true,
+      "run_status": "COMPLETED",
+      "proposals": 4800,
+      "legal_proposals": 1214,
+      "rejected_proposals": 3586,
+      "acceptance_rate": 0.2529166666666667,
+      "elapsed_seconds": 48.878556700074114,
+      "fitness_evaluations_in_run": 2,
+      "macros": 8,
+      "joint_nodes_expanded": 95,
+      "route_nodes_expanded": 88,
+      "repeated_states": 2,
+      "match_improvement_proposals": [],
+      "operator_uses": {
+        "target_blockers": 4,
+        "release_correct_shell": 1,
+        "type_region_bundle": 3
+      },
+      "operator_match_improvements": {
+        "target_blockers": 0,
+        "release_correct_shell": 0,
+        "type_region_bundle": 0
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_match": true
+        }
+      },
+      "errors": []
+    }
+  ]
+}

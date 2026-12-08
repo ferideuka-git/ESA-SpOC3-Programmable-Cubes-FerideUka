@@ -1,0 +1,30 @@
+ISS no-move baseline fitness: -0.000000000000
+Settings: candidates=25, legal_moves_per_candidate=25, max_proposals_per_candidate=10000, seed=52123
+Candidate 1/25: complete; proposals=97, accepted=25/25, rejected=72; fitness=0.008480305703; best_so_far=-0.000000000000
+Candidate 2/25: complete; proposals=98, accepted=25/25, rejected=73; fitness=0.000543797766; best_so_far=-0.000000000000
+Candidate 3/25: complete; proposals=111, accepted=25/25, rejected=86; fitness=-0.007392710170; best_so_far=-0.007392710170
+Candidate 4/25: complete; proposals=110, accepted=25/25, rejected=85; fitness=0.024353321576; best_so_far=-0.007392710170
+Candidate 5/25: complete; proposals=66, accepted=25/25, rejected=41; fitness=0.008480305703; best_so_far=-0.007392710170
+Candidate 6/25: complete; proposals=93, accepted=25/25, rejected=68; fitness=-0.007392710170; best_so_far=-0.007392710170
+Candidate 7/25: complete; proposals=110, accepted=25/25, rejected=85; fitness=0.008480305703; best_so_far=-0.007392710170
+Candidate 8/25: complete; proposals=117, accepted=25/25, rejected=92; fitness=0.016416813639; best_so_far=-0.007392710170
+Candidate 9/25: complete; proposals=145, accepted=25/25, rejected=120; fitness=0.000543797766; best_so_far=-0.007392710170
+Candidate 10/25: complete; proposals=104, accepted=25/25, rejected=79; fitness=0.000543797766; best_so_far=-0.007392710170
+Candidate 11/25: complete; proposals=91, accepted=25/25, rejected=66; fitness=0.000543797766; best_so_far=-0.007392710170
+Candidate 12/25: complete; proposals=124, accepted=25/25, rejected=99; fitness=-0.007392710170; best_so_far=-0.007392710170
+Candidate 13/25: complete; proposals=117, accepted=25/25, rejected=92; fitness=0.008480305703; best_so_far=-0.007392710170
+Candidate 14/25: complete; proposals=100, accepted=25/25, rejected=75; fitness=-0.007392710170; best_so_far=-0.007392710170
+Candidate 15/25: complete; proposals=112, accepted=25/25, rejected=87; fitness=0.016416813639; best_so_far=-0.007392710170
+Candidate 16/25: complete; proposals=84, accepted=25/25, rejected=59; fitness=0.024353321576; best_so_far=-0.007392710170
+Candidate 17/25: complete; proposals=103, accepted=25/25, rejected=78; fitness=0.008480305703; best_so_far=-0.007392710170
+Candidate 18/25: complete; proposals=142, accepted=25/25, rejected=117; fitness=0.016416813639; best_so_far=-0.007392710170
+Candidate 19/25: complete; proposals=107, accepted=25/25, rejected=82; fitness=0.008480305703; best_so_far=-0.007392710170
+Candidate 20/25: complete; proposals=92, accepted=25/25, rejected=67; fitness=-0.023265726044; best_so_far=-0.023265726044
+Candidate 21/25: complete; proposals=79, accepted=25/25, rejected=54; fitness=0.008480305703; best_so_far=-0.023265726044
+Candidate 22/25: complete; proposals=128, accepted=25/25, rejected=103; fitness=0.008480305703; best_so_far=-0.023265726044
+Candidate 23/25: complete; proposals=121, accepted=25/25, rejected=96; fitness=-0.007392710170; best_so_far=-0.023265726044
+Candidate 24/25: complete; proposals=104, accepted=25/25, rejected=79; fitness=0.024353321576; best_so_far=-0.023265726044
+Candidate 25/25: complete; proposals=109, accepted=25/25, rejected=84; fitness=0.024353321576; best_so_far=-0.023265726044
+Best fitness: -0.023265726044 (candidate)
+Best chromosome replay verified: -0.023265726044
+Results saved to: C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\experiments_seed_52123\Experiment_B\random_search_ISS_seed_52123.json

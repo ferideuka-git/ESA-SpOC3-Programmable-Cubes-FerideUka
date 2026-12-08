@@ -1,0 +1,17 @@
+{
+  "algorithm": "articulation-aware scaffold mobility search",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "parameters": {
+    "time_limit_seconds": 0.01
+  },
+  "search": {
+    "stop_reason": "deadline_during_warm_start_replay",
+    "source_replay_complete": false,
+    "source_commands_total": 4536,
+    "source_commands_replayed": 0,
+    "hard_wall_elapsed_seconds": 0.11369538307189941,
+    "monotonic_elapsed_seconds": 0.11000000033527613
+  },
+  "best_verified_candidate": null
+}

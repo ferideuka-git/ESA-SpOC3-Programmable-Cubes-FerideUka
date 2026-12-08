@@ -1,0 +1,416 @@
+{
+  "created_utc": "2026-12-05T17:00:01.537118+00:00",
+  "algorithm": "coordinated_target_beam",
+  "best_start_revalidation": [
+    {
+      "scenario": "JWST",
+      "result_path": "results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+      "exact_typed_placements": 508,
+      "cube_count": 643,
+      "accepted_commands": 2592,
+      "fitness": -0.7176544,
+      "official_replay_matches_saved_positions": true,
+      "udp_positions_match_replay": true,
+      "fitness_matches_saved_value": true,
+      "all_positions_and_types_match_target": false
+    },
+    {
+      "scenario": "Enterprise",
+      "result_path": "results\\goal_first_group_search\\saved_intermediate_gain\\goal_first_forward_Enterprise_20261205T151129_408118Z\\verified_global_best.json",
+      "exact_typed_placements": 1229,
+      "cube_count": 1472,
+      "accepted_commands": 4456,
+      "fitness": -0.7796760250391235,
+      "official_replay_matches_saved_positions": true,
+      "udp_positions_match_replay": true,
+      "fitness_matches_saved_value": true,
+      "all_positions_and_types_match_target": false
+    }
+  ],
+  "bounded_experiments": [
+    {
+      "scenario": "Enterprise",
+      "run_directory": "results\\coordinated_target_beam\\bounded_pilots\\coordinated_target_beam_Enterprise_20261205T164656_650224Z",
+      "focus_cubes": [
+        396,
+        669
+      ],
+      "baseline_exact": 1229,
+      "best_exact": 1229,
+      "net_gain": 0,
+      "proposals": 600,
+      "legal": 95,
+      "rejected": 505,
+      "expanded_states": 6,
+      "unique_states": 83,
+      "depths_completed": 3,
+      "frontier_widths": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "helper_candidates_seen": 77,
+      "wall_seconds": 2.966000000014901,
+      "proposals_per_second": 202.29,
+      "frontier_nodes_independently_replayed": 12,
+      "frontier_exact_count_range": [
+        1227,
+        1229
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "JWST",
+      "run_directory": "results\\coordinated_target_beam\\bounded_pilots\\coordinated_target_beam_JWST_20261205T164654_214231Z",
+      "focus_cubes": [
+        488,
+        126
+      ],
+      "baseline_exact": 508,
+      "best_exact": 508,
+      "net_gain": 0,
+      "proposals": 600,
+      "legal": 216,
+      "rejected": 384,
+      "expanded_states": 6,
+      "unique_states": 189,
+      "depths_completed": 3,
+      "frontier_widths": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "helper_candidates_seen": 190,
+      "wall_seconds": 4.028077099937946,
+      "proposals_per_second": 148.95,
+      "frontier_nodes_independently_replayed": 12,
+      "frontier_exact_count_range": [
+        506,
+        508
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "Enterprise",
+      "run_directory": "results\\coordinated_target_beam\\deeper_chain_trials\\coordinated_target_beam_Enterprise_20261205T165730_124736Z",
+      "focus_cubes": [
+        45,
+        77,
+        1252
+      ],
+      "baseline_exact": 1229,
+      "best_exact": 1229,
+      "net_gain": 0,
+      "proposals": 1950,
+      "legal": 296,
+      "rejected": 1654,
+      "expanded_states": 39,
+      "unique_states": 212,
+      "depths_completed": 20,
+      "frontier_widths": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "helper_candidates_seen": 172,
+      "wall_seconds": 9.060045500285923,
+      "proposals_per_second": 215.23,
+      "frontier_nodes_independently_replayed": 40,
+      "frontier_exact_count_range": [
+        1228,
+        1229
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "JWST",
+      "run_directory": "results\\coordinated_target_beam\\deeper_chain_trials\\coordinated_target_beam_JWST_20261205T165727_688986Z",
+      "focus_cubes": [
+        616,
+        609
+      ],
+      "baseline_exact": 508,
+      "best_exact": 508,
+      "net_gain": 0,
+      "proposals": 150,
+      "legal": 2,
+      "rejected": 148,
+      "expanded_states": 3,
+      "unique_states": 3,
+      "depths_completed": 2,
+      "frontier_widths": [
+        1,
+        2,
+        0
+      ],
+      "helper_candidates_seen": 239,
+      "wall_seconds": 4.871775500010699,
+      "proposals_per_second": 30.79,
+      "frontier_nodes_independently_replayed": 2,
+      "frontier_exact_count_range": [
+        507,
+        507
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "Enterprise",
+      "run_directory": "results\\coordinated_target_beam\\dependency_chain_trials\\coordinated_target_beam_Enterprise_20261205T164812_296987Z",
+      "focus_cubes": [
+        77,
+        1252
+      ],
+      "baseline_exact": 1229,
+      "best_exact": 1229,
+      "net_gain": 0,
+      "proposals": 3000,
+      "legal": 1101,
+      "rejected": 1899,
+      "expanded_states": 30,
+      "unique_states": 969,
+      "depths_completed": 6,
+      "frontier_widths": [
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "helper_candidates_seen": 116,
+      "wall_seconds": 15.818502799607813,
+      "proposals_per_second": 189.65,
+      "frontier_nodes_independently_replayed": 36,
+      "frontier_exact_count_range": [
+        1225,
+        1229
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "JWST",
+      "run_directory": "results\\coordinated_target_beam\\dependency_chain_trials\\coordinated_target_beam_JWST_20261205T164804_237473Z",
+      "focus_cubes": [
+        502,
+        616
+      ],
+      "baseline_exact": 508,
+      "best_exact": 508,
+      "net_gain": 0,
+      "proposals": 3000,
+      "legal": 498,
+      "rejected": 2502,
+      "expanded_states": 30,
+      "unique_states": 404,
+      "depths_completed": 7,
+      "frontier_widths": [
+        1,
+        4,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "helper_candidates_seen": 265,
+      "wall_seconds": 9.833165099844337,
+      "proposals_per_second": 305.09,
+      "frontier_nodes_independently_replayed": 40,
+      "frontier_exact_count_range": [
+        506,
+        508
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "Enterprise",
+      "run_directory": "results\\coordinated_target_beam\\helper_diverse_assignment_trials\\coordinated_target_beam_Enterprise_20261205T165504_402076Z",
+      "focus_cubes": [
+        375,
+        1361
+      ],
+      "baseline_exact": 1229,
+      "best_exact": 1229,
+      "net_gain": 0,
+      "proposals": 3000,
+      "legal": 789,
+      "rejected": 2211,
+      "expanded_states": 40,
+      "unique_states": 632,
+      "depths_completed": 6,
+      "frontier_widths": [
+        1,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "helper_candidates_seen": 270,
+      "wall_seconds": 10.201868299860507,
+      "proposals_per_second": 294.06,
+      "frontier_nodes_independently_replayed": 48,
+      "frontier_exact_count_range": [
+        1226,
+        1229
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "JWST",
+      "run_directory": "results\\coordinated_target_beam\\helper_diverse_assignment_trials\\coordinated_target_beam_JWST_20261205T165452_345336Z",
+      "focus_cubes": [
+        78,
+        205
+      ],
+      "baseline_exact": 508,
+      "best_exact": 508,
+      "net_gain": 0,
+      "proposals": 3000,
+      "legal": 955,
+      "rejected": 2045,
+      "expanded_states": 40,
+      "unique_states": 724,
+      "depths_completed": 6,
+      "frontier_widths": [
+        1,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "helper_candidates_seen": 350,
+      "wall_seconds": 15.467144000343978,
+      "proposals_per_second": 193.96,
+      "frontier_nodes_independently_replayed": 48,
+      "frontier_exact_count_range": [
+        504,
+        508
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "Enterprise",
+      "run_directory": "results\\coordinated_target_beam\\multi_target_clusters\\coordinated_target_beam_Enterprise_20261205T165030_871367Z",
+      "focus_cubes": [
+        45,
+        396,
+        669
+      ],
+      "baseline_exact": 1229,
+      "best_exact": 1229,
+      "net_gain": 0,
+      "proposals": 3000,
+      "legal": 667,
+      "rejected": 2333,
+      "expanded_states": 30,
+      "unique_states": 579,
+      "depths_completed": 6,
+      "frontier_widths": [
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "helper_candidates_seen": 87,
+      "wall_seconds": 14.859638100024313,
+      "proposals_per_second": 201.89,
+      "frontier_nodes_independently_replayed": 36,
+      "frontier_exact_count_range": [
+        1224,
+        1229
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    },
+    {
+      "scenario": "JWST",
+      "run_directory": "results\\coordinated_target_beam\\multi_target_clusters\\coordinated_target_beam_JWST_20261205T165021_626075Z",
+      "focus_cubes": [
+        302,
+        502,
+        616,
+        609
+      ],
+      "baseline_exact": 508,
+      "best_exact": 508,
+      "net_gain": 0,
+      "proposals": 3000,
+      "legal": 164,
+      "rejected": 2836,
+      "expanded_states": 30,
+      "unique_states": 122,
+      "depths_completed": 6,
+      "frontier_widths": [
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "helper_candidates_seen": 312,
+      "wall_seconds": 12.239437399897724,
+      "proposals_per_second": 245.11,
+      "frontier_nodes_independently_replayed": 36,
+      "frontier_exact_count_range": [
+        504,
+        508
+      ],
+      "frontier_paths_legal_and_positions_match": true
+    }
+  ],
+  "all_frontier_replays_passed": true,
+  "aggregate": {
+    "runs": 10,
+    "baseline_exact_placements": {
+      "JWST": 508,
+      "Enterprise": 1229,
+      "ISS_preserved": 148
+    },
+    "best_exact_placements_after_runs": {
+      "JWST": 508,
+      "Enterprise": 1229,
+      "ISS_preserved": 148
+    },
+    "verified_net_gain": 0,
+    "proposal_attempts": 21300,
+    "legal_transitions": 4783,
+    "rejected_transitions": 16517,
+    "expanded_states": 254,
+    "unique_states_summed_across_runs": 3917,
+    "frontier_nodes_replayed": 310,
+    "wall_seconds_summed_across_runs": 99.34565379982814,
+    "proposal_rate_across_all_runs": 214.4,
+    "placement_gain_found": false,
+    "all_frontier_paths_legal_and_reproduced_saved_positions": true
+  }
+}

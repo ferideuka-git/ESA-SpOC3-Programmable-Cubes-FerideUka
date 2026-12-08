@@ -1,0 +1,4 @@
+scenario,cubes,exact,misplaced,misplaced_articulation_connectivity_locked,misplaced_nonarticulation,all_graph_articulations
+ISS,148,142,6,3,3,9
+JWST,643,437,206,113,93,177
+Enterprise,1472,808,664,301,363,471

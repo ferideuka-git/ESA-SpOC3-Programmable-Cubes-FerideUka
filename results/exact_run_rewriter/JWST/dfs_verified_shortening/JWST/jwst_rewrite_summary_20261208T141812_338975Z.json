@@ -1,0 +1,88 @@
+{
+  "algorithm": "exact one-cube-run path rewriting",
+  "route_engine": "dfs",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261208T091738_762329Z\\jwst_scaffold_mobility_candidate.json",
+  "starting_exact_typed_placements": 544,
+  "final_exact_typed_placements": 544,
+  "exact_placement_gain": 0,
+  "source_commands": 29999,
+  "candidate_commands": 29998,
+  "commands_saved": 1,
+  "runs_eligible": 85,
+  "runs_with_shortening_lower_bound": 85,
+  "runs_searched": 1,
+  "ranked_runs_skipped": 82,
+  "successful_segment_replacements": 1,
+  "tested_segments": [
+    {
+      "rank": 82,
+      "start_command": 9412,
+      "end_command_exclusive": 9416,
+      "cube_id": 180,
+      "old_length": 4,
+      "manhattan_lower_bound": 2,
+      "expanded_states": 9,
+      "legal_transitions": 65,
+      "rejected_transitions": 16,
+      "route": [
+        [
+          180,
+          0
+        ],
+        [
+          180,
+          0
+        ],
+        [
+          180,
+          2
+        ]
+      ],
+      "new_length": 3,
+      "elapsed_seconds": 0.3756634001620114,
+      "result": "shorter_route_found"
+    }
+  ],
+  "proposed_segment_replacements": [
+    {
+      "start": 9412,
+      "end": 9416,
+      "cube_id": 180,
+      "old_length": 4,
+      "new_length": 3,
+      "route": [
+        [
+          180,
+          0
+        ],
+        [
+          180,
+          0
+        ],
+        [
+          180,
+          2
+        ]
+      ]
+    }
+  ],
+  "expanded_states": 9,
+  "legal_transitions": 65,
+  "rejected_transitions": 16,
+  "budget_exhausted": false,
+  "elapsed_seconds": 16.195016860961914,
+  "monotonic_elapsed_seconds": 16.186999999918044,
+  "official_command_limit": 30000,
+  "verification_status": "PASS",
+  "candidate_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\dfs_verified_shortening\\JWST\\jwst_shortened_20261208T141812_256195Z.json",
+  "limits": {
+    "min_run_length": 4,
+    "max_runs": 1,
+    "nodes_per_run": 500,
+    "total_nodes": 500,
+    "time_limit_seconds": 90.0,
+    "route_engine": "dfs",
+    "route_time_limit_seconds": 5.0
+  }
+}

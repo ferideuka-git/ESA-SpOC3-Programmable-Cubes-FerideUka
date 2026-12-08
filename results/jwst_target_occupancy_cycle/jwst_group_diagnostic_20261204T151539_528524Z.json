@@ -1,0 +1,52 @@
+{
+  "experiment": "JWST_wrong_type_occupancy_group_beam",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "focus_cube": 488,
+  "blocker_cube": 96,
+  "blocker_move": [
+    96,
+    4
+  ],
+  "focus_target": [
+    9,
+    15,
+    2
+  ],
+  "search_parameters": {
+    "beam_width": 24,
+    "max_depth": 10,
+    "active_limit": 110,
+    "proposal_limit": 6500,
+    "deadline_seconds": 24
+  },
+  "stats": {
+    "proposals": 6500,
+    "accepted": 1229,
+    "rejected": 5271,
+    "beam_nodes": 1075,
+    "max_depth_reached": 2
+  },
+  "focus_metrics": {
+    "best_focus_distance": 1,
+    "best_precondition_cost": 7.0,
+    "best_node_score": 10.15,
+    "checkpoint_score": 10.15,
+    "root_node_score": 20.25,
+    "path_kind": "heuristic_checkpoint"
+  },
+  "macro_path": [
+    [
+      265,
+      0
+    ],
+    [
+      488,
+      3
+    ]
+  ],
+  "focus_score": 507,
+  "search_elapsed_seconds": 22.638688700040802,
+  "status": "no_exact_target_gain_from_bounded_group_search"
+}

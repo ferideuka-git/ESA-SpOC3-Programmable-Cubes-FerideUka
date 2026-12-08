@@ -1,0 +1,143 @@
+{
+  "scenario": "ISS",
+  "source_checkpoint": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\occupied_target_chain_planner\\checkpoints\\iss_verified_144_warm_start.json",
+  "correct_cubes": 144,
+  "incorrect_cubes": 4,
+  "commands": 1004,
+  "official_fitness": -0.9464150499706057,
+  "replay_status": "PASS",
+  "udp_position_match": true,
+  "all_positions_and_types_match_target": false,
+  "remaining_cubes": [
+    {
+      "cube_id": 126,
+      "cube_type": 0,
+      "actual_position": [
+        8,
+        1,
+        -1
+      ],
+      "assigned_missing_target": [
+        9,
+        5,
+        5
+      ],
+      "manhattan_assignment_cost": 11,
+      "is_face_graph_articulation": true,
+      "legal_move_ids_now": [],
+      "target_occupant_cube_id": null,
+      "target_occupant_cube_type": null
+    },
+    {
+      "cube_id": 145,
+      "cube_type": 0,
+      "actual_position": [
+        8,
+        1,
+        -2
+      ],
+      "assigned_missing_target": [
+        1,
+        5,
+        5
+      ],
+      "manhattan_assignment_cost": 18,
+      "is_face_graph_articulation": false,
+      "legal_move_ids_now": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "target_occupant_cube_id": null,
+      "target_occupant_cube_type": null
+    },
+    {
+      "cube_id": 3,
+      "cube_type": 2,
+      "actual_position": [
+        0,
+        3,
+        4
+      ],
+      "assigned_missing_target": [
+        3,
+        5,
+        4
+      ],
+      "manhattan_assignment_cost": 5,
+      "is_face_graph_articulation": false,
+      "legal_move_ids_now": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target_occupant_cube_id": null,
+      "target_occupant_cube_type": null
+    },
+    {
+      "cube_id": 46,
+      "cube_type": 2,
+      "actual_position": [
+        8,
+        1,
+        0
+      ],
+      "assigned_missing_target": [
+        3,
+        4,
+        3
+      ],
+      "manhattan_assignment_cost": 11,
+      "is_face_graph_articulation": true,
+      "legal_move_ids_now": [],
+      "target_occupant_cube_id": null,
+      "target_occupant_cube_type": null
+    }
+  ],
+  "missing_targets": [
+    {
+      "cube_type": 0,
+      "target_position": [
+        9,
+        5,
+        5
+      ],
+      "occupant_cube_id": null,
+      "occupant_cube_type": null
+    },
+    {
+      "cube_type": 0,
+      "target_position": [
+        1,
+        5,
+        5
+      ],
+      "occupant_cube_id": null,
+      "occupant_cube_type": null
+    },
+    {
+      "cube_type": 2,
+      "target_position": [
+        3,
+        5,
+        4
+      ],
+      "occupant_cube_id": null,
+      "occupant_cube_type": null
+    },
+    {
+      "cube_type": 2,
+      "target_position": [
+        3,
+        4,
+        3
+      ],
+      "occupant_cube_id": null,
+      "occupant_cube_type": null
+    }
+  ]
+}

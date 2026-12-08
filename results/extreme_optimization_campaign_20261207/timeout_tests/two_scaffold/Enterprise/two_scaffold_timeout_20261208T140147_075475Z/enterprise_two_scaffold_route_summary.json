@@ -1,0 +1,20 @@
+{
+  "algorithm": "two-scaffold coordinated target-route search",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "parameters": {
+    "time_limit_seconds": 0.01,
+    "deadline_scope": "end_to_end_dual_clock"
+  },
+  "search": {
+    "stop_reason": "deadline_during_warm_start_replay",
+    "source_replay_complete": false,
+    "source_commands_total": 4536,
+    "source_commands_replayed": 0,
+    "hard_wall_elapsed_seconds": 0.07081031799316406,
+    "monotonic_elapsed_seconds": 0.06300000008195639,
+    "counters": {},
+    "route_tests": []
+  },
+  "best_verified_candidate": null
+}

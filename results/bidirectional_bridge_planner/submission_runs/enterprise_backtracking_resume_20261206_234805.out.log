@@ -1,0 +1,68 @@
+reverse Enterprise: resumed 100001 proposals, current suffix=18688, best overlap=1233
+connector Enterprise anchor=0: resumed 100000 proposals, current overlap=1251/1472, best=1251
+connector Enterprise anchor=0: backtracked to 16265 moves; best overlap=1251
+connector Enterprise anchor=0: overlap=1252/1472 proposals=339528
+connector Enterprise anchor=0: overlap=1253/1472 proposals=340191
+connector Enterprise anchor=0: overlap=1254/1472 proposals=343939
+connector Enterprise anchor=0: overlap=1255/1472 proposals=347697
+connector Enterprise anchor=0: overlap=1256/1472 proposals=348724
+connector Enterprise anchor=0: overlap=1257/1472 proposals=349040
+connector Enterprise anchor=0: overlap=1258/1472 proposals=349045
+connector Enterprise anchor=0: overlap=1259/1472 proposals=349137
+connector Enterprise anchor=0: overlap=1260/1472 proposals=349613
+connector Enterprise anchor=0: overlap=1261/1472 proposals=349646
+connector Enterprise anchor=0: overlap=1262/1472 proposals=350766
+connector Enterprise anchor=0: overlap=1263/1472 proposals=351053
+connector Enterprise anchor=0: overlap=1264/1472 proposals=352191
+connector Enterprise anchor=0: overlap=1265/1472 proposals=352530
+connector Enterprise anchor=0: overlap=1266/1472 proposals=354395
+connector Enterprise anchor=0: overlap=1267/1472 proposals=357002
+connector Enterprise anchor=0: overlap=1268/1472 proposals=357670
+connector Enterprise anchor=0: overlap=1269/1472 proposals=357823
+connector Enterprise anchor=0: overlap=1270/1472 proposals=360304
+connector Enterprise anchor=0: overlap=1271/1472 proposals=361665
+connector Enterprise anchor=0: overlap=1272/1472 proposals=361837
+connector Enterprise anchor=0: overlap=1273/1472 proposals=362275
+connector Enterprise anchor=0: overlap=1274/1472 proposals=362278
+connector Enterprise anchor=0: overlap=1275/1472 proposals=363410
+connector Enterprise anchor=0: overlap=1276/1472 proposals=367843
+connector Enterprise anchor=0: overlap=1277/1472 proposals=368080
+connector Enterprise anchor=0: overlap=1278/1472 proposals=369584
+connector Enterprise anchor=0: overlap=1279/1472 proposals=371627
+connector Enterprise anchor=0: overlap=1280/1472 proposals=377294
+connector Enterprise anchor=0: overlap=1281/1472 proposals=377838
+connector Enterprise anchor=0: overlap=1282/1472 proposals=380254
+connector Enterprise anchor=0: overlap=1283/1472 proposals=380291
+connector Enterprise anchor=0: overlap=1284/1472 proposals=381710
+connector Enterprise anchor=0: overlap=1285/1472 proposals=381904
+connector Enterprise anchor=0: overlap=1286/1472 proposals=382806
+connector Enterprise anchor=0: overlap=1287/1472 proposals=382951
+connector Enterprise anchor=0: overlap=1288/1472 proposals=383443
+connector Enterprise anchor=0: overlap=1289/1472 proposals=384426
+connector Enterprise anchor=0: overlap=1290/1472 proposals=385703
+connector Enterprise anchor=0: overlap=1291/1472 proposals=386271
+connector Enterprise anchor=0: overlap=1292/1472 proposals=386692
+connector Enterprise anchor=0: overlap=1293/1472 proposals=387887
+connector Enterprise anchor=0: overlap=1294/1472 proposals=388801
+connector Enterprise anchor=0: overlap=1295/1472 proposals=390578
+connector Enterprise anchor=0: overlap=1296/1472 proposals=391954
+connector Enterprise anchor=0: overlap=1297/1472 proposals=392416
+connector Enterprise anchor=1: resumed 100000 proposals, current overlap=1272/1472, best=1272
+connector Enterprise anchor=2: resumed 100000 proposals, current overlap=1271/1472, best=1272
+connector Enterprise anchor=3: resumed 81000 proposals, current overlap=1255/1472, best=1255
+connector Enterprise anchor=3: overlap=1256/1472 proposals=271629
+connector Enterprise anchor=3: overlap=1257/1472 proposals=271887
+connector Enterprise anchor=3: overlap=1258/1472 proposals=271919
+connector Enterprise anchor=3: overlap=1259/1472 proposals=271945
+connector Enterprise anchor=3: overlap=1260/1472 proposals=271977
+connector Enterprise anchor=3: overlap=1261/1472 proposals=272137
+connector Enterprise anchor=3: overlap=1262/1472 proposals=272388
+connector Enterprise anchor=3: overlap=1263/1472 proposals=272497
+connector Enterprise anchor=3: overlap=1264/1472 proposals=272953
+connector Enterprise anchor=3: overlap=1265/1472 proposals=295718
+connector Enterprise anchor=3: overlap=1266/1472 proposals=296374
+connector Enterprise anchor=3: overlap=1267/1472 proposals=301428
+connector Enterprise anchor=3: overlap=1268/1472 proposals=301615
+connector Enterprise anchor=3: overlap=1269/1472 proposals=301647
+connector Enterprise anchor=3: overlap=1270/1472 proposals=302046
+Enterprise: reverse anchors=4, best warm-prefix overlap=1233/1472, complete=False, official_best=1229/1472, replay=not_completed_by_bridge_search; historical best remains independently verified, results=C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\bidirectional_bridge_planner\bidirectional_bridge_Enterprise_seed_52123_20261206T215915_397138Z\enterprise_seed_52123_bridge_search_20261207T102404_406454Z.json

@@ -1,0 +1,33 @@
+{
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "occupant_cube": 485,
+  "incoming_cube": 375,
+  "target": [
+    21,
+    29,
+    4
+  ],
+  "search": {
+    "search_kind": "interleaved_global_legal_move_beam",
+    "cooperative_depth": 2,
+    "beam_nodes_expanded": 20,
+    "accepted_states": 199,
+    "rejected_actions": 0,
+    "route_probes": 0,
+    "route_nodes_expanded": 0,
+    "best_focus_distance": 1,
+    "best_assignment_cost": 1269,
+    "best_pattern_cost": 7.0,
+    "search_complete": false
+  },
+  "proposals": 202,
+  "accepted": 202,
+  "rejected": 0,
+  "prefiltered_connectivity": 84,
+  "prefiltered_geometry": 314,
+  "suffix": [],
+  "reported_score": 1227,
+  "status": "no_chain_found"
+}

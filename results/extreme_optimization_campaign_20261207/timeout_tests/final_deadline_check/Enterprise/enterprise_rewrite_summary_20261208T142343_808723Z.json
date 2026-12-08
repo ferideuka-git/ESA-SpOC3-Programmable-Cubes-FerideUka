@@ -1,0 +1,25 @@
+{
+  "algorithm": "exact one-cube-run path rewriting",
+  "route_engine": "dfs",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_exact_typed_placements": 1236,
+  "source_commands": 4536,
+  "source_commands_replayed": 0,
+  "runs_eligible": 251,
+  "runs_completed": 0,
+  "expanded_states": 0,
+  "legal_transitions": 0,
+  "rejected_transitions": 0,
+  "budget_exhausted": true,
+  "elapsed_seconds": 0.06578731536865234,
+  "monotonic_elapsed_seconds": 0.06300000008195639,
+  "official_command_limit": 100000,
+  "verification_status": "TIME_LIMIT_DURING_SOURCE_REPLAY",
+  "candidate_result": null,
+  "limits": {
+    "time_limit_seconds": 0.01,
+    "route_engine": "dfs",
+    "route_time_limit_seconds": 1.0
+  }
+}

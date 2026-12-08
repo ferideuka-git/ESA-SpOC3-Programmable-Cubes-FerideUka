@@ -1,0 +1,118 @@
+{
+  "algorithm": "Goal-first group arrangement with bidirectional ESA-validated search",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\jwst_global_best_start.json",
+  "dependency_group": [
+    616,
+    502,
+    433
+  ],
+  "group_initial_positions": {
+    "616": [
+      15,
+      10,
+      8
+    ],
+    "502": [
+      12,
+      9,
+      3
+    ],
+    "433": [
+      11,
+      13,
+      0
+    ]
+  },
+  "group_assigned_target_positions": {
+    "616": [
+      12,
+      9,
+      3
+    ],
+    "502": [
+      11,
+      13,
+      0
+    ],
+    "433": [
+      11,
+      13,
+      2
+    ]
+  },
+  "global_assignment_cost": 754,
+  "baseline_exact_typed_placements": 508,
+  "goal_variants_tried": [
+    {
+      "goal_positions": [
+        [
+          12,
+          9,
+          3
+        ],
+        [
+          11,
+          13,
+          0
+        ],
+        [
+          11,
+          13,
+          2
+        ]
+      ],
+      "status": "goal_configuration_disconnected"
+    },
+    {
+      "goal_positions": [
+        [
+          15,
+          10,
+          3
+        ],
+        [
+          11,
+          13,
+          0
+        ],
+        [
+          11,
+          13,
+          2
+        ]
+      ],
+      "status": "goal_configuration_disconnected"
+    },
+    {
+      "goal_positions": [
+        [
+          16,
+          10,
+          3
+        ],
+        [
+          11,
+          13,
+          0
+        ],
+        [
+          11,
+          13,
+          2
+        ]
+      ],
+      "status": "goal_configuration_disconnected"
+    }
+  ],
+  "parameters": {
+    "proposals_per_goal": 800,
+    "states_per_goal": 1200,
+    "max_depth_per_side": 4,
+    "max_goal_variants": 3,
+    "fixed_outside_group": true
+  },
+  "elapsed_search_seconds": 0.14974889997392893,
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\goal_first_JWST_seed_2026_20261205T121939_062004Z\\jwst_goal_first_result.json"
+}

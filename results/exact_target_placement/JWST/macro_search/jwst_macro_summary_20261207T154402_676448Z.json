@@ -1,0 +1,37 @@
+{
+  "algorithm": "exact target-placement helper macro planner",
+  "scenario": "JWST",
+  "seed": 52123,
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_512_verified_20261207T152848_939889Z.json",
+  "starting_exact_placements": 512,
+  "final_exact_placements": 512,
+  "new_exact_placements": 0,
+  "all_positions_and_types_match_target": false,
+  "commands": 2629,
+  "fitness": -0.7254781703703703,
+  "replay_status": "PASS",
+  "search_statistics": {
+    "target_cubes_examined": 1,
+    "search_nodes": 4249,
+    "target_actions_accepted": 22,
+    "target_actions_rejected": 0,
+    "helper_actions_proposed": 4226,
+    "helper_actions_accepted": 4226,
+    "helper_actions_rejected": 0,
+    "restore_actions_accepted": 2,
+    "complete_target_macros": 20,
+    "verified_placement_gains": 0,
+    "elapsed_seconds": 221.8730713003315
+  },
+  "no_gain_rounds": 1,
+  "verified_result_paths": [],
+  "limits": {
+    "time_limit_seconds": 150.0,
+    "max_targets": 1,
+    "max_helper_actions": 30000,
+    "max_helper_depth": 6,
+    "max_search_nodes": 15000,
+    "max_placements": 1,
+    "max_distance": 5
+  }
+}

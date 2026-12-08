@@ -1,0 +1,173 @@
+{
+  "method": "On each selected best final configuration, identify misplaced same-type cubes by target-set membership. Sample up to 12 nearest misplaced cubes of the target type plus up to 12 wrong-type occupants of that type\u2019s target cells. For each sampled cube, reset to the saved configuration and try all 6 official move IDs with verbose=True. The simulator message classifies rejected proposals as connectivity or collision. These are local one-step samples, not a reachability proof.",
+  "results": [
+    {
+      "scenario": "JWST",
+      "type": 1,
+      "type_cubes": 473,
+      "target_cells": 473,
+      "currently_correct": 301,
+      "misplaced_cubes": 172,
+      "missing_target_cells": 172,
+      "missing_cells_empty": 164,
+      "missing_cells_occupied_by_wrong_type": 8,
+      "missing_target_face_neighbors_min_mean_max": [
+        0,
+        3.05,
+        6
+      ],
+      "nearest_same_type_target_manhattan_min_median_max": [
+        1,
+        2,
+        6
+      ],
+      "sampled_cubes": 20,
+      "tested_moves": 120,
+      "legal": 31,
+      "rejected_connectivity": 36,
+      "rejected_collision": 53,
+      "legal_moves_into_same_type_target": 0,
+      "one_move_net_type_match_gains": 0
+    },
+    {
+      "scenario": "JWST",
+      "type": 3,
+      "type_cubes": 93,
+      "target_cells": 93,
+      "currently_correct": 50,
+      "misplaced_cubes": 43,
+      "missing_target_cells": 43,
+      "missing_cells_empty": 42,
+      "missing_cells_occupied_by_wrong_type": 1,
+      "missing_target_face_neighbors_min_mean_max": [
+        0,
+        2.23,
+        5
+      ],
+      "nearest_same_type_target_manhattan_min_median_max": [
+        1,
+        2,
+        14
+      ],
+      "sampled_cubes": 13,
+      "tested_moves": 78,
+      "legal": 11,
+      "rejected_connectivity": 48,
+      "rejected_collision": 19,
+      "legal_moves_into_same_type_target": 1,
+      "one_move_net_type_match_gains": 1
+    },
+    {
+      "scenario": "JWST",
+      "type": 4,
+      "type_cubes": 47,
+      "target_cells": 47,
+      "currently_correct": 21,
+      "misplaced_cubes": 26,
+      "missing_target_cells": 26,
+      "missing_cells_empty": 25,
+      "missing_cells_occupied_by_wrong_type": 1,
+      "missing_target_face_neighbors_min_mean_max": [
+        0,
+        2.62,
+        5
+      ],
+      "nearest_same_type_target_manhattan_min_median_max": [
+        1,
+        3,
+        10
+      ],
+      "sampled_cubes": 13,
+      "tested_moves": 78,
+      "legal": 20,
+      "rejected_connectivity": 42,
+      "rejected_collision": 16,
+      "legal_moves_into_same_type_target": 1,
+      "one_move_net_type_match_gains": 1
+    },
+    {
+      "scenario": "Enterprise",
+      "type": 0,
+      "type_cubes": 1269,
+      "target_cells": 1269,
+      "currently_correct": 737,
+      "misplaced_cubes": 532,
+      "missing_target_cells": 532,
+      "missing_cells_empty": 509,
+      "missing_cells_occupied_by_wrong_type": 23,
+      "missing_target_face_neighbors_min_mean_max": [
+        0,
+        2.58,
+        6
+      ],
+      "nearest_same_type_target_manhattan_min_median_max": [
+        1,
+        1,
+        6
+      ],
+      "sampled_cubes": 24,
+      "tested_moves": 144,
+      "legal": 20,
+      "rejected_connectivity": 54,
+      "rejected_collision": 70,
+      "legal_moves_into_same_type_target": 0,
+      "one_move_net_type_match_gains": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "type": 3,
+      "type_cubes": 60,
+      "target_cells": 60,
+      "currently_correct": 11,
+      "misplaced_cubes": 49,
+      "missing_target_cells": 49,
+      "missing_cells_empty": 39,
+      "missing_cells_occupied_by_wrong_type": 10,
+      "missing_target_face_neighbors_min_mean_max": [
+        0,
+        2.84,
+        5
+      ],
+      "nearest_same_type_target_manhattan_min_median_max": [
+        1,
+        3,
+        10
+      ],
+      "sampled_cubes": 22,
+      "tested_moves": 132,
+      "legal": 13,
+      "rejected_connectivity": 42,
+      "rejected_collision": 77,
+      "legal_moves_into_same_type_target": 1,
+      "one_move_net_type_match_gains": 1
+    },
+    {
+      "scenario": "Enterprise",
+      "type": 6,
+      "type_cubes": 60,
+      "target_cells": 60,
+      "currently_correct": 20,
+      "misplaced_cubes": 40,
+      "missing_target_cells": 40,
+      "missing_cells_empty": 37,
+      "missing_cells_occupied_by_wrong_type": 3,
+      "missing_target_face_neighbors_min_mean_max": [
+        0,
+        1.43,
+        5
+      ],
+      "nearest_same_type_target_manhattan_min_median_max": [
+        1,
+        5,
+        20
+      ],
+      "sampled_cubes": 15,
+      "tested_moves": 90,
+      "legal": 23,
+      "rejected_connectivity": 48,
+      "rejected_collision": 19,
+      "legal_moves_into_same_type_target": 0,
+      "one_move_net_type_match_gains": 0
+    }
+  ]
+}

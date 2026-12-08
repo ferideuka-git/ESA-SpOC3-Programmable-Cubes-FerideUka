@@ -1,0 +1,57 @@
+{
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "occupant": 1424,
+  "incoming": 396,
+  "goal": [
+    15,
+    36,
+    10
+  ],
+  "direct_sequence_tests": [
+    {
+      "occupant_move": 0,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 1,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 2,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 3,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 4,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 5,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    }
+  ],
+  "status": "no_direct_complete_cycle"
+}

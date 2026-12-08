@@ -1,0 +1,49 @@
+{
+  "experiment": "place cube 1425 first while returning both observed legal helper movers",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536
+  },
+  "attempt": {
+    "group_cube_ids": [
+      1425,
+      1,
+      1162
+    ],
+    "group_goals": [
+      [
+        15,
+        37,
+        9
+      ],
+      [
+        16,
+        38,
+        8
+      ],
+      [
+        16,
+        38,
+        10
+      ]
+    ],
+    "start_matches": 1236,
+    "search": {
+      "simulator_calls": 1531,
+      "expanded_forward": 26,
+      "expanded_backward": 46,
+      "unique_forward": 99,
+      "unique_backward": 117,
+      "legal_edges": 213,
+      "rejected_probes": 884,
+      "inverse_checks": 241,
+      "duplicate_states": 192,
+      "stop_reason": "time_limit"
+    },
+    "route_found": false,
+    "macro_commands": null
+  },
+  "candidate": null
+}

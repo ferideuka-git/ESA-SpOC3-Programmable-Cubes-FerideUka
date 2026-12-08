@@ -1,0 +1,264 @@
+{
+  "algorithm": "helper restoration after a focus target macro",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "route_proposals": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_remaining_focuses\\Enterprise\\three_helper_20261208T161706_783947Z\\enterprise_three_helper_summary_20261208T161706_783947Z.json",
+  "baseline_placements": 1236,
+  "best_verified_placements": 1236,
+  "verified_net_gain": 0,
+  "best_verified_result": null,
+  "best_verified_commands": 4536,
+  "focus_macros_tested": [
+    {
+      "focus": 1365,
+      "macro": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          2
+        ],
+        [
+          178,
+          4
+        ],
+        [
+          1365,
+          1
+        ],
+        [
+          1365,
+          5
+        ]
+      ],
+      "focus_at_compatible_target": true,
+      "helper_ids": [
+        178,
+        750,
+        802
+      ],
+      "misplaced_helpers_after_macro": [
+        178,
+        750,
+        802
+      ],
+      "placements_after_focus_route": 1236,
+      "orders_tested": 6,
+      "routes_found": 0,
+      "best_count": 1236,
+      "helper_route_trials": [
+        {
+          "helper": 178,
+          "route": null,
+          "route_stats": {
+            "expanded": 8,
+            "legal_transitions": 57,
+            "rejected_transitions": 16,
+            "unique_positions": 5,
+            "inverse_checks": 57,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 178,
+          "route": null,
+          "route_stats": {
+            "expanded": 9,
+            "legal_transitions": 61,
+            "rejected_transitions": 18,
+            "unique_positions": 6,
+            "inverse_checks": 61,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 750,
+          "route": null,
+          "route_stats": {
+            "expanded": 8,
+            "legal_transitions": 70,
+            "rejected_transitions": 11,
+            "unique_positions": 7,
+            "inverse_checks": 70,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 750,
+          "route": null,
+          "route_stats": {
+            "expanded": 11,
+            "legal_transitions": 91,
+            "rejected_transitions": 17,
+            "unique_positions": 8,
+            "inverse_checks": 91,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 802,
+          "route": null,
+          "route_stats": {
+            "expanded": 14,
+            "legal_transitions": 126,
+            "rejected_transitions": 19,
+            "unique_positions": 10,
+            "inverse_checks": 126,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 802,
+          "route": null,
+          "route_stats": {
+            "expanded": 8,
+            "legal_transitions": 70,
+            "rejected_transitions": 9,
+            "unique_positions": 6,
+            "inverse_checks": 70,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        }
+      ],
+      "status": "no_net_gain_or_restore_route"
+    },
+    {
+      "focus": 1365,
+      "macro": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          2
+        ],
+        [
+          772,
+          5
+        ],
+        [
+          1365,
+          0
+        ],
+        [
+          1365,
+          4
+        ]
+      ],
+      "focus_at_compatible_target": true,
+      "helper_ids": [
+        750,
+        772,
+        802
+      ],
+      "misplaced_helpers_after_macro": [
+        750,
+        772,
+        802
+      ],
+      "placements_after_focus_route": 1236,
+      "orders_tested": 6,
+      "routes_found": 0,
+      "best_count": 1236,
+      "helper_route_trials": [
+        {
+          "helper": 750,
+          "route": null,
+          "route_stats": {
+            "expanded": 11,
+            "legal_transitions": 91,
+            "rejected_transitions": 17,
+            "unique_positions": 8,
+            "inverse_checks": 91,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 750,
+          "route": null,
+          "route_stats": {
+            "expanded": 15,
+            "legal_transitions": 125,
+            "rejected_transitions": 25,
+            "unique_positions": 10,
+            "inverse_checks": 125,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 772,
+          "route": null,
+          "route_stats": {
+            "expanded": 14,
+            "legal_transitions": 109,
+            "rejected_transitions": 28,
+            "unique_positions": 10,
+            "inverse_checks": 109,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 772,
+          "route": null,
+          "route_stats": {
+            "expanded": 16,
+            "legal_transitions": 119,
+            "rejected_transitions": 32,
+            "unique_positions": 11,
+            "inverse_checks": 119,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 802,
+          "route": null,
+          "route_stats": {
+            "expanded": 14,
+            "legal_transitions": 120,
+            "rejected_transitions": 19,
+            "unique_positions": 10,
+            "inverse_checks": 120,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        },
+        {
+          "helper": 802,
+          "route": null,
+          "route_stats": {
+            "expanded": 16,
+            "legal_transitions": 143,
+            "rejected_transitions": 23,
+            "unique_positions": 11,
+            "inverse_checks": 143,
+            "inverse_resets": 0,
+            "stop_reason": "time_limit"
+          }
+        }
+      ],
+      "status": "no_net_gain_or_restore_route"
+    }
+  ],
+  "elapsed_seconds": 7.063008069992065,
+  "monotonic_elapsed_seconds": 7.063000000081956,
+  "deadline_expired": false,
+  "parameters": {
+    "time_limit_seconds": 60.0,
+    "route_seconds": 0.4,
+    "route_nodes": 1000,
+    "route_depth": 12
+  }
+}

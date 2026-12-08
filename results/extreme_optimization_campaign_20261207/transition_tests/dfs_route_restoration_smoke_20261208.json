@@ -1,0 +1,46 @@
+{
+  "test": "iterative-deepening DFS target-route and backtrack restoration",
+  "scenario": "JWST",
+  "verified_parent_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261207T225012_471402Z\\jwst_scaffold_mobility_candidate.json",
+  "prefix": [
+    [
+      57,
+      1
+    ]
+  ],
+  "focus_cube": 382,
+  "expected_known_route_length": 4,
+  "route": [
+    [
+      382,
+      1
+    ],
+    [
+      382,
+      4
+    ],
+    [
+      382,
+      3
+    ],
+    [
+      382,
+      3
+    ]
+  ],
+  "route_statistics": {
+    "expanded": 28,
+    "legal_transitions": 216,
+    "rejected_transitions": 55,
+    "unique_positions": 17,
+    "inverse_checks": 216,
+    "inverse_resets": 0
+  },
+  "checks": {
+    "every_route_move_accepted_by_official_simulator": true,
+    "focus_reached_empty_same_type_target": true,
+    "complete_input_simulator_state_restored": true
+  },
+  "elapsed_route_seconds": 0.4724911996163428,
+  "limitations": "Single bounded known-route smoke; does not establish route completeness or general reversibility."
+}

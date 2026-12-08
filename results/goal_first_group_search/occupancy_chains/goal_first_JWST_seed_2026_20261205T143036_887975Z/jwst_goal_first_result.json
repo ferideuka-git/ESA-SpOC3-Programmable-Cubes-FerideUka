@@ -1,0 +1,344 @@
+{
+  "algorithm": "Goal-first group arrangement with bidirectional ESA-validated search",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\jwst_global_best_start.json",
+  "dependency_group": [
+    126,
+    488,
+    96,
+    618,
+    265
+  ],
+  "group_initial_positions": {
+    "126": [
+      9,
+      20,
+      2
+    ],
+    "488": [
+      9,
+      13,
+      2
+    ],
+    "96": [
+      9,
+      15,
+      2
+    ],
+    "618": [
+      9,
+      8,
+      4
+    ],
+    "265": [
+      9,
+      14,
+      2
+    ]
+  },
+  "group_assigned_target_positions": {
+    "126": [
+      9,
+      13,
+      2
+    ],
+    "488": [
+      9,
+      15,
+      2
+    ],
+    "96": [
+      9,
+      9,
+      4
+    ],
+    "618": [
+      9,
+      6,
+      3
+    ],
+    "265": [
+      9,
+      14,
+      2
+    ]
+  },
+  "global_assignment_cost": 754,
+  "baseline_exact_typed_placements": 508,
+  "goal_variants_tried": [
+    {
+      "goal_positions": [
+        [
+          9,
+          13,
+          2
+        ],
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          9,
+          6,
+          3
+        ],
+        [
+          9,
+          14,
+          2
+        ]
+      ],
+      "proposals": 2400,
+      "legal_transitions": 117,
+      "rejected_transitions": 2283,
+      "expanded_forward": 12,
+      "expanded_backward": 9,
+      "states_forward": 33,
+      "states_backward": 26,
+      "inverse_restores": 70,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 47,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 3,
+      "max_backward_depth": 3,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          9,
+          13,
+          2
+        ],
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          9,
+          7,
+          3
+        ],
+        [
+          9,
+          14,
+          2
+        ]
+      ],
+      "proposals": 2400,
+      "legal_transitions": 106,
+      "rejected_transitions": 2294,
+      "expanded_forward": 12,
+      "expanded_backward": 9,
+      "states_forward": 33,
+      "states_backward": 20,
+      "inverse_restores": 70,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 36,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 3,
+      "max_backward_depth": 4,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          9,
+          13,
+          2
+        ],
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          9,
+          8,
+          2
+        ],
+        [
+          9,
+          14,
+          2
+        ]
+      ],
+      "proposals": 2400,
+      "legal_transitions": 79,
+      "rejected_transitions": 2321,
+      "expanded_forward": 8,
+      "expanded_backward": 9,
+      "states_forward": 23,
+      "states_backward": 21,
+      "inverse_restores": 46,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 33,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 3,
+      "max_backward_depth": 5,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          9,
+          13,
+          2
+        ],
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          9,
+          9,
+          3
+        ],
+        [
+          9,
+          14,
+          2
+        ]
+      ],
+      "proposals": 2400,
+      "legal_transitions": 198,
+      "rejected_transitions": 2202,
+      "expanded_forward": 24,
+      "expanded_backward": 7,
+      "states_forward": 73,
+      "states_backward": 21,
+      "inverse_restores": 163,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 35,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 4,
+      "max_backward_depth": 3,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          8,
+          15,
+          3
+        ],
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          9,
+          6,
+          3
+        ],
+        [
+          9,
+          14,
+          2
+        ]
+      ],
+      "proposals": 2400,
+      "legal_transitions": 135,
+      "rejected_transitions": 2265,
+      "expanded_forward": 11,
+      "expanded_backward": 9,
+      "states_forward": 36,
+      "states_backward": 44,
+      "inverse_restores": 63,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 72,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 5,
+      "max_backward_depth": 3,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          8,
+          15,
+          3
+        ],
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          9,
+          7,
+          3
+        ],
+        [
+          9,
+          14,
+          2
+        ]
+      ],
+      "proposals": 2400,
+      "legal_transitions": 122,
+      "rejected_transitions": 2278,
+      "expanded_forward": 11,
+      "expanded_backward": 9,
+      "states_forward": 36,
+      "states_backward": 36,
+      "inverse_restores": 63,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 59,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 5,
+      "max_backward_depth": 3,
+      "meeting": false,
+      "status": "no_meeting"
+    }
+  ],
+  "parameters": {
+    "proposals_per_goal": 2400,
+    "states_per_goal": 3200,
+    "max_depth_per_side": 6,
+    "max_goal_variants": 6,
+    "fixed_outside_group": true
+  },
+  "elapsed_search_seconds": 19.466891100164503,
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\occupancy_chains\\goal_first_JWST_seed_2026_20261205T143036_887975Z\\jwst_goal_first_result.json"
+}

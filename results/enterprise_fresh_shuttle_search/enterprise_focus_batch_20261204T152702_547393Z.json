@@ -1,0 +1,86 @@
+{
+  "experiment": "focus_required_fresh_shuttle_beam",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "candidates": [
+    {
+      "rank": 1,
+      "shuttle": [
+        162,
+        5
+      ],
+      "freed_target": [
+        29,
+        41,
+        10
+      ],
+      "focus": 1365,
+      "focus_distance": 2,
+      "stats": {
+        "proposals": 500,
+        "accepted": 152,
+        "rejected": 348,
+        "beam_nodes": 146,
+        "max_depth_reached": 2
+      },
+      "metrics": {
+        "best_focus_distance": 0,
+        "best_precondition_cost": 0.0,
+        "best_node_score": 5.0,
+        "checkpoint_score": 5.0,
+        "root_node_score": 5.65,
+        "path_kind": "exact_match_improvement"
+      },
+      "path": [
+        [
+          1365,
+          5
+        ]
+      ],
+      "score": 1227,
+      "focus_reached_target": true,
+      "net_vs_baseline": 0
+    },
+    {
+      "rank": 2,
+      "shuttle": [
+        164,
+        4
+      ],
+      "freed_target": [
+        21,
+        28,
+        4
+      ],
+      "focus": 375,
+      "focus_distance": 2,
+      "stats": {
+        "proposals": 423,
+        "accepted": 134,
+        "rejected": 289,
+        "beam_nodes": 133,
+        "max_depth_reached": 1
+      },
+      "metrics": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 0.0,
+        "best_node_score": 5.0,
+        "checkpoint_score": 5.0,
+        "root_node_score": 5.65,
+        "path_kind": "exact_match_improvement"
+      },
+      "path": [
+        [
+          164,
+          5
+        ]
+      ],
+      "score": 1227,
+      "focus_reached_target": false,
+      "net_vs_baseline": 0
+    }
+  ],
+  "verified_improvement": null,
+  "status": "no_net_gain"
+}

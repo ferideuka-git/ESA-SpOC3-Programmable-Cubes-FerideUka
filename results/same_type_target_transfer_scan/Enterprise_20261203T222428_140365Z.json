@@ -1,0 +1,19 @@
+{
+  "experiment": "same_type_target_shuttle_then_direct_incoming_move",
+  "scenario": "Enterprise",
+  "starting_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_Enterprise_seed_99999_20261203T214243_091182Z\\enterprise_seed_99999_result.json",
+  "starting_placements": 1223,
+  "search": {
+    "baseline_matches": 1223,
+    "target_shuttles_tested": 7338,
+    "legal_target_shuttles": 288,
+    "incoming_cube_move_tests": 90,
+    "incoming_legal_moves": 0,
+    "time_limit_seconds": 15.0,
+    "timed_out": false,
+    "elapsed_search_seconds": 10.396,
+    "correct_cubes_considered": 1223,
+    "new_best_found": false
+  },
+  "verified_macro": null
+}

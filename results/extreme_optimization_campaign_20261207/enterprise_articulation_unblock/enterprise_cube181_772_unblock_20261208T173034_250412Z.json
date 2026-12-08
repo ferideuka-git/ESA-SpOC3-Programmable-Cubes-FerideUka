@@ -1,0 +1,146 @@
+{
+  "experiment": "cube181 move creates geometry preconditions for cube772, then test cube772 moves4/5 and cube181 target routes",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_placements": 1236,
+  "branch_macro": [
+    [
+      802,
+      5
+    ],
+    [
+      750,
+      2
+    ],
+    [
+      178,
+      4
+    ],
+    [
+      1365,
+      1
+    ],
+    [
+      1365,
+      5
+    ],
+    [
+      181,
+      4
+    ],
+    [
+      181,
+      0
+    ],
+    [
+      178,
+      3
+    ],
+    [
+      178,
+      5
+    ]
+  ],
+  "tests": [
+    {
+      "actions": [
+        [
+          181,
+          2
+        ],
+        [
+          772,
+          4
+        ]
+      ],
+      "after_actions_placements": 1235,
+      "pos181": [
+        27,
+        39,
+        11
+      ],
+      "pos772": [
+        26,
+        40,
+        9
+      ],
+      "cube181_target": false,
+      "cube772_target": false,
+      "route181": [
+        [
+          181,
+          5
+        ],
+        [
+          181,
+          3
+        ],
+        [
+          181,
+          4
+        ]
+      ],
+      "route_stats": {
+        "expanded": 13,
+        "legal_transitions": 86,
+        "rejected_transitions": 33,
+        "unique_positions": 8,
+        "inverse_checks": 86,
+        "inverse_resets": 0,
+        "stop_reason": "target_route_found"
+      },
+      "final_placements": 1236,
+      "commands": 4550
+    },
+    {
+      "actions": [
+        [
+          181,
+          2
+        ],
+        [
+          772,
+          5
+        ]
+      ],
+      "after_actions_placements": 1235,
+      "pos181": [
+        27,
+        39,
+        11
+      ],
+      "pos772": [
+        28,
+        40,
+        11
+      ],
+      "cube181_target": false,
+      "cube772_target": false,
+      "route181": [
+        [
+          181,
+          5
+        ],
+        [
+          181,
+          1
+        ],
+        [
+          181,
+          4
+        ]
+      ],
+      "route_stats": {
+        "expanded": 13,
+        "legal_transitions": 92,
+        "rejected_transitions": 29,
+        "unique_positions": 8,
+        "inverse_checks": 92,
+        "inverse_resets": 0,
+        "stop_reason": "target_route_found"
+      },
+      "final_placements": 1236,
+      "commands": 4550
+    }
+  ],
+  "verified_gain": 0
+}

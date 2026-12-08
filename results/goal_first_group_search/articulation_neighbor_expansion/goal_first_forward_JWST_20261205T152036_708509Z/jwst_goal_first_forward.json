@@ -1,0 +1,68 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "group": [
+    302,
+    30,
+    616,
+    193,
+    363
+  ],
+  "focus_cubes": [
+    302
+  ],
+  "baseline_exact_typed_placements": 508,
+  "assignment_cost": 754,
+  "group_assignment_variants": 3,
+  "distinct_focus_goal_variants": 1,
+  "parameters": {
+    "proposal_limit": 3000,
+    "state_limit": 1200,
+    "max_depth": 14,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          11,
+          10,
+          7
+        ]
+      ],
+      "proposals": 3000,
+      "legal_transitions": 1406,
+      "rejected_transitions": 1594,
+      "expanded_states": 100,
+      "unique_states": 733,
+      "max_depth": 5,
+      "goal_tests": 100,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 1406,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 0,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 3,
+      "initial_focus_distance": 2,
+      "best_focus_distance": 1,
+      "focus_goal_reached": false,
+      "endpoint_kind": "focus_distance_checkpoint"
+    }
+  ],
+  "improvement_found": false,
+  "branch_checkpoint": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\articulation_neighbor_expansion\\goal_first_forward_JWST_20261205T152036_708509Z\\focus_distance_branch_checkpoint.json",
+    "focus_distance_improvement": 1,
+    "exact_typed_placements": 508,
+    "accepted_commands": 2595,
+    "independent_replay": true,
+    "udp_positions_match_replay": true,
+    "fitness": -0.7176401111111111,
+    "is_global_best": false
+  },
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\articulation_neighbor_expansion\\goal_first_forward_JWST_20261205T152036_708509Z\\jwst_goal_first_forward.json"
+}

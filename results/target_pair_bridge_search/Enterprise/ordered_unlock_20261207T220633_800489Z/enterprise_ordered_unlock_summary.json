@@ -1,0 +1,72 @@
+{
+  "experiment": "ordered simulator-precondition unlock then target route and helper restoration",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "baseline_placements": 1236,
+  "baseline_commands": 4536,
+  "variants": [
+    {
+      "variant": "cube1_unlock",
+      "moves": [
+        [
+          1,
+          5
+        ],
+        [
+          1425,
+          4
+        ]
+      ],
+      "route_stats": [
+        {
+          "cube": 1425,
+          "goal": [
+            15,
+            37,
+            9
+          ],
+          "expanded": 128,
+          "legal_transitions": 523,
+          "rejected_transitions": 240
+        }
+      ],
+      "status": "focus_route_not_found",
+      "statuses": [
+        1,
+        1
+      ]
+    },
+    {
+      "variant": "cube1162_unlock",
+      "moves": [
+        [
+          1162,
+          4
+        ],
+        [
+          1425,
+          5
+        ]
+      ],
+      "route_stats": [
+        {
+          "cube": 1425,
+          "goal": [
+            15,
+            37,
+            9
+          ],
+          "expanded": 173,
+          "legal_transitions": 701,
+          "rejected_transitions": 334
+        }
+      ],
+      "status": "focus_route_not_found",
+      "statuses": [
+        1,
+        1
+      ]
+    }
+  ],
+  "best_verified_candidate": null
+}

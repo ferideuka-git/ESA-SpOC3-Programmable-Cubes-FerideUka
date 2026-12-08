@@ -1,0 +1,128 @@
+{
+  "algorithm": "Goal-first group arrangement with bidirectional ESA-validated search",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\enterprise_global_best_start.json",
+  "dependency_group": [
+    250,
+    1276
+  ],
+  "group_initial_positions": {
+    "250": [
+      22,
+      6,
+      5
+    ],
+    "1276": [
+      23,
+      3,
+      7
+    ]
+  },
+  "group_assigned_target_positions": {
+    "250": [
+      23,
+      3,
+      7
+    ],
+    "1276": [
+      24,
+      4,
+      7
+    ]
+  },
+  "global_assignment_cost": 1732,
+  "baseline_exact_typed_placements": 1227,
+  "goal_variants_tried": [
+    {
+      "goal_positions": [
+        [
+          23,
+          3,
+          7
+        ],
+        [
+          24,
+          4,
+          7
+        ]
+      ],
+      "proposals": 24,
+      "legal_transitions": 4,
+      "rejected_transitions": 20,
+      "expanded_forward": 1,
+      "expanded_backward": 1,
+      "states_forward": 5,
+      "states_backward": 1,
+      "inverse_restores": 4,
+      "inverse_fallback_resets": 0,
+      "max_forward_depth": 1,
+      "max_backward_depth": 0,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          21,
+          6,
+          7
+        ],
+        [
+          24,
+          4,
+          7
+        ]
+      ],
+      "proposals": 24,
+      "legal_transitions": 4,
+      "rejected_transitions": 20,
+      "expanded_forward": 1,
+      "expanded_backward": 1,
+      "states_forward": 5,
+      "states_backward": 1,
+      "inverse_restores": 4,
+      "inverse_fallback_resets": 0,
+      "max_forward_depth": 1,
+      "max_backward_depth": 0,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          22,
+          6,
+          8
+        ],
+        [
+          24,
+          4,
+          7
+        ]
+      ],
+      "proposals": 24,
+      "legal_transitions": 4,
+      "rejected_transitions": 20,
+      "expanded_forward": 1,
+      "expanded_backward": 1,
+      "states_forward": 5,
+      "states_backward": 1,
+      "inverse_restores": 4,
+      "inverse_fallback_resets": 0,
+      "max_forward_depth": 1,
+      "max_backward_depth": 0,
+      "meeting": false,
+      "status": "no_meeting"
+    }
+  ],
+  "parameters": {
+    "proposals_per_goal": 900,
+    "states_per_goal": 1400,
+    "max_depth_per_side": 4,
+    "max_goal_variants": 3,
+    "fixed_outside_group": true
+  },
+  "elapsed_search_seconds": 1.012224200181663,
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\goal_first_Enterprise_seed_2026_20261205T122125_525995Z\\enterprise_goal_first_result.json"
+}

@@ -1,0 +1,52 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\jwst_global_best_start.json",
+  "group": [
+    126,
+    488,
+    96,
+    618,
+    265,
+    336,
+    250,
+    463
+  ],
+  "focus_cubes": [
+    488
+  ],
+  "baseline_exact_typed_placements": 508,
+  "assignment_cost": 754,
+  "group_assignment_variants": 8,
+  "distinct_focus_goal_variants": 1,
+  "parameters": {
+    "proposal_limit": 2500,
+    "state_limit": 300,
+    "max_depth": 20,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          9,
+          15,
+          2
+        ]
+      ],
+      "proposals": 2496,
+      "legal_transitions": 668,
+      "rejected_transitions": 1828,
+      "expanded_states": 52,
+      "unique_states": 307,
+      "max_depth": 3,
+      "goal_tests": 52,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "inverse_restores": 668,
+      "reset_restores": 0
+    }
+  ],
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\single_focus\\goal_first_forward_JWST_20261205T143745_826364Z\\jwst_goal_first_forward.json"
+}

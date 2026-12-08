@@ -1,0 +1,146 @@
+{
+  "algorithm": "cooperative support moves then restore helper",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "route_summary": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_remaining_focuses\\Enterprise\\three_helper_20261208T161706_783947Z\\enterprise_three_helper_summary_20261208T161706_783947Z.json",
+  "baseline_placements": 1236,
+  "best_verified_placements": 1236,
+  "verified_net_gain": 0,
+  "best_verified_result": null,
+  "best_verified_commands": 4536,
+  "statistics": {
+    "macros": 2,
+    "previously_correct_helpers": 2,
+    "support_proposals": 12,
+    "legal_support_moves": 0,
+    "rejected_support_moves": 12,
+    "unique_support_states": 0,
+    "restoration_routes_tested": 0,
+    "restoration_routes_found": 0,
+    "verified_net_gains": 0
+  },
+  "macro_results": [
+    {
+      "focus": 1365,
+      "focus_macro": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          2
+        ],
+        [
+          178,
+          4
+        ],
+        [
+          1365,
+          1
+        ],
+        [
+          1365,
+          5
+        ]
+      ],
+      "lost_correct_helpers": [
+        178
+      ],
+      "already_wrong_support_helpers": [
+        750,
+        802
+      ],
+      "placements_after_focus_macro": 1236,
+      "helper_tests": [
+        {
+          "cube": 178,
+          "compatible_empty_targets": 151,
+          "initial_legal_moves": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "support_pool_size": 48,
+          "depths": [
+            {
+              "depth": 1,
+              "generated": 0,
+              "retained": 0
+            }
+          ],
+          "routes": [],
+          "unique_support_states": 0
+        }
+      ]
+    },
+    {
+      "focus": 1365,
+      "focus_macro": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          2
+        ],
+        [
+          772,
+          5
+        ],
+        [
+          1365,
+          0
+        ],
+        [
+          1365,
+          4
+        ]
+      ],
+      "lost_correct_helpers": [
+        772
+      ],
+      "already_wrong_support_helpers": [
+        750,
+        802
+      ],
+      "placements_after_focus_macro": 1236,
+      "helper_tests": [
+        {
+          "cube": 772,
+          "compatible_empty_targets": 151,
+          "initial_legal_moves": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "support_pool_size": 48,
+          "depths": [
+            {
+              "depth": 1,
+              "generated": 0,
+              "retained": 0
+            }
+          ],
+          "routes": [],
+          "unique_support_states": 0
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 2.6568973064422607,
+  "monotonic_elapsed_seconds": 2.655999999959022,
+  "deadline_expired": false,
+  "parameters": {
+    "time_limit_seconds": 60.0,
+    "support_cap": 48,
+    "support_policy": "baseline-misplaced cubes only",
+    "beam_width": 12,
+    "route_seconds": 1.0,
+    "route_nodes": 1000,
+    "route_depth": 20
+  }
+}

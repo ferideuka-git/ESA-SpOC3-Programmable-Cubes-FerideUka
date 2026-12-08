@@ -1,0 +1,3322 @@
+{
+  "algorithm": "two-scaffold coordinated target-route search",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "hypothesis": "A second legal scaffold relocation can resolve an interacting pivot/connectivity dependency that survives one scaffold move, after which a focus cube may route to any empty same-type Target.",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536,
+    "fitness": -0.7857228169014084,
+    "misplaced_cubes": 236,
+    "active_cube_count": 923
+  },
+  "parameters": {
+    "time_limit_seconds": 60.0,
+    "root_cube_offset": 0,
+    "first_scaffold_limit": 2,
+    "second_proposals_per_root": 120,
+    "pair_state_limit": 2,
+    "focus_cube_limit": 3,
+    "route_node_limit": 100,
+    "route_depth_limit": 16,
+    "route_time_limit_seconds": 5.0
+  },
+  "search": {
+    "counters": {
+      "root_action_proposals": 360,
+      "root_legal_actions": 88,
+      "second_action_proposals": 240,
+      "second_legal_actions": 66,
+      "second_rejected_connectivity": 36,
+      "second_rejected_pivot_geometry": 138,
+      "distinct_pair_states": 16,
+      "pairs_meeting_nonloss_filter": 20,
+      "focus_actions_tested": 2832,
+      "focus_legal_moves": 588,
+      "focus_target_progress_moves": 169,
+      "routes_tested": 4,
+      "route_expanded": 157,
+      "route_legal_transitions": 620,
+      "route_rejected_transitions": 309,
+      "routes_found": 0,
+      "candidates_replay_verified": 0
+    },
+    "first_scaffold_states": [
+      {
+        "action": [
+          59,
+          4
+        ],
+        "placements": 1236,
+        "articulation_count": 197,
+        "articulation_delta": -1,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "components": 1
+      },
+      {
+        "action": [
+          93,
+          5
+        ],
+        "placements": 1236,
+        "articulation_count": 197,
+        "articulation_delta": -1,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "components": 1
+      }
+    ],
+    "second_action_tests": [
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          0,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          0,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          0,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          0,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          0,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "b5a0333b62ab3274",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          0,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "0fb08471d5871c17",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "a973bfa88e7f2de9",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          4,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          4,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          4,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          4,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          4,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "e9c168d8899a2706",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          4,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          6,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          6,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          6,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          6,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          6,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          6,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          10,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          10,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "fb15293c633ec170",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          10,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          10,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          10,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "bacbc7d7eb9d18e5",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          10,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "6a8b58cd4e1ff840",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          11,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          11,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          11,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          11,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          11,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          11,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          13,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          13,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          13,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          13,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          13,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          13,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          14,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          14,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          14,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "a26661b590afe84f",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          14,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "cab8fb58f8ec7329",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 199,
+        "cycle_rank": 1074,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          14,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          14,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "d06c5041c7a479de",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "d353aaa4dce63fea",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "3aa4dd527f8304ea",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          19,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          19,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          19,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          19,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          19,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          19,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          20,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          20,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          20,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          20,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          20,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          20,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          21,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "071ad6d20bff7034",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          21,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "1d957997a78efc00",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          21,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          21,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          21,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          21,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          23,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          23,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          23,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          23,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          23,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          23,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          24,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "899d491f7f53ac08",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          24,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          24,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "a1ddddc68aa07d6b",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          24,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "048a3bb891a6da40",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          24,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          24,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "5779b6946979e460",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          25,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "77a3fc9370faba90",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          25,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "ee5bb65240f0b560",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          25,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "ee5bb65240f0b560",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          25,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "81974e5dc473ab33",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          25,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "81974e5dc473ab33",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          25,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "df9140ab4efcd9f9",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          30,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          30,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          30,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          30,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          30,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          30,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          31,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          31,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          31,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          31,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "23ea71bffff18776",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          31,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "711d7708bf075779",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          31,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "3d6b47500922fe7e",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          33,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          33,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          33,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          33,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          33,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "f5b0b2bfb668f153",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          33,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "ce3df7a6f2d8bde4",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          35,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          35,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          35,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          35,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          35,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "bc4464591a3b6843",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          35,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "56bfd56dba3c78a0",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          36,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "02005a44e232c1f6",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          36,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "6aa1ae1f93b6a096",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          36,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          36,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          36,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          36,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          0,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          0,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          0,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          0,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          0,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "142ffc981f70a8a2",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          0,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          3,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          3,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          3,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          3,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          3,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "ebba1ef010771c15",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          3,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "67ec24f0a5189b16",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          4,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          4,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          4,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          4,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          4,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "1165daa3118d022c",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          4,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          6,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          6,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          6,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          6,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          6,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          6,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          10,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          10,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "7de3605c9c32664e",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          10,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          10,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          10,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "a3b2403dc132f159",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          10,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "35ed6abe4f666636",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          11,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          11,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          11,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          11,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          11,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          11,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          13,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          13,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          13,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          13,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          13,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          13,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          14,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          14,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          14,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "6b0c9eaea0c38bc2",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          14,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "bd807dbd02197258",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 199,
+        "cycle_rank": 1074,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          14,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          14,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          17,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          17,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          17,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "adc1f56b9c52ea8b",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          17,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "598b7a18a4647b65",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          17,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "2f4fb077fd09dde2",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          17,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          19,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          19,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          19,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          19,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          19,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          19,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          20,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          20,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          20,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          20,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          20,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          20,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          21,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "199805577a53f4af",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          21,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "d0a91c98fffcde3d",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          21,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          21,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          21,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          21,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          23,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          23,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          23,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          23,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          23,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          23,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          24,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "82fc2d72370622a9",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          24,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          24,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "4548c7b6e84b661f",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          24,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "c661919f7d7d69ff",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          24,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          24,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "85cfd245b37eda10",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          25,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "5b2a07ffbe1a2a1b",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          25,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "dc350746d2e52861",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          25,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "dc350746d2e52861",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          25,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "278a9e65bf969aa8",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          25,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "278a9e65bf969aa8",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          25,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "9e68e6d36f535aa1",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          30,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          30,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          30,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          30,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          30,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          30,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          31,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          31,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          31,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          31,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "635a2a226bf8db5b",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          31,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "8414fa2219da9a42",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          31,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "b9484c66398361c5",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          33,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          33,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          33,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          33,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          33,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "fce0d6f531fe0c9d",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 197,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          33,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "f05ea3968ac73186",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          35,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          35,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          35,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          35,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          35,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "513b86e8dc0b8827",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          35,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "c2fd80af682aae51",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          36,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "f7e606b8afc2d73e",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          36,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "97fd6275e268bd0f",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          36,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          36,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          36,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          93,
+          5
+        ],
+        "second_action": [
+          36,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      }
+    ],
+    "retained_pair_states": [
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          3,
+          4
+        ],
+        "placements": 1236,
+        "articulation_count": 197,
+        "articulation_delta": -1,
+        "cycle_rank": 1076,
+        "cycle_rank_delta": 2,
+        "components": 1,
+        "state_hash_prefix": "0fb08471d5871c17"
+      },
+      {
+        "first_action": [
+          59,
+          4
+        ],
+        "second_action": [
+          17,
+          3
+        ],
+        "placements": 1236,
+        "articulation_count": 197,
+        "articulation_delta": -1,
+        "cycle_rank": 1076,
+        "cycle_rank_delta": 2,
+        "components": 1,
+        "state_hash_prefix": "d353aaa4dce63fea"
+      }
+    ],
+    "route_tests": [
+      {
+        "prefix": [
+          [
+            59,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "focus_cube": 806,
+        "empty_compatible_target_count": 15,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -1,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.032557599712163,
+        "route_stats": {
+          "expanded": 43,
+          "legal_transitions": 175,
+          "rejected_transitions": 80,
+          "unique_positions": 64,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            59,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "focus_cube": 832,
+        "empty_compatible_target_count": 18,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -1,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.044027000200003,
+        "route_stats": {
+          "expanded": 48,
+          "legal_transitions": 185,
+          "rejected_transitions": 101,
+          "unique_positions": 70,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            59,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "focus_cube": 1365,
+        "empty_compatible_target_count": 151,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -1,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.024320000316948,
+        "route_stats": {
+          "expanded": 47,
+          "legal_transitions": 186,
+          "rejected_transitions": 92,
+          "unique_positions": 65,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            59,
+            4
+          ],
+          [
+            17,
+            3
+          ]
+        ],
+        "focus_cube": 806,
+        "empty_compatible_target_count": 15,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -1,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 1.8331420999020338,
+        "route_stats": {
+          "expanded": 19,
+          "legal_transitions": 74,
+          "rejected_transitions": 36,
+          "unique_positions": 33,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      }
+    ],
+    "elapsed_seconds": 63.27720470027998,
+    "stop_reason": "time_limit"
+  },
+  "best_verified_candidate": null
+}

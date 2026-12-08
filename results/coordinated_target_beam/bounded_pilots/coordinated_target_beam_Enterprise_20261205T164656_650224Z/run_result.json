@@ -1,0 +1,191 @@
+{
+  "algorithm": "Diverse coordinated full-state target beam",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\saved_intermediate_gain\\goal_first_forward_Enterprise_20261205T151129_408118Z\\verified_global_best.json",
+  "focus_cubes": [
+    396,
+    669
+  ],
+  "initial_goal_options": [
+    [
+      [
+        15,
+        36,
+        10
+      ],
+      [
+        14,
+        36,
+        10
+      ],
+      [
+        15,
+        35,
+        10
+      ],
+      [
+        15,
+        37,
+        10
+      ],
+      [
+        16,
+        36,
+        10
+      ]
+    ],
+    [
+      [
+        14,
+        36,
+        10
+      ],
+      [
+        16,
+        37,
+        10
+      ],
+      [
+        15,
+        37,
+        10
+      ],
+      [
+        16,
+        36,
+        10
+      ],
+      [
+        16,
+        37,
+        9
+      ]
+    ]
+  ],
+  "root_assignment_cost": 1720,
+  "parameters": {
+    "proposal_budget": 600,
+    "beam_width": 4,
+    "max_depth": 4,
+    "actions_per_state": 100,
+    "max_dependency_chain": 32,
+    "temporary_placement_losses_allowed": true,
+    "same_type_alternative_targets": true,
+    "dynamic_target_blocker_and_local_helper_closure": true
+  },
+  "baseline_exact_typed_placements": 1229,
+  "best_exact_typed_placements": 1229,
+  "verified_net_placement_gain": 0,
+  "verified_best": null,
+  "statistics": {
+    "proposals": 600,
+    "legal_transitions": 95,
+    "rejected_transitions": 505,
+    "expanded_states": 6,
+    "unique_states": 83,
+    "duplicate_states": 13,
+    "frontier_widths": [
+      1,
+      4,
+      4,
+      4
+    ],
+    "depths_completed": 3,
+    "discovered_dependency_helpers": [
+      1,
+      8,
+      23,
+      45,
+      48,
+      61,
+      127,
+      135,
+      143,
+      172,
+      210,
+      211,
+      214,
+      255,
+      262,
+      266,
+      283,
+      287,
+      297,
+      325,
+      331,
+      350,
+      359,
+      391,
+      393,
+      409,
+      425,
+      434,
+      435,
+      549,
+      577,
+      592,
+      606,
+      652,
+      660,
+      667,
+      668,
+      710,
+      716,
+      720,
+      721,
+      730,
+      759,
+      786,
+      792,
+      797,
+      806,
+      811,
+      836,
+      978,
+      984,
+      1027,
+      1048,
+      1053,
+      1054,
+      1070,
+      1072,
+      1090,
+      1096,
+      1143,
+      1162,
+      1163,
+      1173,
+      1242,
+      1249,
+      1251,
+      1263,
+      1278,
+      1301,
+      1326,
+      1379,
+      1386,
+      1388,
+      1415,
+      1424,
+      1425,
+      1461
+    ],
+    "simulator_evaluation_seconds": 0.5546710072085261,
+    "state_scoring_seconds": 0.49384239967912436,
+    "cursor_restore_seconds": 0.024259696248918772,
+    "verification_seconds": 0.0,
+    "checkpoint_seconds": 0.16861830046400428,
+    "occupancy_set_rebuilds": 1,
+    "occupancy_delta_updates": 200,
+    "cursor_reset_fallbacks": 0,
+    "best_exact_placements_seen": 1229,
+    "verified_net_gain": 0,
+    "time_of_best_gain_seconds": null,
+    "final_frontier_count": 4,
+    "final_exact_typed_placements": 1229,
+    "all_positions_and_types_match_target": false,
+    "total_wall_seconds": 2.966000000014901,
+    "search_logic_seconds": 1.7246085964143276
+  },
+  "run_directory": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\coordinated_target_beam\\bounded_pilots\\coordinated_target_beam_Enterprise_20261205T164656_650224Z"
+}

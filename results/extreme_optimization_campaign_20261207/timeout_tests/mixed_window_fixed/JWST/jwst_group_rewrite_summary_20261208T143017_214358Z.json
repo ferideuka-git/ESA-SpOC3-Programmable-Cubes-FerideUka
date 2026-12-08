@@ -1,0 +1,32 @@
+{
+  "algorithm": "exact mixed-cube segment rewriting",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\multi_segment_rewrite\\JWST\\jwst_shortened_20261208T142453_690594Z.json",
+  "starting_exact_typed_placements": 544,
+  "final_exact_typed_placements": 544,
+  "exact_placement_gain": 0,
+  "source_commands": 29950,
+  "candidate_commands": 29950,
+  "commands_saved": 0,
+  "candidate_windows": 0,
+  "windows_tested": 0,
+  "tested_windows": [],
+  "expanded_states": 0,
+  "legal_transitions": 0,
+  "rejected_transitions": 0,
+  "independent_replay_and_udp_fitness": "TIME_LIMIT_DURING_SOURCE_REPLAY",
+  "candidate_result": null,
+  "deadline_seconds": 0.01,
+  "elapsed_seconds": 0.2812461853027344,
+  "monotonic_elapsed_seconds": 0.2809999999590218,
+  "time_limit_exhausted": true,
+  "verification_reserve_seconds": 39.95,
+  "parameters": {
+    "min_window": 4,
+    "max_window": 8,
+    "max_group": 3,
+    "max_windows": 10,
+    "nodes_per_window": 10,
+    "total_nodes": 20
+  }
+}

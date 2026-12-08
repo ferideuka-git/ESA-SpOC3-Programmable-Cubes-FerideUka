@@ -1,0 +1,509 @@
+{
+  "algorithm": "cooperative support moves then restore helper",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "route_summary": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\three_helper_remaining_focuses\\Enterprise\\three_helper_20261208T161706_783947Z\\enterprise_three_helper_summary_20261208T161706_783947Z.json",
+  "baseline_placements": 1236,
+  "best_verified_placements": 1236,
+  "verified_net_gain": 0,
+  "best_verified_result": null,
+  "best_verified_commands": 4536,
+  "statistics": {
+    "macros": 2,
+    "previously_correct_helpers": 2,
+    "support_proposals": 954,
+    "legal_support_moves": 229,
+    "rejected_support_moves": 725,
+    "unique_support_states": 214,
+    "restoration_routes_tested": 16,
+    "restoration_routes_found": 4,
+    "verified_net_gains": 0
+  },
+  "macro_results": [
+    {
+      "focus": 1365,
+      "focus_macro": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          2
+        ],
+        [
+          178,
+          4
+        ],
+        [
+          1365,
+          1
+        ],
+        [
+          1365,
+          5
+        ]
+      ],
+      "lost_correct_helpers": [
+        178
+      ],
+      "already_wrong_support_helpers": [
+        750,
+        802
+      ],
+      "placements_after_focus_macro": 1236,
+      "helper_tests": [
+        {
+          "cube": 178,
+          "compatible_empty_targets": 151,
+          "initial_legal_moves": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "support_pool_size": 16,
+          "depths": [
+            {
+              "depth": 1,
+              "generated": 21,
+              "retained": 4
+            },
+            {
+              "depth": 2,
+              "generated": 83,
+              "retained": 4
+            }
+          ],
+          "routes": [
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 6,
+                "legal_transitions": 53,
+                "rejected_transitions": 7,
+                "unique_positions": 5,
+                "inverse_checks": 53,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  12,
+                  2
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 5,
+                "legal_transitions": 37,
+                "rejected_transitions": 8,
+                "unique_positions": 4,
+                "inverse_checks": 37,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  12,
+                  3
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 8,
+                "legal_transitions": 56,
+                "rejected_transitions": 16,
+                "unique_positions": 5,
+                "inverse_checks": 56,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  26,
+                  4
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 11,
+                "legal_transitions": 79,
+                "rejected_transitions": 22,
+                "unique_positions": 8,
+                "inverse_checks": 79,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  162,
+                  4
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 10,
+                "legal_transitions": 88,
+                "rejected_transitions": 10,
+                "unique_positions": 7,
+                "inverse_checks": 88,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  181,
+                  0
+                ]
+              ],
+              "route": [
+                [
+                  178,
+                  3
+                ],
+                [
+                  178,
+                  5
+                ]
+              ],
+              "route_stats": {
+                "expanded": 7,
+                "legal_transitions": 68,
+                "rejected_transitions": 6,
+                "unique_positions": 6,
+                "inverse_checks": 68,
+                "inverse_resets": 0,
+                "stop_reason": "target_route_found"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  181,
+                  1
+                ]
+              ],
+              "route": [
+                [
+                  178,
+                  3
+                ],
+                [
+                  178,
+                  5
+                ]
+              ],
+              "route_stats": {
+                "expanded": 6,
+                "legal_transitions": 55,
+                "rejected_transitions": 6,
+                "unique_positions": 5,
+                "inverse_checks": 55,
+                "inverse_resets": 0,
+                "stop_reason": "target_route_found"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  12,
+                  2
+                ],
+                [
+                  12,
+                  2
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 9,
+                "legal_transitions": 84,
+                "rejected_transitions": 8,
+                "unique_positions": 7,
+                "inverse_checks": 84,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            }
+          ],
+          "unique_support_states": 104
+        }
+      ]
+    },
+    {
+      "focus": 1365,
+      "focus_macro": [
+        [
+          802,
+          5
+        ],
+        [
+          750,
+          2
+        ],
+        [
+          772,
+          5
+        ],
+        [
+          1365,
+          0
+        ],
+        [
+          1365,
+          4
+        ]
+      ],
+      "lost_correct_helpers": [
+        772
+      ],
+      "already_wrong_support_helpers": [
+        750,
+        802
+      ],
+      "placements_after_focus_macro": 1236,
+      "helper_tests": [
+        {
+          "cube": 772,
+          "compatible_empty_targets": 151,
+          "initial_legal_moves": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "support_pool_size": 16,
+          "depths": [
+            {
+              "depth": 1,
+              "generated": 21,
+              "retained": 4
+            },
+            {
+              "depth": 2,
+              "generated": 89,
+              "retained": 4
+            }
+          ],
+          "routes": [
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 7,
+                "legal_transitions": 60,
+                "rejected_transitions": 9,
+                "unique_positions": 6,
+                "inverse_checks": 60,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  12,
+                  2
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 13,
+                "legal_transitions": 100,
+                "rejected_transitions": 24,
+                "unique_positions": 9,
+                "inverse_checks": 100,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  12,
+                  3
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 13,
+                "legal_transitions": 99,
+                "rejected_transitions": 26,
+                "unique_positions": 9,
+                "inverse_checks": 99,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  26,
+                  4
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 10,
+                "legal_transitions": 74,
+                "rejected_transitions": 20,
+                "unique_positions": 7,
+                "inverse_checks": 74,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  162,
+                  4
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 11,
+                "legal_transitions": 94,
+                "rejected_transitions": 12,
+                "unique_positions": 8,
+                "inverse_checks": 94,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  178,
+                  0
+                ]
+              ],
+              "route": [
+                [
+                  772,
+                  5
+                ]
+              ],
+              "route_stats": {
+                "expanded": 1,
+                "legal_transitions": 7,
+                "rejected_transitions": 0,
+                "unique_positions": 1,
+                "inverse_checks": 7,
+                "inverse_resets": 0,
+                "stop_reason": "target_route_found"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  181,
+                  0
+                ]
+              ],
+              "route": null,
+              "route_stats": {
+                "expanded": 7,
+                "legal_transitions": 65,
+                "rejected_transitions": 6,
+                "unique_positions": 6,
+                "inverse_checks": 65,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            },
+            {
+              "support_path": [
+                [
+                  181,
+                  4
+                ],
+                [
+                  181,
+                  1
+                ]
+              ],
+              "route": [
+                [
+                  772,
+                  3
+                ],
+                [
+                  772,
+                  5
+                ]
+              ],
+              "route_stats": {
+                "expanded": 6,
+                "legal_transitions": 55,
+                "rejected_transitions": 6,
+                "unique_positions": 5,
+                "inverse_checks": 55,
+                "inverse_resets": 0,
+                "stop_reason": "target_route_found"
+              }
+            }
+          ],
+          "unique_support_states": 110
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 13.110847473144531,
+  "monotonic_elapsed_seconds": 13.109999999869615,
+  "deadline_expired": false,
+  "parameters": {
+    "time_limit_seconds": 30.0,
+    "support_cap": 16,
+    "beam_width": 4,
+    "route_seconds": 0.3,
+    "route_nodes": 200,
+    "route_depth": 12
+  }
+}

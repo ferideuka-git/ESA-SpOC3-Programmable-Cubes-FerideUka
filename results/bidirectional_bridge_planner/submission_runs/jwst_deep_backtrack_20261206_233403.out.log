@@ -1,0 +1,78 @@
+reverse JWST: resumed 100005 proposals, current suffix=11035, best overlap=530
+connector JWST anchor=0: resumed 300000 proposals, current overlap=523/643, best=530
+connector JWST anchor=0: backtracked to 11398 moves; best overlap=530
+connector JWST anchor=0: backtracked to 12698 moves; best overlap=530
+connector JWST anchor=0: backtracked to 12221 moves; best overlap=530
+connector JWST anchor=0: overlap=531/643 proposals=366567
+connector JWST anchor=0: overlap=532/643 proposals=366578
+connector JWST anchor=0: overlap=533/643 proposals=367321
+connector JWST anchor=0: backtracked to 11184 moves; best overlap=533
+connector JWST anchor=0: backtracked to 8967 moves; best overlap=533
+connector JWST anchor=0: backtracked to 11134 moves; best overlap=533
+connector JWST anchor=0: overlap=534/643 proposals=468407
+connector JWST anchor=0: overlap=535/643 proposals=469502
+connector JWST anchor=0: overlap=536/643 proposals=470596
+connector JWST anchor=0: overlap=537/643 proposals=471640
+connector JWST anchor=0: backtracked to 10978 moves; best overlap=537
+connector JWST anchor=1: resumed 238067 proposals, current overlap=541/643, best=541
+connector JWST anchor=1: backtracked to 9627 moves; best overlap=541
+connector JWST anchor=1: backtracked to 10546 moves; best overlap=541
+connector JWST anchor=1: backtracked to 10155 moves; best overlap=541
+connector JWST anchor=1: overlap=542/643 proposals=338602
+connector JWST anchor=1: overlap=543/643 proposals=341537
+connector JWST anchor=1: overlap=544/643 proposals=342266
+connector JWST anchor=1: backtracked to 10899 moves; best overlap=544
+connector JWST anchor=1: backtracked to 10392 moves; best overlap=544
+connector JWST anchor=1: overlap=545/643 proposals=408674
+connector JWST anchor=1: backtracked to 9453 moves; best overlap=545
+connector JWST anchor=1: overlap=546/643 proposals=441048
+connector JWST anchor=1: overlap=547/643 proposals=443459
+connector JWST anchor=1: overlap=548/643 proposals=443671
+connector JWST anchor=1: overlap=549/643 proposals=447734
+connector JWST anchor=1: backtracked to 10240 moves; best overlap=549
+connector JWST anchor=1: backtracked to 11713 moves; best overlap=549
+connector JWST anchor=2: resumed 72529 proposals, current overlap=526/643, best=530
+connector JWST anchor=2: backtracked to 10185 moves; best overlap=530
+connector JWST anchor=2: backtracked to 9812 moves; best overlap=530
+connector JWST anchor=2: backtracked to 10767 moves; best overlap=530
+connector JWST anchor=2: backtracked to 11460 moves; best overlap=530
+connector JWST anchor=2: backtracked to 10715 moves; best overlap=530
+connector JWST anchor=2: backtracked to 10775 moves; best overlap=530
+connector JWST anchor=2: backtracked to 9509 moves; best overlap=530
+connector JWST anchor=2: backtracked to 12450 moves; best overlap=530
+connector JWST anchor=2: backtracked to 10191 moves; best overlap=530
+connector JWST anchor=2: backtracked to 11428 moves; best overlap=530
+connector JWST anchor=2: backtracked to 10776 moves; best overlap=530
+connector JWST anchor=2: backtracked to 11745 moves; best overlap=530
+connector JWST anchor=2: overlap=531/643 proposals=430541
+connector JWST anchor=2: overlap=532/643 proposals=430942
+connector JWST anchor=2: overlap=533/643 proposals=431690
+connector JWST anchor=2: overlap=534/643 proposals=433410
+connector JWST anchor=2: backtracked to 10382 moves; best overlap=534
+connector JWST anchor=2: backtracked to 11689 moves; best overlap=534
+connector JWST anchor=2: overlap=535/643 proposals=490369
+connector JWST anchor=2: overlap=536/643 proposals=491227
+connector JWST anchor=2: overlap=537/643 proposals=491906
+connector JWST anchor=2: overlap=538/643 proposals=496073
+connector JWST anchor=3: resumed 71559 proposals, current overlap=511/643, best=530
+connector JWST anchor=3: backtracked to 11154 moves; best overlap=530
+connector JWST anchor=3: backtracked to 11346 moves; best overlap=530
+connector JWST anchor=3: backtracked to 12804 moves; best overlap=530
+connector JWST anchor=3: backtracked to 11321 moves; best overlap=530
+connector JWST anchor=3: backtracked to 12325 moves; best overlap=530
+connector JWST anchor=3: backtracked to 9670 moves; best overlap=530
+connector JWST anchor=3: backtracked to 12728 moves; best overlap=530
+connector JWST anchor=3: backtracked to 12132 moves; best overlap=530
+connector JWST anchor=3: backtracked to 10861 moves; best overlap=530
+connector JWST anchor=3: backtracked to 11964 moves; best overlap=530
+connector JWST anchor=3: backtracked to 10894 moves; best overlap=530
+connector JWST anchor=3: backtracked to 10564 moves; best overlap=530
+connector JWST anchor=3: backtracked to 12667 moves; best overlap=530
+connector JWST anchor=3: backtracked to 10867 moves; best overlap=530
+connector JWST anchor=3: overlap=531/643 proposals=452354
+connector JWST anchor=3: backtracked to 10056 moves; best overlap=531
+connector JWST anchor=3: overlap=532/643 proposals=484210
+connector JWST anchor=3: overlap=533/643 proposals=488255
+connector JWST anchor=3: overlap=534/643 proposals=488434
+connector JWST anchor=3: backtracked to 10372 moves; best overlap=534
+JWST: reverse anchors=4, best warm-prefix overlap=530/643, complete=False, official_best=508/643, replay=not_completed_by_bridge_search; historical best remains independently verified, results=C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\bidirectional_bridge_planner\bidirectional_bridge_JWST_seed_2026_20261206T215913_415440Z\jwst_seed_2026_bridge_search_20261206T230610_813523Z.json

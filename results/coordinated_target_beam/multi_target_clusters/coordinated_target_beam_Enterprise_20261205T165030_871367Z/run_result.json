@@ -1,0 +1,232 @@
+{
+  "algorithm": "Diverse coordinated full-state target beam",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\saved_intermediate_gain\\goal_first_forward_Enterprise_20261205T151129_408118Z\\verified_global_best.json",
+  "focus_cubes": [
+    45,
+    396,
+    669
+  ],
+  "initial_goal_options": [
+    [
+      [
+        16,
+        38,
+        9
+      ],
+      [
+        16,
+        37,
+        9
+      ],
+      [
+        16,
+        36,
+        9
+      ],
+      [
+        16,
+        37,
+        8
+      ],
+      [
+        16,
+        37,
+        10
+      ]
+    ],
+    [
+      [
+        15,
+        36,
+        10
+      ],
+      [
+        14,
+        36,
+        10
+      ],
+      [
+        15,
+        35,
+        10
+      ],
+      [
+        15,
+        37,
+        10
+      ],
+      [
+        16,
+        36,
+        10
+      ]
+    ],
+    [
+      [
+        14,
+        36,
+        10
+      ],
+      [
+        16,
+        37,
+        10
+      ],
+      [
+        15,
+        37,
+        10
+      ],
+      [
+        16,
+        36,
+        10
+      ],
+      [
+        16,
+        37,
+        9
+      ]
+    ]
+  ],
+  "root_assignment_cost": 1720,
+  "parameters": {
+    "proposal_budget": 3000,
+    "beam_width": 6,
+    "max_depth": 8,
+    "actions_per_state": 100,
+    "max_dependency_chain": 48,
+    "temporary_placement_losses_allowed": true,
+    "same_type_alternative_targets": true,
+    "dynamic_target_blocker_and_local_helper_closure": true
+  },
+  "baseline_exact_typed_placements": 1229,
+  "best_exact_typed_placements": 1229,
+  "verified_net_placement_gain": 0,
+  "verified_best": null,
+  "statistics": {
+    "proposals": 3000,
+    "legal_transitions": 667,
+    "rejected_transitions": 2333,
+    "expanded_states": 30,
+    "unique_states": 579,
+    "duplicate_states": 89,
+    "frontier_widths": [
+      1,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "depths_completed": 6,
+    "discovered_dependency_helpers": [
+      1,
+      5,
+      8,
+      23,
+      48,
+      61,
+      127,
+      135,
+      143,
+      172,
+      210,
+      211,
+      214,
+      255,
+      262,
+      266,
+      283,
+      287,
+      297,
+      312,
+      325,
+      331,
+      350,
+      359,
+      391,
+      393,
+      409,
+      425,
+      434,
+      435,
+      549,
+      568,
+      577,
+      592,
+      606,
+      652,
+      660,
+      666,
+      667,
+      668,
+      710,
+      716,
+      720,
+      721,
+      730,
+      759,
+      762,
+      770,
+      786,
+      792,
+      797,
+      806,
+      811,
+      836,
+      978,
+      984,
+      998,
+      1027,
+      1048,
+      1053,
+      1054,
+      1070,
+      1072,
+      1086,
+      1090,
+      1096,
+      1143,
+      1162,
+      1163,
+      1164,
+      1173,
+      1242,
+      1249,
+      1251,
+      1263,
+      1278,
+      1301,
+      1326,
+      1347,
+      1379,
+      1386,
+      1388,
+      1394,
+      1415,
+      1424,
+      1425,
+      1461
+    ],
+    "simulator_evaluation_seconds": 3.805741903372109,
+    "state_scoring_seconds": 7.853995900601149,
+    "cursor_restore_seconds": 0.26308289309963584,
+    "verification_seconds": 0.0,
+    "checkpoint_seconds": 0.6231750999577343,
+    "occupancy_set_rebuilds": 1,
+    "occupancy_delta_updates": 1453,
+    "cursor_reset_fallbacks": 0,
+    "best_exact_placements_seen": 1229,
+    "verified_net_gain": 0,
+    "time_of_best_gain_seconds": null,
+    "final_frontier_count": 6,
+    "final_exact_typed_placements": 1229,
+    "all_positions_and_types_match_target": false,
+    "total_wall_seconds": 14.859638100024313,
+    "search_logic_seconds": 2.313642302993685
+  },
+  "run_directory": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\coordinated_target_beam\\multi_target_clusters\\coordinated_target_beam_Enterprise_20261205T165030_871367Z"
+}

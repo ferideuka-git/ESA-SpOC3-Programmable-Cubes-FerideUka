@@ -1,0 +1,29 @@
+{
+  "scenario": "Enterprise",
+  "method": "bidirectional exact predecessor search",
+  "focus_cube": 510,
+  "goal": [
+    23,
+    28,
+    2
+  ],
+  "baseline_exact_typed_placements": 1229,
+  "goal_configuration_connected": true,
+  "stats": {
+    "proposals": 60,
+    "legal_transitions": 11,
+    "rejected_transitions": 49,
+    "expanded_forward": 2,
+    "expanded_backward": 1,
+    "states_forward": 9,
+    "states_backward": 1,
+    "inverse_restores": 11,
+    "inverse_fallback_resets": 0,
+    "official_predecessor_checks": 0,
+    "precheck_false_positives": 0,
+    "max_forward_depth": 2,
+    "max_backward_depth": 0,
+    "meeting": false
+  },
+  "route_found": false
+}

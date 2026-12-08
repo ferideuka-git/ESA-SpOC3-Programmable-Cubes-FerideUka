@@ -1,0 +1,14 @@
+{
+  "result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\partial_order_full\\JWST\\jwst_partial_order_shortened_20261208T174447_914305Z.json",
+  "source": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\partial_order_smoke\\JWST\\jwst_partial_order_shortened_20261208T174206_867604Z.json",
+  "correct_cubes": 544,
+  "commands": 26518,
+  "commands_removed": 3400,
+  "fitness": -0.675695748148148,
+  "replay_status": "PASS",
+  "accepted_commands": 26518,
+  "saved_positions_match": true,
+  "udp_positions_match": true,
+  "fitness_matches_udp": true,
+  "all_positions_and_types_match_target": false
+}

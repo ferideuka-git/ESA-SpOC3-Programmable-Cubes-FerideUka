@@ -1,0 +1,57 @@
+{
+  "experiment": "same_type_target_reassignment_then_dependency_beam",
+  "scenario": "JWST",
+  "seed": 52123,
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "warm_start_placements": 508,
+  "warm_start_commands": 2592,
+  "shuttle": {
+    "cube_id": 3,
+    "move_id": 4,
+    "legal": true,
+    "source_target": [
+      14,
+      9,
+      4
+    ],
+    "destination": [
+      14,
+      9,
+      3
+    ]
+  },
+  "focus_cube_id": 251,
+  "focus_type": 1,
+  "goal": [
+    14,
+    9,
+    4
+  ],
+  "limits": {
+    "seconds": 35,
+    "max_proposals": 6000,
+    "beam_width": 8,
+    "max_depth": 10,
+    "active_limit": 40
+  },
+  "search": {
+    "proposals": 5452,
+    "accepted": 1555,
+    "rejected": 3897,
+    "beam_nodes": 1459,
+    "max_depth_reached": 4
+  },
+  "beam_details": {
+    "best_focus_distance": 2,
+    "best_precondition_cost": 15.0,
+    "best_node_score": 22.5,
+    "checkpoint_score": 22.5,
+    "root_node_score": 22.5,
+    "path_kind": "none"
+  },
+  "found_path": false,
+  "path_length": null,
+  "new_best_verified": false,
+  "final_placements": 508,
+  "reason": "bounded coordinated search found no exact-placement improvement"
+}

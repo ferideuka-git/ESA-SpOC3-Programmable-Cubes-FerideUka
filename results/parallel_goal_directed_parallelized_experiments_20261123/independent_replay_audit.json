@@ -1,0 +1,1181 @@
+{
+  "audited_result_files": 13,
+  "replay_pass_count": 13,
+  "replay_fail_count": 0,
+  "fitness_calls_during_independent_audit": 13,
+  "results": [
+    {
+      "scenario": "Enterprise",
+      "seed": 77777,
+      "run_type": "intensification",
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.3896771830985916,
+      "commands": 2034,
+      "proposals": 14400,
+      "legal_proposals": 8358,
+      "rejected_proposals": 6042,
+      "internal_inverse_calls": 8358,
+      "internal_path_move_calls": 7411,
+      "simulator_resets": 1,
+      "snapshot_loads": 468,
+      "elapsed_seconds": 186.00076999992598,
+      "generations": 13,
+      "beam_nodes_expanded": 13,
+      "macro_actions_generated": 12,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 13,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "no_new_legal_macro_candidates",
+      "parameters": {
+        "max_proposals": 30000,
+        "time_limit_seconds": 180.0,
+        "beam_width_initial": 12,
+        "beam_width_max": 24,
+        "max_generations": 60,
+        "proposals_per_node": 1200,
+        "focus_goals": 12,
+        "route_nodes": 30,
+        "route_depth": 10,
+        "macro_depth": 3,
+        "max_blockers": 10,
+        "max_macros_per_node": 32,
+        "stagnation_widen_after": 2,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_intensification_20261123\\parallel_goal_directed_Enterprise_seed_77777_20261122T234529_166597Z\\enterprise_seed_77777.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 2026,
+      "run_type": "intensification",
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 387,
+      "incorrect": 256,
+      "match_percent": 60.186625194401245,
+      "improvement_vs_baseline": 2,
+      "fitness": -0.47940761481481486,
+      "commands": 1804,
+      "proposals": 12000,
+      "legal_proposals": 6930,
+      "rejected_proposals": 5070,
+      "internal_inverse_calls": 6930,
+      "internal_path_move_calls": 6083,
+      "simulator_resets": 1,
+      "snapshot_loads": 315,
+      "elapsed_seconds": 26.147846100036986,
+      "generations": 9,
+      "beam_nodes_expanded": 12,
+      "macro_actions_generated": 15,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 15,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 302,
+          "total": 473,
+          "incorrect": 171,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 12000,
+        "time_limit_seconds": 150.0,
+        "beam_width_initial": 10,
+        "beam_width_max": 20,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 10,
+        "route_nodes": 28,
+        "route_depth": 9,
+        "macro_depth": 3,
+        "max_blockers": 8,
+        "max_macros_per_node": 24,
+        "stagnation_widen_after": 2,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_intensification_20261123\\parallel_goal_directed_JWST_seed_2026_20261122T234420_294736Z\\jwst_seed_2026.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 52123,
+      "run_type": "intensification",
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 387,
+      "incorrect": 256,
+      "match_percent": 60.186625194401245,
+      "improvement_vs_baseline": 2,
+      "fitness": -0.47944571851851864,
+      "commands": 1796,
+      "proposals": 6000,
+      "legal_proposals": 3146,
+      "rejected_proposals": 2854,
+      "internal_inverse_calls": 3146,
+      "internal_path_move_calls": 2880,
+      "simulator_resets": 1,
+      "snapshot_loads": 204,
+      "elapsed_seconds": 26.769356600008905,
+      "generations": 3,
+      "beam_nodes_expanded": 6,
+      "macro_actions_generated": 15,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 16,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 302,
+          "total": 473,
+          "incorrect": 171,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 6000,
+        "time_limit_seconds": 150.0,
+        "beam_width_initial": 8,
+        "beam_width_max": 16,
+        "max_generations": 30,
+        "proposals_per_node": 1000,
+        "focus_goals": 8,
+        "route_nodes": 24,
+        "route_depth": 8,
+        "macro_depth": 3,
+        "max_blockers": 8,
+        "max_macros_per_node": 20,
+        "stagnation_widen_after": 2,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_intensification_20261123\\parallel_goal_directed_JWST_seed_52123_20261122T234316_049826Z\\jwst_seed_52123.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 77777,
+      "run_type": "intensification",
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 387,
+      "incorrect": 256,
+      "match_percent": 60.186625194401245,
+      "improvement_vs_baseline": 2,
+      "fitness": -0.47944571851851864,
+      "commands": 1796,
+      "proposals": 2400,
+      "legal_proposals": 1392,
+      "rejected_proposals": 1008,
+      "internal_inverse_calls": 1392,
+      "internal_path_move_calls": 1273,
+      "simulator_resets": 1,
+      "snapshot_loads": 60,
+      "elapsed_seconds": 6.746446300065145,
+      "generations": 2,
+      "beam_nodes_expanded": 2,
+      "macro_actions_generated": 1,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 2,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 302,
+          "total": 473,
+          "incorrect": 171,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "no_new_legal_macro_candidates",
+      "parameters": {
+        "max_proposals": 30000,
+        "time_limit_seconds": 180.0,
+        "beam_width_initial": 12,
+        "beam_width_max": 24,
+        "max_generations": 60,
+        "proposals_per_node": 1200,
+        "focus_goals": 12,
+        "route_nodes": 30,
+        "route_depth": 10,
+        "macro_depth": 3,
+        "max_blockers": 10,
+        "max_macros_per_node": 32,
+        "stagnation_widen_after": 2,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_intensification_20261123\\parallel_goal_directed_JWST_seed_77777_20261122T234509_790736Z\\jwst_seed_77777.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "run_type": "equal_budget",
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.3896887010954617,
+      "commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 925,
+      "rejected_proposals": 1575,
+      "internal_inverse_calls": 925,
+      "internal_path_move_calls": 1028,
+      "simulator_resets": 1,
+      "snapshot_loads": 141,
+      "elapsed_seconds": 75.96149090002291,
+      "generations": 2,
+      "beam_nodes_expanded": 5,
+      "macro_actions_generated": 21,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 19,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 2500,
+        "time_limit_seconds": 150.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_Enterprise_seed_12345_20261122T233919_588292Z\\enterprise_seed_12345.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "run_type": "equal_budget",
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.3896887010954617,
+      "commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 924,
+      "rejected_proposals": 1576,
+      "internal_inverse_calls": 924,
+      "internal_path_move_calls": 1022,
+      "simulator_resets": 1,
+      "snapshot_loads": 140,
+      "elapsed_seconds": 49.08802980009932,
+      "generations": 2,
+      "beam_nodes_expanded": 5,
+      "macro_actions_generated": 21,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 19,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 2500,
+        "time_limit_seconds": 150.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_Enterprise_seed_2026_20261122T234036_268233Z\\enterprise_seed_2026.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "run_type": "equal_budget",
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.3896887010954617,
+      "commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 924,
+      "rejected_proposals": 1576,
+      "internal_inverse_calls": 924,
+      "internal_path_move_calls": 1022,
+      "simulator_resets": 1,
+      "snapshot_loads": 140,
+      "elapsed_seconds": 90.02322209998965,
+      "generations": 2,
+      "beam_nodes_expanded": 5,
+      "macro_actions_generated": 21,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 19,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 2500,
+        "time_limit_seconds": 150.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_Enterprise_seed_52123_20261122T233744_457139Z\\enterprise_seed_52123.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 12345,
+      "run_type": "equal_budget",
+      "cube_count": 148,
+      "baseline_best": 132,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.853504409171076,
+      "commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1698,
+      "rejected_proposals": 702,
+      "internal_inverse_calls": 1698,
+      "internal_path_move_calls": 962,
+      "simulator_resets": 1,
+      "snapshot_loads": 75,
+      "elapsed_seconds": 5.769252200028859,
+      "generations": 2,
+      "beam_nodes_expanded": 3,
+      "macro_actions_generated": 9,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 10,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 2400,
+        "time_limit_seconds": 90.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_ISS_seed_12345_20261122T233616_326198Z\\iss_seed_12345.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 2026,
+      "run_type": "equal_budget",
+      "cube_count": 148,
+      "baseline_best": 132,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.853504409171076,
+      "commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1698,
+      "rejected_proposals": 702,
+      "internal_inverse_calls": 1698,
+      "internal_path_move_calls": 962,
+      "simulator_resets": 1,
+      "snapshot_loads": 75,
+      "elapsed_seconds": 4.401274999952875,
+      "generations": 2,
+      "beam_nodes_expanded": 3,
+      "macro_actions_generated": 9,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 10,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 2400,
+        "time_limit_seconds": 90.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_ISS_seed_2026_20261122T233625_132266Z\\iss_seed_2026.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 52123,
+      "run_type": "equal_budget",
+      "cube_count": 148,
+      "baseline_best": 132,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "improvement_vs_baseline": 0,
+      "fitness": -0.853504409171076,
+      "commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1698,
+      "rejected_proposals": 702,
+      "internal_inverse_calls": 1698,
+      "internal_path_move_calls": 962,
+      "simulator_resets": 1,
+      "snapshot_loads": 75,
+      "elapsed_seconds": 4.360688499989919,
+      "generations": 2,
+      "beam_nodes_expanded": 3,
+      "macro_actions_generated": 9,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 10,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 2400,
+        "time_limit_seconds": 90.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_ISS_seed_52123_20261122T233606_773581Z\\iss_seed_52123.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 12345,
+      "run_type": "equal_budget",
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 386,
+      "incorrect": 257,
+      "match_percent": 60.031104199066874,
+      "improvement_vs_baseline": 1,
+      "fitness": -0.4774742962962963,
+      "commands": 1790,
+      "proposals": 3000,
+      "legal_proposals": 1807,
+      "rejected_proposals": 1193,
+      "internal_inverse_calls": 1807,
+      "internal_path_move_calls": 1225,
+      "simulator_resets": 1,
+      "snapshot_loads": 104,
+      "elapsed_seconds": 18.81548180000391,
+      "generations": 2,
+      "beam_nodes_expanded": 3,
+      "macro_actions_generated": 13,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 14,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 3000,
+        "time_limit_seconds": 120.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_JWST_seed_12345_20261122T233658_013778Z\\jwst_seed_12345.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 2026,
+      "run_type": "equal_budget",
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 386,
+      "incorrect": 257,
+      "match_percent": 60.031104199066874,
+      "improvement_vs_baseline": 1,
+      "fitness": -0.4774742962962963,
+      "commands": 1790,
+      "proposals": 3000,
+      "legal_proposals": 1807,
+      "rejected_proposals": 1193,
+      "internal_inverse_calls": 1807,
+      "internal_path_move_calls": 1225,
+      "simulator_resets": 1,
+      "snapshot_loads": 104,
+      "elapsed_seconds": 19.073136100079864,
+      "generations": 2,
+      "beam_nodes_expanded": 3,
+      "macro_actions_generated": 13,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 14,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 3000,
+        "time_limit_seconds": 120.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_JWST_seed_2026_20261122T233720_050290Z\\jwst_seed_2026.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 52123,
+      "run_type": "equal_budget",
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 386,
+      "incorrect": 257,
+      "match_percent": 60.031104199066874,
+      "improvement_vs_baseline": 1,
+      "fitness": -0.4774742962962963,
+      "commands": 1790,
+      "proposals": 3000,
+      "legal_proposals": 1807,
+      "rejected_proposals": 1193,
+      "internal_inverse_calls": 1807,
+      "internal_path_move_calls": 1225,
+      "simulator_resets": 1,
+      "snapshot_loads": 104,
+      "elapsed_seconds": 18.655511499964632,
+      "generations": 2,
+      "beam_nodes_expanded": 3,
+      "macro_actions_generated": 13,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 14,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "parameters": {
+        "max_proposals": 3000,
+        "time_limit_seconds": 120.0,
+        "beam_width_initial": 6,
+        "beam_width_max": 12,
+        "max_generations": 40,
+        "proposals_per_node": 1000,
+        "focus_goals": 4,
+        "route_nodes": 18,
+        "route_depth": 6,
+        "macro_depth": 2,
+        "max_blockers": 5,
+        "max_macros_per_node": 12,
+        "stagnation_widen_after": 3,
+        "blocker_detection": "candidates come from the official simulator surroundings, wrong-type target occupancy and reachable route frontier; route accessibility is rechecked after legal macro moves",
+        "macro_policy": "direct placement routes and temporary blocker relocation paths up to macro_depth; temporarily worse states survive only if they preserve bounded assignment potential or expose more focus targets",
+        "parallelism": "independent beam alternatives are expanded sequentially using isolated position snapshots and one private simulator; no simulator object is shared across concurrent workers",
+        "movement_validation": "ProgrammableCubes.apply_single_update_step for every proposal, route, relocation and final replay"
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_JWST_seed_52123_20261122T233635_366876Z\\jwst_seed_52123.json"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "method": "Independent replay with ESA ProgrammableCubes from original initial configuration; separate udp.fitness() replay; type-aware set intersection against original target arrays.",
+  "results": [
+    {
+      "scenario": "ISS",
+      "seed": 2026,
+      "result_json": "results\\route_any_goal_experiments_20261121\\route_ISS_seed_2026_20261121T185240_368176Z\\iss_seed_2026.json",
+      "cube_count": 148,
+      "initial_type_counts": {
+        "0": 66,
+        "1": 22,
+        "2": 60
+      },
+      "target_type_counts": {
+        "0": 66,
+        "1": 22,
+        "2": 60
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 66,
+          "target_positions": 66,
+          "correct": 53,
+          "incorrect": 13,
+          "full_type_match": false
+        },
+        "1": {
+          "cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "full_type_match": false
+        },
+        "2": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 50,
+          "incorrect": 10,
+          "full_type_match": false
+        }
+      },
+      "correct_positions": 122,
+      "incorrect_positions": 26,
+      "match_percent": 82.43243243243244,
+      "all_positions_and_types_match_target": false,
+      "fitness_saved": -0.7789465020576133,
+      "fitness_official_independent": -0.7789465020576133,
+      "fitness_equal": true,
+      "accepted_commands": 676,
+      "proposals": 10000,
+      "legal_proposals": 6553,
+      "rejected_proposals": 3447,
+      "proposal_accounting_consistent": true,
+      "elapsed_seconds": 17.2814566999441,
+      "all_commands_accepted_on_independent_replay": true,
+      "saved_positions_match_independent_replay": true,
+      "official_udp_positions_match_independent_replay": true,
+      "official_replay_pass": true
+    },
+    {
+      "scenario": "JWST",
+      "seed": 2026,
+      "result_json": "results\\route_any_goal_experiments_20261121\\route_JWST_seed_2026_20261121T185632_710107Z\\jwst_seed_2026.json",
+      "cube_count": 643,
+      "initial_type_counts": {
+        "0": 4,
+        "1": 473,
+        "2": 24,
+        "3": 93,
+        "4": 47,
+        "5": 2
+      },
+      "target_type_counts": {
+        "0": 4,
+        "1": 473,
+        "2": 24,
+        "3": 93,
+        "4": 47,
+        "5": 2
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "full_type_match": false
+        },
+        "1": {
+          "cubes": 473,
+          "target_positions": 473,
+          "correct": 296,
+          "incorrect": 177,
+          "full_type_match": false
+        },
+        "2": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "full_type_match": false
+        },
+        "3": {
+          "cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "full_type_match": false
+        },
+        "4": {
+          "cubes": 47,
+          "target_positions": 47,
+          "correct": 20,
+          "incorrect": 27,
+          "full_type_match": false
+        },
+        "5": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "full_type_match": true
+        }
+      },
+      "correct_positions": 379,
+      "incorrect_positions": 264,
+      "match_percent": 58.94245723172628,
+      "all_positions_and_types_match_target": false,
+      "fitness_saved": -0.46427923703703705,
+      "fitness_official_independent": -0.46427923703703705,
+      "fitness_equal": true,
+      "accepted_commands": 1621,
+      "proposals": 10000,
+      "legal_proposals": 1786,
+      "rejected_proposals": 8214,
+      "proposal_accounting_consistent": true,
+      "elapsed_seconds": 60.36501949990634,
+      "all_commands_accepted_on_independent_replay": true,
+      "saved_positions_match_independent_replay": true,
+      "official_udp_positions_match_independent_replay": true,
+      "official_replay_pass": true
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "result_json": "results\\route_any_goal_smoke_20261121\\route_Enterprise_seed_12345_20261121T185103_468473Z\\enterprise_seed_12345.json",
+      "cube_count": 1472,
+      "initial_type_counts": {
+        "0": 1269,
+        "1": 2,
+        "2": 10,
+        "3": 60,
+        "4": 4,
+        "5": 24,
+        "6": 60,
+        "7": 12,
+        "8": 25,
+        "9": 6
+      },
+      "target_type_counts": {
+        "0": 1269,
+        "1": 2,
+        "2": 10,
+        "3": 60,
+        "4": 4,
+        "5": 24,
+        "6": 60,
+        "7": 12,
+        "8": 25,
+        "9": 6
+      },
+      "matches_by_type": {
+        "0": {
+          "cubes": 1269,
+          "target_positions": 1269,
+          "correct": 736,
+          "incorrect": 533,
+          "full_type_match": false
+        },
+        "1": {
+          "cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "full_type_match": true
+        },
+        "2": {
+          "cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "full_type_match": false
+        },
+        "3": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "full_type_match": false
+        },
+        "4": {
+          "cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "full_type_match": false
+        },
+        "5": {
+          "cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "full_type_match": false
+        },
+        "6": {
+          "cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "full_type_match": false
+        },
+        "7": {
+          "cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "full_type_match": false
+        },
+        "8": {
+          "cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "full_type_match": false
+        },
+        "9": {
+          "cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "full_type_match": false
+        }
+      },
+      "correct_positions": 781,
+      "incorrect_positions": 691,
+      "match_percent": 53.057065217391305,
+      "all_positions_and_types_match_target": false,
+      "fitness_saved": -0.38883145539906117,
+      "fitness_official_independent": -0.38883145539906117,
+      "fitness_equal": true,
+      "accepted_commands": 2010,
+      "proposals": 500,
+      "legal_proposals": 291,
+      "rejected_proposals": 209,
+      "proposal_accounting_consistent": true,
+      "elapsed_seconds": 32.491627800045535,
+      "all_commands_accepted_on_independent_replay": true,
+      "saved_positions_match_independent_replay": true,
+      "official_udp_positions_match_independent_replay": true,
+      "official_replay_pass": true
+    }
+  ]
+}

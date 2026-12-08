@@ -1,0 +1,38 @@
+{
+  "experiment": "Enterprise_shuttle_cube_reassignment_after_focus_placement",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "group_macro": [
+    [
+      162,
+      5
+    ],
+    [
+      1365,
+      5
+    ]
+  ],
+  "staged_matches": 1227,
+  "focus_1365_position": [
+    29,
+    41,
+    10
+  ],
+  "shuttle_cube": 162,
+  "shuttle_type": 0,
+  "empty_same_type_targets": 158,
+  "route_stats": {
+    "nodes": 1400,
+    "proposals": 8400,
+    "accepted": 5594,
+    "rejected": 2806,
+    "simulator_initialization_seconds": 0.09631079994142056,
+    "path_reposition_moves": 10722,
+    "reset_fallbacks": 0
+  },
+  "route_found": false,
+  "route": [],
+  "elapsed_seconds": 7.301908900029957,
+  "status": "no_fixed_environment_route_for_shuttle_cube"
+}

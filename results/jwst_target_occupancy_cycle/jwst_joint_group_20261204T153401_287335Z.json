@@ -1,0 +1,32 @@
+{
+  "experiment": "JWST_exact_joint_group_BFS",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "group_cubes": [
+    96,
+    265,
+    488,
+    231
+  ],
+  "goal_condition": "more exact typed placements than baseline and cube 488 at [9,15,2]",
+  "limits": {
+    "expanded_nodes": 1800,
+    "proposals": 30000,
+    "depth": 10,
+    "seconds": 18
+  },
+  "stats": {
+    "expanded": 256,
+    "proposals": 6139,
+    "accepted": 1791,
+    "rejected": 4348,
+    "unique_states": 723,
+    "max_depth": 6,
+    "best_score": 508,
+    "best_path": []
+  },
+  "solution_found": false,
+  "solution_path": [],
+  "status": "no_verified_net_gain"
+}

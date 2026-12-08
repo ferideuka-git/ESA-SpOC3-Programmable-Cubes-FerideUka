@@ -1,0 +1,16 @@
+{
+  "scenario": "Enterprise",
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "sha256": "bdaf73343f8d10a1471d3f6e63356d047a28c371008f233f8aed2bbc0c6f4015",
+  "typed_target_matches": 1236,
+  "total_cubes": 1472,
+  "commands": 4536,
+  "command_limit": 100000,
+  "all_commands_accepted": true,
+  "saved_positions_match": true,
+  "udp_positions_match": true,
+  "fitness_saved": -0.7857228169014084,
+  "fitness_replayed": -0.7857228169014084,
+  "all_positions_and_types_match_target": false,
+  "elapsed_seconds": 2.726106899790466
+}

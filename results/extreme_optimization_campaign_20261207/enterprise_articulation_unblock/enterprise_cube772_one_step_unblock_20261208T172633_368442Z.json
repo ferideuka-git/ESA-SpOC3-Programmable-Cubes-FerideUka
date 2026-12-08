@@ -1,0 +1,230 @@
+{
+  "experiment": "one-step neighbor actions to unblock cube772",
+  "hypothesis": "moving a currently mobile face-neighbor can reconnect articulation components and make at least one cube772 move legal",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_branch_macro": [
+    [
+      802,
+      5
+    ],
+    [
+      750,
+      2
+    ],
+    [
+      178,
+      4
+    ],
+    [
+      1365,
+      1
+    ],
+    [
+      1365,
+      5
+    ],
+    [
+      181,
+      4
+    ],
+    [
+      181,
+      0
+    ],
+    [
+      178,
+      3
+    ],
+    [
+      178,
+      5
+    ]
+  ],
+  "starting_placements": 1236,
+  "cube772_neighbors": [
+    362,
+    414,
+    513,
+    1168,
+    181
+  ],
+  "candidate_helper_transitions": 9,
+  "results": [
+    {
+      "helper": 414,
+      "helper_move": 1,
+      "placements_after": 1235,
+      "opened_772_moves": [],
+      "772_failure_reasons": [
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity"
+      ]
+    },
+    {
+      "helper": 513,
+      "helper_move": 4,
+      "placements_after": 1236,
+      "opened_772_moves": [],
+      "772_failure_reasons": [
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity"
+      ]
+    },
+    {
+      "helper": 513,
+      "helper_move": 5,
+      "placements_after": 1235,
+      "opened_772_moves": [],
+      "772_failure_reasons": [
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity"
+      ]
+    },
+    {
+      "helper": 1168,
+      "helper_move": 4,
+      "placements_after": 1235,
+      "opened_772_moves": [],
+      "772_failure_reasons": [
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity"
+      ]
+    },
+    {
+      "helper": 1168,
+      "helper_move": 5,
+      "placements_after": 1235,
+      "opened_772_moves": [],
+      "772_failure_reasons": [
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity"
+      ]
+    },
+    {
+      "helper": 181,
+      "helper_move": 2,
+      "placements_after": 1236,
+      "opened_772_moves": [
+        4,
+        5
+      ],
+      "772_failure_reasons": [
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry"
+      ]
+    },
+    {
+      "helper": 181,
+      "helper_move": 3,
+      "placements_after": 1236,
+      "opened_772_moves": [
+        4,
+        5
+      ],
+      "772_failure_reasons": [
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry"
+      ]
+    },
+    {
+      "helper": 181,
+      "helper_move": 4,
+      "placements_after": 1236,
+      "opened_772_moves": [],
+      "772_failure_reasons": [
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity",
+        "connectivity"
+      ]
+    },
+    {
+      "helper": 181,
+      "helper_move": 5,
+      "placements_after": 1236,
+      "opened_772_moves": [
+        4,
+        5
+      ],
+      "772_failure_reasons": [
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry"
+      ]
+    }
+  ],
+  "successes": [
+    {
+      "helper": 181,
+      "helper_move": 2,
+      "placements_after": 1236,
+      "opened_772_moves": [
+        4,
+        5
+      ],
+      "772_failure_reasons": [
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry"
+      ]
+    },
+    {
+      "helper": 181,
+      "helper_move": 3,
+      "placements_after": 1236,
+      "opened_772_moves": [
+        4,
+        5
+      ],
+      "772_failure_reasons": [
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry"
+      ]
+    },
+    {
+      "helper": 181,
+      "helper_move": 5,
+      "placements_after": 1236,
+      "opened_772_moves": [
+        4,
+        5
+      ],
+      "772_failure_reasons": [
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry",
+        "pivot_geometry"
+      ]
+    }
+  ]
+}

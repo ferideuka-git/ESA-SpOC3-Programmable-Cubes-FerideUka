@@ -1,0 +1,15 @@
+{
+  "algorithm": "one-command exact-target scan",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261208T091738_762329Z\\jwst_scaffold_mobility_candidate.json",
+  "starting_correct_cubes": 544,
+  "starting_commands": 29999,
+  "command_slack": 1,
+  "misplaced_cube_count": 99,
+  "proposals": 594,
+  "legal_transitions": 232,
+  "net_gain_candidates": 0,
+  "best_verified_candidate": null,
+  "elapsed_seconds": 7.444385199807584,
+  "conclusion": "no remaining one-command placement"
+}

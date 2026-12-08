@@ -1,0 +1,37 @@
+{
+  "algorithm": "exact target-placement helper macro planner",
+  "scenario": "Enterprise",
+  "seed": 20261207,
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_exact_placements": 1236,
+  "final_exact_placements": 1236,
+  "new_exact_placements": 0,
+  "all_positions_and_types_match_target": false,
+  "commands": 4536,
+  "fitness": -0.7857228169014084,
+  "replay_status": "PASS",
+  "search_statistics": {
+    "target_cubes_examined": 1,
+    "search_nodes": 2257,
+    "target_actions_accepted": 0,
+    "target_actions_rejected": 0,
+    "helper_actions_proposed": 2256,
+    "helper_actions_accepted": 2256,
+    "helper_actions_rejected": 0,
+    "restore_actions_accepted": 0,
+    "complete_target_macros": 0,
+    "verified_placement_gains": 0,
+    "elapsed_seconds": 133.40362809970975
+  },
+  "no_gain_rounds": 1,
+  "verified_result_paths": [],
+  "limits": {
+    "time_limit_seconds": 150.0,
+    "max_targets": 1,
+    "max_helper_actions": 20000,
+    "max_helper_depth": 5,
+    "max_search_nodes": 12000,
+    "max_placements": 1,
+    "max_distance": 5
+  }
+}

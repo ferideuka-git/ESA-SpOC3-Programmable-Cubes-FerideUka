@@ -1,0 +1,127 @@
+{
+  "experiment": "next_distinct_same_type_target_shuttle_groups",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T222815_748730Z\\enterprise_result.json",
+  "starting_placements": 1224,
+  "candidate_groups_tested": [
+    {
+      "shuttle_cube_id": 293,
+      "shuttle_move_id": 4,
+      "freed_target": [
+        21,
+        2,
+        8
+      ],
+      "destination": [
+        20,
+        2,
+        8
+      ],
+      "focus_cube_id": 457,
+      "focus_distance": 2,
+      "proposals": 71,
+      "accepted": 15,
+      "rejected": 56,
+      "depth": 1,
+      "beam_details": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 7.0,
+        "best_node_score": 12.0,
+        "checkpoint_score": 12.0,
+        "root_node_score": 20.125,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "exact_gain": 0
+    },
+    {
+      "shuttle_cube_id": 397,
+      "shuttle_move_id": 3,
+      "freed_target": [
+        28,
+        11,
+        7
+      ],
+      "destination": [
+        28,
+        10,
+        7
+      ],
+      "focus_cube_id": 341,
+      "focus_distance": 2,
+      "proposals": 342,
+      "accepted": 66,
+      "rejected": 276,
+      "depth": 2,
+      "beam_details": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 15.25,
+        "best_node_score": 20.25,
+        "checkpoint_score": 20.25,
+        "root_node_score": 24.0,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "exact_gain": 0
+    },
+    {
+      "shuttle_cube_id": 532,
+      "shuttle_move_id": 2,
+      "freed_target": [
+        21,
+        16,
+        1
+      ],
+      "destination": [
+        21,
+        16,
+        2
+      ],
+      "focus_cube_id": 839,
+      "focus_distance": 2,
+      "proposals": 250,
+      "accepted": 71,
+      "rejected": 179,
+      "depth": 1,
+      "beam_details": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 15.25,
+        "best_node_score": 20.9,
+        "checkpoint_score": 20.9,
+        "root_node_score": 22.0,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "exact_gain": 0
+    },
+    {
+      "shuttle_cube_id": 560,
+      "shuttle_move_id": 0,
+      "freed_target": [
+        20,
+        12,
+        7
+      ],
+      "destination": [
+        21,
+        12,
+        7
+      ],
+      "focus_cube_id": 586,
+      "focus_distance": 2,
+      "proposals": 286,
+      "accepted": 64,
+      "rejected": 222,
+      "depth": 1,
+      "beam_details": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 15.25,
+        "best_node_score": 20.9,
+        "checkpoint_score": 20.9,
+        "root_node_score": 22.25,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "exact_gain": 0
+    }
+  ],
+  "verified_gain": false,
+  "verified_result": null,
+  "best_placements": 1224
+}

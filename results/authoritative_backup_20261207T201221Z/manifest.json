@@ -1,0 +1,23 @@
+{
+  "created_utc": "20261207T201221Z",
+  "files": {
+    "ISS": {
+      "source": "results/occupied_target_chain_planner_resumable/occupied_target_chain_ISS_seed_2026_148_verified_20261124T171921_501414Z/iss_result.json",
+      "backup": "iss_authoritative.json",
+      "sha256": "7f79ff4eb13f9cd2a0b9db398254d998e4542be9e8d2b9ed4ce7063a86966599",
+      "bytes": 32744
+    },
+    "JWST": {
+      "source": "results/exact_target_placement/JWST/macro_search/jwst_534_verified_direct_move_20261207T181943_909968Z.json",
+      "backup": "jwst_authoritative.json",
+      "sha256": "88ebee46bde3e85a44826b7704f599124fac13727eb1039334adeb4cb65c36ad",
+      "bytes": 181470
+    },
+    "Enterprise": {
+      "source": "results/exact_target_placement/Enterprise/macro_search/enterprise_1236_verified_20261207T154728_685599Z.json",
+      "backup": "enterprise_authoritative.json",
+      "sha256": "bdaf73343f8d10a1471d3f6e63356d047a28c371008f233f8aed2bbc0c6f4015",
+      "bytes": 185724
+    }
+  }
+}

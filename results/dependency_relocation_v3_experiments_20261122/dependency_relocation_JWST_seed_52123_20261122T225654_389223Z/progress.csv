@@ -1,0 +1,2 @@
+macro,task_cube_id,cube_type,target_position,task_manhattan,target_wrong_occupant,target_local_occupancy,route_directly_reachable,blockers_tested,relocation_prefixes_tested,dependency_edges_added,cycles_seen,new_complete_target_routes,restore_routes,plan_status,failure_reason,commands_added,start_matches,candidate_matches,best_matches,proposals_total,legal_total,rejected_total,elapsed_seconds
+1,417,3,"[12, 10, 6]",5,1,43,0,18,47,4,0,0,0,failed,no_net_improving_dependency_sequence,0,385,385,385,3000,1581,1419,21.29701009998098

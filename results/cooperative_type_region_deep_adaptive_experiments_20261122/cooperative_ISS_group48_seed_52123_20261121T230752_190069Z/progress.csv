@@ -1,0 +1,9 @@
+macro,agent,focus_type,focus_zone,operator,group_size,destroy_count,parking_found,repair_path_found,proposals_total,legal_total,rejected_total,candidate_correct,current_correct,best_correct,candidate_blockers,assignment_cost,accepted,new_global_best,repeat_state,archive_size,correct_by_type_json
+1,0,2,4,type_region_bundle,48,5,1,1,150,21,129,131,131,132,1,102,1,0,0,3,"{""0"": 58, ""1"": 19, ""2"": 54}"
+2,1,2,0,type_region_bundle,48,8,0,1,300,57,243,23,23,132,21,477,1,0,0,4,"{""0"": 14, ""1"": 2, ""2"": 7}"
+3,2,1,0,type_region_bundle,39,5,0,1,450,96,354,131,131,132,1,101,1,0,0,5,"{""0"": 58, ""1"": 19, ""2"": 54}"
+4,3,0,4,type_region_bundle,48,8,1,1,600,121,479,22,22,132,20,478,1,0,0,6,"{""0"": 13, ""1"": 2, ""2"": 7}"
+5,0,0,3,target_blockers,40,8,5,1,750,211,539,127,131,132,1,109,0,0,0,7,"{""0"": 54, ""1"": 19, ""2"": 54}"
+6,1,1,0,type_region_bundle,39,5,1,1,900,259,641,131,23,132,1,102,0,0,1,7,"{""0"": 58, ""1"": 19, ""2"": 54}"
+7,2,2,4,type_region_bundle,48,5,2,1,1050,296,754,129,129,132,1,104,1,0,0,8,"{""0"": 58, ""1"": 19, ""2"": 52}"
+8,3,0,3,target_blockers,40,8,3,1,1200,379,821,129,22,132,1,106,0,0,0,9,"{""0"": 56, ""1"": 19, ""2"": 54}"

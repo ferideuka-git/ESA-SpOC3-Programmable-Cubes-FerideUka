@@ -1,0 +1,30 @@
+{
+  "experiment": "Enterprise_exact_one_helper_focus_macro",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "shuttle": [
+    560,
+    5
+  ],
+  "shuttle_target_preserved_matches": 1227,
+  "focus_cube": 586,
+  "focus_goal": [
+    20,
+    12,
+    7
+  ],
+  "helper_moves_tested": {
+    "helpers": 178,
+    "helper_move_proposals": 1068,
+    "helper_accepted": 248,
+    "helper_rejected": 820,
+    "focus_move_proposals": 1488,
+    "focus_accepted": 0,
+    "focus_rejected": 1488
+  },
+  "macro_found": false,
+  "macro": [],
+  "elapsed_seconds": 12.244255699915811,
+  "status": "no_one_helper_macro_reached_focus_target"
+}

@@ -1,0 +1,64 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\saved_intermediate_gain\\goal_first_forward_Enterprise_20261205T145212_540428Z\\verified_global_best.json",
+  "group": [
+    40
+  ],
+  "focus_cubes": [
+    40
+  ],
+  "baseline_exact_typed_placements": 1228,
+  "assignment_cost": 1726,
+  "group_assignment_variants": 1,
+  "distinct_focus_goal_variants": 1,
+  "parameters": {
+    "proposal_limit": 180,
+    "state_limit": 150,
+    "max_depth": 1,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          16,
+          3,
+          7
+        ]
+      ],
+      "proposals": 6,
+      "legal_transitions": 4,
+      "rejected_transitions": 2,
+      "expanded_states": 5,
+      "unique_states": 5,
+      "max_depth": 1,
+      "goal_tests": 5,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1228,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 4,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 0,
+      "best_focus_precondition_cost": 0,
+      "initial_legal_target_progress_moves": 1,
+      "best_legal_target_progress_moves": 2,
+      "initial_focus_distance": 3,
+      "best_focus_distance": 2,
+      "focus_goal_reached": false,
+      "endpoint_kind": "focus_distance_checkpoint"
+    }
+  ],
+  "improvement_found": false,
+  "branch_checkpoint": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\branch_checkpoint_tests\\goal_first_forward_Enterprise_20261205T151050_051031Z\\focus_distance_branch_checkpoint.json",
+    "focus_distance_improvement": 1,
+    "exact_typed_placements": 1228,
+    "accepted_commands": 4448,
+    "independent_replay": true,
+    "udp_positions_match_replay": true,
+    "fitness": -0.7788072613458528,
+    "is_global_best": false
+  },
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\branch_checkpoint_tests\\goal_first_forward_Enterprise_20261205T151050_051031Z\\enterprise_goal_first_forward.json"
+}

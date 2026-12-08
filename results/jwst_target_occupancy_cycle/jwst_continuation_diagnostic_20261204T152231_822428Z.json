@@ -1,0 +1,246 @@
+{
+  "experiment": "JWST_continue_occupancy_cycle_after_helper_macro",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "prefix_macro": [
+    [
+      96,
+      4,
+      1,
+      [
+        10,
+        15,
+        1
+      ]
+    ],
+    [
+      265,
+      0,
+      1,
+      [
+        8,
+        14,
+        2
+      ]
+    ],
+    [
+      488,
+      3,
+      1,
+      [
+        9,
+        14,
+        2
+      ]
+    ]
+  ],
+  "intermediate_matches": 507,
+  "focus_position": [
+    9,
+    14,
+    2
+  ],
+  "focus_target": [
+    9,
+    15,
+    2
+  ],
+  "candidate_next_focus_moves": [
+    {
+      "move": 0,
+      "accepted": false,
+      "destination": [
+        9,
+        14,
+        2
+      ],
+      "reaches_target": false
+    },
+    {
+      "move": 1,
+      "accepted": false,
+      "destination": [
+        9,
+        14,
+        2
+      ],
+      "reaches_target": false
+    },
+    {
+      "move": 2,
+      "accepted": true,
+      "destination": [
+        9,
+        13,
+        2
+      ],
+      "reaches_target": false
+    },
+    {
+      "move": 3,
+      "accepted": false,
+      "destination": [
+        9,
+        14,
+        2
+      ],
+      "reaches_target": false
+    },
+    {
+      "move": 4,
+      "accepted": false,
+      "destination": [
+        9,
+        14,
+        2
+      ],
+      "reaches_target": false
+    },
+    {
+      "move": 5,
+      "accepted": false,
+      "destination": [
+        9,
+        14,
+        2
+      ],
+      "reaches_target": false
+    }
+  ],
+  "continuation_search": {
+    "proposals": 758,
+    "accepted": 153,
+    "rejected": 605,
+    "beam_nodes": 141,
+    "max_depth_reached": 2
+  },
+  "continuation_metrics": {
+    "best_focus_distance": 0,
+    "best_precondition_cost": 0.0,
+    "best_node_score": 2.5,
+    "checkpoint_score": 2.5,
+    "root_node_score": 10.15,
+    "path_kind": "exact_match_improvement"
+  },
+  "continuation_path": [
+    [
+      265,
+      0
+    ],
+    [
+      488,
+      1
+    ]
+  ],
+  "continuation_score": 508,
+  "replay_after_focus_search": "PASS",
+  "matches_after_focus_search": 508,
+  "focus_final_position": [
+    9,
+    15,
+    2
+  ],
+  "replacement_type": 1,
+  "replacement_goal": [
+    9,
+    13,
+    2
+  ],
+  "replacement_candidates": [
+    [
+      2,
+      265
+    ],
+    [
+      3,
+      231
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      209
+    ],
+    [
+      4,
+      316
+    ],
+    [
+      4,
+      433
+    ]
+  ],
+  "replacement_tests": [
+    {
+      "cube": 265,
+      "distance": 2,
+      "found": false,
+      "stats": {
+        "nodes": 220,
+        "proposals": 1320,
+        "accepted": 837,
+        "rejected": 483,
+        "simulator_initialization_seconds": 0.02197639993391931,
+        "path_reposition_moves": 1164,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube": 231,
+      "distance": 3,
+      "found": false,
+      "stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.023017799947410822,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    },
+    {
+      "cube": 0,
+      "distance": 4,
+      "found": false,
+      "stats": {
+        "nodes": 1,
+        "proposals": 6,
+        "accepted": 0,
+        "rejected": 6,
+        "simulator_initialization_seconds": 0.023691199952736497,
+        "path_reposition_moves": 0,
+        "reset_fallbacks": 0
+      }
+    }
+  ],
+  "final_matches": 508,
+  "final_commands": 2597,
+  "macro": [
+    [
+      96,
+      4
+    ],
+    [
+      265,
+      0
+    ],
+    [
+      488,
+      3
+    ],
+    [
+      265,
+      0
+    ],
+    [
+      488,
+      1
+    ]
+  ],
+  "focus_at_goal": true,
+  "status": "no_net_gain"
+}

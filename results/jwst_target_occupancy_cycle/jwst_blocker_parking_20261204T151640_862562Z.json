@@ -1,0 +1,101 @@
+{
+  "experiment": "JWST_blocker_park_on_own_target",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "prefix_move": [
+    96,
+    4
+  ],
+  "blocker_type": 4,
+  "blocker_after_prefix": [
+    10,
+    15,
+    1
+  ],
+  "empty_compatible_targets": [
+    [
+      8,
+      9,
+      4
+    ],
+    [
+      8,
+      9,
+      8
+    ],
+    [
+      9,
+      9,
+      4
+    ],
+    [
+      9,
+      9,
+      6
+    ],
+    [
+      10,
+      9,
+      9
+    ],
+    [
+      11,
+      9,
+      4
+    ],
+    [
+      11,
+      9,
+      6
+    ],
+    [
+      11,
+      9,
+      7
+    ],
+    [
+      11,
+      9,
+      9
+    ],
+    [
+      12,
+      9,
+      5
+    ],
+    [
+      12,
+      9,
+      6
+    ],
+    [
+      12,
+      9,
+      7
+    ],
+    [
+      13,
+      9,
+      4
+    ]
+  ],
+  "route_limits": {
+    "nodes": 1600,
+    "depth": 50,
+    "proposals": 9600
+  },
+  "route_found": false,
+  "route_stats": {
+    "nodes": 806,
+    "proposals": 4836,
+    "accepted": 3122,
+    "rejected": 1714,
+    "simulator_initialization_seconds": 0.03317119996063411,
+    "path_reposition_moves": 6016,
+    "reset_fallbacks": 0
+  },
+  "route": [],
+  "elapsed_search_seconds": 3.814251699950546,
+  "status": "no_route_to_empty_own_type_target_after_clearance"
+}

@@ -1,0 +1,12 @@
+{
+  "algorithm": "third-helper target unlock continuation",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "pair_diagnostic": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\two_scaffold_route\\Enterprise\\two_scaffold_route_20261208T092232_447452Z\\enterprise_two_scaffold_route_summary.json",
+  "status": "TIME_LIMIT_DURING_WARM_START_REPLAY",
+  "warm_start_commands": 4536,
+  "warm_start_commands_replayed": 0,
+  "elapsed_seconds": 0.09075665473937988,
+  "monotonic_elapsed_seconds": 0.0940000000409782,
+  "time_limit_seconds": 0.01
+}

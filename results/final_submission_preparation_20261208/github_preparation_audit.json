@@ -1,0 +1,137 @@
+{
+  "git": {
+    "root": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti",
+    "branch": "main",
+    "remotes": "",
+    "recent_commits": "",
+    "status_entries": 3627,
+    "staged": 3438,
+    "unstaged": 3,
+    "untracked": 189,
+    "included_file_count": 3627,
+    "missing_index_worktree_files": [],
+    "git_count_objects": "count: 3331\nsize: 709.61 MiB\nin-pack: 0\npacks: 0\nsize-pack: 0 bytes\nprune-packable: 0\ngarbage: 0\nsize-garbage: 0 bytes",
+    "results_directory_ignored": false,
+    "status_after_staging_attempt": {
+      "status_entries": 3627,
+      "staged": 3438,
+      "unstaged": 3,
+      "untracked": 189,
+      "index_lock_created": false,
+      "attempt": "git add -A",
+      "outcome": "Permission denied creating .git/index.lock; no index change"
+    }
+  },
+  "size": {
+    "included_worktree_bytes": 1950901817,
+    "included_worktree_gib": 1.817,
+    "results_file_count": 3524,
+    "results_bytes": 1906771269,
+    "results_gib": 1.776,
+    "over_50_mib": [],
+    "over_100_mib": [],
+    "largest_included_files": [
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T122713_542209Z\\jwst_462_final.json",
+        "bytes": 21249131
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261127T234337_304121Z\\jwst_461_final.json",
+        "bytes": 21247840
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T122458_388109Z\\jwst_462_final.json",
+        "bytes": 21159464
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T122233_604192Z\\jwst_461_final.json",
+        "bytes": 21158076
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261127T233140_879750Z\\jwst_461_final.json",
+        "bytes": 21157840
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T122458_388109Z\\jwst_462_verified_001.json",
+        "bytes": 21129564
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T214950_575005Z\\jwst_462_final.json",
+        "bytes": 20164648
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T215338_604738Z\\jwst_462_final.json",
+        "bytes": 20164647
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T214228_056876Z\\jwst_462_final.json",
+        "bytes": 20119224
+      },
+      {
+        "path": "results\\dependency_closure_group_planner\\dependency_closure_JWST_seed_52123_20261128T131455_165041Z\\jwst_462_final.json",
+        "bytes": 20118199
+      }
+    ]
+  },
+  "secret_scan": {
+    "patterns": [
+      "private key block",
+      "AWS key id",
+      "GitHub token shape",
+      "Slack token shape",
+      "OpenAI-style key shape"
+    ],
+    "text_files_scanned": 2553,
+    "large_text_files_skipped": 0,
+    "matches": [],
+    "final_document_rescan": [
+      {
+        "file": "README.md",
+        "matches": []
+      },
+      {
+        "file": "FINAL_SUBMISSION_SUMMARY.md",
+        "matches": []
+      },
+      {
+        "file": "interactive_cube_viewer.py",
+        "matches": []
+      },
+      {
+        "file": "visualizations/final_submission_20261208/interactive_cube_viewer.html",
+        "matches": []
+      }
+    ],
+    "final_document_matches": 0,
+    "post_final_edit_rescan": [
+      {
+        "file": "README.md",
+        "matches": []
+      },
+      {
+        "file": "FINAL_SUBMISSION_SUMMARY.md",
+        "matches": []
+      },
+      {
+        "file": "interactive_cube_viewer.py",
+        "matches": []
+      },
+      {
+        "file": "visualizations/final_submission_20261208/interactive_cube_viewer.html",
+        "matches": []
+      }
+    ]
+  },
+  "official_esa_integrity": {
+    "archive_present": true,
+    "archive_matching_files": 22,
+    "missing_files": [],
+    "sha256_mismatches": []
+  },
+  "quality": {
+    "python_source_count": 52,
+    "visualizer_html_bytes": 90823,
+    "screenshot_count": 3
+  },
+  "active_python_process_probe": ""
+}

@@ -1,0 +1,35 @@
+{
+  "algorithm": "third-helper target unlock continuation",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "pair_diagnostic": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\two_scaffold_route\\Enterprise\\two_scaffold_route_20261208T092232_447452Z\\enterprise_two_scaffold_route_summary.json",
+  "baseline_placements": 1236,
+  "best_verified_placements": 1236,
+  "verified_net_gain": 0,
+  "best_verified_commands": 4536,
+  "best_verified_result": null,
+  "statistics": {
+    "starting_placements": 1236,
+    "pair_focus_cases": 6,
+    "helper_proposals": 0,
+    "legal_helper_moves": 0,
+    "rejected_helper_moves": 0,
+    "unique_helper_states": 0,
+    "route_attempts": 0,
+    "routes_found": 0,
+    "verified_gains": 0
+  },
+  "tests": [],
+  "checkpoint_paths": [],
+  "time_limit_seconds": 10.0,
+  "elapsed_seconds": 1.8959276676177979,
+  "monotonic_elapsed_seconds": 1.9070000001229346,
+  "deadline_expired": false,
+  "verification_reserve_seconds": 20.0,
+  "parameters": {
+    "helper_cap": 12,
+    "beam_width": 3,
+    "route_nodes": 50,
+    "route_depth": 8
+  }
+}

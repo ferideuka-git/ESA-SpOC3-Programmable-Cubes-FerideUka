@@ -1,0 +1,41 @@
+{
+  "algorithm": "incremental precondition-directed anytime goal search",
+  "scenario": "JWST",
+  "seed": 52123,
+  "initial_source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\JWST\\jwst_469_verified_20261129T201025_587647Z.json",
+  "current_root_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\JWST\\jwst_469_verified_20261129T201025_587647Z.json",
+  "starting_exact_placements": 469,
+  "best_exact_placements": 469,
+  "new_exact_placements": 0,
+  "all_positions_and_types_match_target": false,
+  "best_fitness": -0.6408689555555556,
+  "best_result": null,
+  "checkpoint": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\jwst_focus0_restore\\JWST\\jwst_frontier_20261129T203215_116549Z.json.gz",
+  "checkpoint_resume_validated": true,
+  "statistics": {
+    "expanded_nodes": 22,
+    "generated_actions": 192,
+    "proposals": 32,
+    "accepted_moves": 32,
+    "rejected_moves": 0,
+    "duplicate_states": 3,
+    "dependency_requests": 841,
+    "target_moves": 6,
+    "target_placements": 5,
+    "restored_helpers": 0,
+    "restore_proposals": 58,
+    "restore_accepted": 25,
+    "restore_rejected": 33,
+    "macro_move_checks": 943,
+    "macro_hits": 14,
+    "elapsed_seconds_x1000": 34753
+  },
+  "remaining_frontier_nodes": 17,
+  "visited_states": 33,
+  "active_focus_cube": 0,
+  "focus_target": [
+    7,
+    12,
+    3
+  ]
+}

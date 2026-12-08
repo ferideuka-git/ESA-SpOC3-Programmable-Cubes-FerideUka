@@ -1,0 +1,16 @@
+{
+  "scenario": "ISS",
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\occupied_target_chain_planner_resumable\\occupied_target_chain_ISS_seed_2026_148_verified_20261124T171921_501414Z\\iss_result.json",
+  "sha256": "7f79ff4eb13f9cd2a0b9db398254d998e4542be9e8d2b9ed4ce7063a86966599",
+  "typed_target_matches": 148,
+  "total_cubes": 148,
+  "commands": 1058,
+  "command_limit": 6000,
+  "all_commands_accepted": true,
+  "saved_positions_match": true,
+  "udp_positions_match": true,
+  "fitness_saved": -0.9769864785420341,
+  "fitness_replayed": -0.9769864785420341,
+  "all_positions_and_types_match_target": true,
+  "elapsed_seconds": 0.5027143000625074
+}

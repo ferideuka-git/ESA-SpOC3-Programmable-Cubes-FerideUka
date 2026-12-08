@@ -1,0 +1,656 @@
+{
+  "audited_result_files": 9,
+  "replay_pass_count": 9,
+  "replay_fail_count": 0,
+  "fitness_calls_during_independent_audit": 9,
+  "results": [
+    {
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_replayed": -0.3896887010954617,
+      "accepted_commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 907,
+      "rejected_proposals": 1593,
+      "internal_inverse_calls": 907,
+      "internal_path_move_calls": 997,
+      "simulator_resets": 1,
+      "snapshot_loads": 126,
+      "elapsed_seconds": 26.075362899922766,
+      "generations": 2,
+      "beam_nodes_expanded": 2,
+      "macro_actions_generated": 18,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 19,
+      "route_cache_hits": 26,
+      "reachability_checks": 76,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "incorrect": 532,
+          "total": 1269,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "incorrect": 0,
+          "total": 2,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "incorrect": 9,
+          "total": 10,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "incorrect": 49,
+          "total": 60,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "incorrect": 2,
+          "total": 4,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "incorrect": 20,
+          "total": 24,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "incorrect": 40,
+          "total": 60,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "incorrect": 11,
+          "total": 12,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "incorrect": 22,
+          "total": 25,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "incorrect": 5,
+          "total": 6,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_Enterprise_seed_12345_20261122T233033_327660Z\\enterprise_seed_12345.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_replayed": -0.3896887010954617,
+      "accepted_commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 907,
+      "rejected_proposals": 1593,
+      "internal_inverse_calls": 907,
+      "internal_path_move_calls": 997,
+      "simulator_resets": 1,
+      "snapshot_loads": 126,
+      "elapsed_seconds": 24.47087449999526,
+      "generations": 2,
+      "beam_nodes_expanded": 2,
+      "macro_actions_generated": 18,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 19,
+      "route_cache_hits": 26,
+      "reachability_checks": 76,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "incorrect": 532,
+          "total": 1269,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "incorrect": 0,
+          "total": 2,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "incorrect": 9,
+          "total": 10,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "incorrect": 49,
+          "total": 60,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "incorrect": 2,
+          "total": 4,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "incorrect": 20,
+          "total": 24,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "incorrect": 40,
+          "total": 60,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "incorrect": 11,
+          "total": 12,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "incorrect": 22,
+          "total": 25,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "incorrect": 5,
+          "total": 6,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_Enterprise_seed_2026_20261122T233101_811611Z\\enterprise_seed_2026.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "cube_count": 1472,
+      "baseline_best": 782,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_replayed": -0.3896887010954617,
+      "accepted_commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 907,
+      "rejected_proposals": 1593,
+      "internal_inverse_calls": 907,
+      "internal_path_move_calls": 997,
+      "simulator_resets": 1,
+      "snapshot_loads": 126,
+      "elapsed_seconds": 25.51428800006397,
+      "generations": 2,
+      "beam_nodes_expanded": 2,
+      "macro_actions_generated": 18,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 19,
+      "route_cache_hits": 26,
+      "reachability_checks": 76,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "incorrect": 532,
+          "total": 1269,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "incorrect": 0,
+          "total": 2,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "incorrect": 9,
+          "total": 10,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "incorrect": 49,
+          "total": 60,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "incorrect": 2,
+          "total": 4,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "incorrect": 20,
+          "total": 24,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "incorrect": 40,
+          "total": 60,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "incorrect": 11,
+          "total": 12,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "incorrect": 22,
+          "total": 25,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "incorrect": 5,
+          "total": 6,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_Enterprise_seed_52123_20261122T233004_956665Z\\enterprise_seed_52123.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 12345,
+      "cube_count": 148,
+      "baseline_best": 132,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.853504409171076,
+      "fitness_replayed": -0.853504409171076,
+      "accepted_commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1705,
+      "rejected_proposals": 695,
+      "internal_inverse_calls": 1705,
+      "internal_path_move_calls": 969,
+      "simulator_resets": 1,
+      "snapshot_loads": 63,
+      "elapsed_seconds": 3.03559139999561,
+      "generations": 1,
+      "beam_nodes_expanded": 1,
+      "macro_actions_generated": 9,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 10,
+      "route_cache_hits": 12,
+      "reachability_checks": 40,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "incorrect": 8,
+          "total": 66,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "incorrect": 3,
+          "total": 22,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "incorrect": 5,
+          "total": 60,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_ISS_seed_12345_20261122T232850_910503Z\\iss_seed_12345.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 2026,
+      "cube_count": 148,
+      "baseline_best": 132,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.853504409171076,
+      "fitness_replayed": -0.853504409171076,
+      "accepted_commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1705,
+      "rejected_proposals": 695,
+      "internal_inverse_calls": 1705,
+      "internal_path_move_calls": 969,
+      "simulator_resets": 1,
+      "snapshot_loads": 63,
+      "elapsed_seconds": 4.333905900013633,
+      "generations": 1,
+      "beam_nodes_expanded": 1,
+      "macro_actions_generated": 9,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 10,
+      "route_cache_hits": 12,
+      "reachability_checks": 40,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "incorrect": 8,
+          "total": 66,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "incorrect": 3,
+          "total": 22,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "incorrect": 5,
+          "total": 60,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_ISS_seed_2026_20261122T232857_333472Z\\iss_seed_2026.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 52123,
+      "cube_count": 148,
+      "baseline_best": 132,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.853504409171076,
+      "fitness_replayed": -0.853504409171076,
+      "accepted_commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1705,
+      "rejected_proposals": 695,
+      "internal_inverse_calls": 1705,
+      "internal_path_move_calls": 969,
+      "simulator_resets": 1,
+      "snapshot_loads": 63,
+      "elapsed_seconds": 2.8714536000043154,
+      "generations": 1,
+      "beam_nodes_expanded": 1,
+      "macro_actions_generated": 9,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 10,
+      "route_cache_hits": 12,
+      "reachability_checks": 40,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "incorrect": 8,
+          "total": 66,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "incorrect": 3,
+          "total": 22,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "incorrect": 5,
+          "total": 60,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_ISS_seed_52123_20261122T232844_910101Z\\iss_seed_52123.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 12345,
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.47547905925925926,
+      "fitness_replayed": -0.47547905925925926,
+      "accepted_commands": 1789,
+      "proposals": 3000,
+      "legal_proposals": 1831,
+      "rejected_proposals": 1169,
+      "internal_inverse_calls": 1831,
+      "internal_path_move_calls": 1216,
+      "simulator_resets": 1,
+      "snapshot_loads": 81,
+      "elapsed_seconds": 8.110004400019534,
+      "generations": 1,
+      "beam_nodes_expanded": 1,
+      "macro_actions_generated": 12,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 13,
+      "route_cache_hits": 16,
+      "reachability_checks": 52,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "incorrect": 2,
+          "total": 4,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "incorrect": 172,
+          "total": 473,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 9,
+          "incorrect": 15,
+          "total": 24,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "incorrect": 43,
+          "total": 93,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "incorrect": 26,
+          "total": 47,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "incorrect": 0,
+          "total": 2,
+          "all_positions_match": true
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_JWST_seed_12345_20261122T232945_510852Z\\jwst_seed_12345.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 2026,
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.47547905925925926,
+      "fitness_replayed": -0.47547905925925926,
+      "accepted_commands": 1789,
+      "proposals": 3000,
+      "legal_proposals": 1831,
+      "rejected_proposals": 1169,
+      "internal_inverse_calls": 1831,
+      "internal_path_move_calls": 1216,
+      "simulator_resets": 1,
+      "snapshot_loads": 81,
+      "elapsed_seconds": 6.564677199930884,
+      "generations": 1,
+      "beam_nodes_expanded": 1,
+      "macro_actions_generated": 12,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 13,
+      "route_cache_hits": 16,
+      "reachability_checks": 52,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "incorrect": 2,
+          "total": 4,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "incorrect": 172,
+          "total": 473,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 9,
+          "incorrect": 15,
+          "total": 24,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "incorrect": 43,
+          "total": 93,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "incorrect": 26,
+          "total": 47,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "incorrect": 0,
+          "total": 2,
+          "all_positions_match": true
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_JWST_seed_2026_20261122T232955_491584Z\\jwst_seed_2026.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 52123,
+      "cube_count": 643,
+      "baseline_best": 385,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "improvement_vs_baseline": 0,
+      "fitness_saved": -0.47547905925925926,
+      "fitness_replayed": -0.47547905925925926,
+      "accepted_commands": 1789,
+      "proposals": 3000,
+      "legal_proposals": 1831,
+      "rejected_proposals": 1169,
+      "internal_inverse_calls": 1831,
+      "internal_path_move_calls": 1216,
+      "simulator_resets": 1,
+      "snapshot_loads": 81,
+      "elapsed_seconds": 9.421397400088608,
+      "generations": 1,
+      "beam_nodes_expanded": 1,
+      "macro_actions_generated": 12,
+      "macro_actions_pruned": 0,
+      "unique_states_seen": 13,
+      "route_cache_hits": 16,
+      "reachability_checks": 52,
+      "full_target": false,
+      "replay_status": "PASS",
+      "stop_reason": "proposal_limit",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "incorrect": 2,
+          "total": 4,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "incorrect": 172,
+          "total": 473,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 9,
+          "incorrect": 15,
+          "total": 24,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "incorrect": 43,
+          "total": 93,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "incorrect": 26,
+          "total": 47,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "incorrect": 0,
+          "total": 2,
+          "all_positions_match": true
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_experiments_20261123\\parallel_goal_directed_JWST_seed_52123_20261122T232931_570609Z\\jwst_seed_52123.json"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+reverse JWST: resumed 100004 proposals, current suffix=11035, best overlap=530
+connector JWST anchor=0: resumed 300000 proposals, current overlap=523/643, best=530
+connector JWST anchor=1: resumed 99000 proposals, current overlap=526/643, best=531
+connector JWST anchor=1: backtracked to 2 moves; best overlap=531
+connector JWST anchor=1: overlap=532/643 proposals=165885
+connector JWST anchor=1: overlap=533/643 proposals=166698
+connector JWST anchor=1: overlap=534/643 proposals=166844
+connector JWST anchor=1: overlap=535/643 proposals=169943
+connector JWST anchor=1: overlap=536/643 proposals=169963
+connector JWST anchor=1: overlap=537/643 proposals=172784
+connector JWST anchor=1: overlap=538/643 proposals=173772
+connector JWST anchor=1: overlap=539/643 proposals=174274
+connector JWST anchor=1: backtracked to 17082 moves; best overlap=539
+connector JWST anchor=1: backtracked to 17082 moves; best overlap=539
+connector JWST anchor=1: overlap=540/643 proposals=183333
+connector JWST anchor=1: backtracked to 17165 moves; best overlap=540
+connector JWST anchor=1: backtracked to 17165 moves; best overlap=540
+connector JWST anchor=1: backtracked to 17165 moves; best overlap=540
+connector JWST anchor=1: backtracked to 17165 moves; best overlap=540
+connector JWST anchor=1: overlap=541/643 proposals=199940
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541
+connector JWST anchor=1: backtracked to 17198 moves; best overlap=541

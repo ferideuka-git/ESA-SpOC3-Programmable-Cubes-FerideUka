@@ -1,0 +1,97 @@
+{
+  "algorithm": "target-pair bidirectional exact-state bridge",
+  "scenario": "Enterprise",
+  "seed": 20261207,
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "hypothesis": "Two selected same-type cubes may require an interleaved legal route to two adjacent empty Target cells even when fixed-state one-cube route sweeps fail.",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536,
+    "fitness": -0.7857228169014084
+  },
+  "parameters": {
+    "time_limit_seconds": 75.0,
+    "max_simulator_calls": 12000,
+    "max_states_per_side": 600,
+    "max_depth_per_side": 5,
+    "max_assignments": 1,
+    "source_pool": 8,
+    "helper_ids": [
+      1,
+      1162
+    ],
+    "helper_target_positions": [],
+    "helper_goal_positions": [
+      [
+        16,
+        38,
+        8
+      ],
+      [
+        16,
+        38,
+        10
+      ]
+    ]
+  },
+  "search": {
+    "ranked_empty_same_type_target_pairs": 174,
+    "tested_assignments": [
+      {
+        "group": {
+          "score": 3,
+          "cube_type": 8,
+          "targets": [
+            [
+              15,
+              36,
+              9
+            ],
+            [
+              15,
+              37,
+              9
+            ]
+          ],
+          "cube_ids": [
+            1424,
+            1425
+          ],
+          "source_positions": [
+            [
+              15,
+              36,
+              10
+            ],
+            [
+              16,
+              38,
+              9
+            ]
+          ],
+          "helper_ids_returned_to_source": [
+            1,
+            1162
+          ]
+        },
+        "search": {
+          "simulator_calls": 1794,
+          "expanded_forward": 24,
+          "expanded_backward": 41,
+          "unique_forward": 94,
+          "unique_backward": 108,
+          "legal_edges": 197,
+          "rejected_probes": 1213,
+          "inverse_checks": 240,
+          "duplicate_states": 144,
+          "stop_reason": "time_limit"
+        },
+        "route_found": false
+      }
+    ],
+    "simulator_calls": 1794,
+    "elapsed_seconds": 79.91928490018472,
+    "stop_reason": "time_limit"
+  },
+  "best_verified_candidate": null
+}

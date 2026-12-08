@@ -1,0 +1,33 @@
+{
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "occupant_cube": 502,
+  "incoming_cube": 631,
+  "target": [
+    12,
+    9,
+    3
+  ],
+  "search": {
+    "search_kind": "interleaved_global_legal_move_beam",
+    "cooperative_depth": 2,
+    "beam_nodes_expanded": 24,
+    "accepted_states": 391,
+    "rejected_actions": 0,
+    "route_probes": 0,
+    "route_nodes_expanded": 0,
+    "best_focus_distance": 5,
+    "best_assignment_cost": 612,
+    "best_pattern_cost": 2.25,
+    "search_complete": false
+  },
+  "proposals": 409,
+  "accepted": 409,
+  "rejected": 0,
+  "prefiltered_connectivity": 444,
+  "prefiltered_geometry": 1906,
+  "suffix": [],
+  "reported_score": 508,
+  "status": "no_chain_found"
+}

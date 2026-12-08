@@ -1,0 +1,55 @@
+ISS no-move baseline fitness: -0.000000000000
+Settings: candidates=50, legal_moves_per_candidate=50, max_proposals_per_candidate=10000, seed=52123
+Candidate 1/50: complete; proposals=209, accepted=50/50, rejected=159; fitness=0.009024103469; best_so_far=-0.000000000000
+Candidate 2/50: complete; proposals=190, accepted=50/50, rejected=140; fitness=0.032833627278; best_so_far=-0.000000000000
+Candidate 3/50: complete; proposals=147, accepted=50/50, rejected=97; fitness=0.009024103469; best_so_far=-0.000000000000
+Candidate 4/50: complete; proposals=198, accepted=50/50, rejected=148; fitness=0.009024103469; best_so_far=-0.000000000000
+Candidate 5/50: complete; proposals=266, accepted=50/50, rejected=216; fitness=0.024897119342; best_so_far=-0.000000000000
+Candidate 6/50: complete; proposals=192, accepted=50/50, rejected=142; fitness=0.016960611405; best_so_far=-0.000000000000
+Candidate 7/50: complete; proposals=202, accepted=50/50, rejected=152; fitness=0.016960611405; best_so_far=-0.000000000000
+Candidate 8/50: complete; proposals=229, accepted=50/50, rejected=179; fitness=0.009024103469; best_so_far=-0.000000000000
+Candidate 9/50: complete; proposals=233, accepted=50/50, rejected=183; fitness=0.032833627278; best_so_far=-0.000000000000
+Candidate 10/50: complete; proposals=249, accepted=50/50, rejected=199; fitness=0.016960611405; best_so_far=-0.000000000000
+Candidate 11/50: complete; proposals=163, accepted=50/50, rejected=113; fitness=0.024897119342; best_so_far=-0.000000000000
+Candidate 12/50: complete; proposals=199, accepted=50/50, rejected=149; fitness=0.009024103469; best_so_far=-0.000000000000
+Candidate 13/50: complete; proposals=199, accepted=50/50, rejected=149; fitness=0.040770135215; best_so_far=-0.000000000000
+Candidate 14/50: complete; proposals=204, accepted=50/50, rejected=154; fitness=0.001087595532; best_so_far=-0.000000000000
+Candidate 15/50: complete; proposals=186, accepted=50/50, rejected=136; fitness=0.009024103469; best_so_far=-0.000000000000
+Candidate 16/50: complete; proposals=249, accepted=50/50, rejected=199; fitness=0.016960611405; best_so_far=-0.000000000000
+Candidate 17/50: complete; proposals=171, accepted=50/50, rejected=121; fitness=0.016960611405; best_so_far=-0.000000000000
+Candidate 18/50: complete; proposals=241, accepted=50/50, rejected=191; fitness=-0.006848912404; best_so_far=-0.006848912404
+Candidate 19/50: complete; proposals=224, accepted=50/50, rejected=174; fitness=0.016960611405; best_so_far=-0.006848912404
+Candidate 20/50: complete; proposals=160, accepted=50/50, rejected=110; fitness=0.016960611405; best_so_far=-0.006848912404
+Candidate 21/50: complete; proposals=249, accepted=50/50, rejected=199; fitness=0.016960611405; best_so_far=-0.006848912404
+Candidate 22/50: complete; proposals=273, accepted=50/50, rejected=223; fitness=0.024897119342; best_so_far=-0.006848912404
+Candidate 23/50: complete; proposals=248, accepted=50/50, rejected=198; fitness=-0.022721928277; best_so_far=-0.022721928277
+Candidate 24/50: complete; proposals=199, accepted=50/50, rejected=149; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 25/50: complete; proposals=267, accepted=50/50, rejected=217; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 26/50: complete; proposals=194, accepted=50/50, rejected=144; fitness=-0.006848912404; best_so_far=-0.022721928277
+Candidate 27/50: complete; proposals=263, accepted=50/50, rejected=213; fitness=0.032833627278; best_so_far=-0.022721928277
+Candidate 28/50: complete; proposals=215, accepted=50/50, rejected=165; fitness=0.016960611405; best_so_far=-0.022721928277
+Candidate 29/50: complete; proposals=211, accepted=50/50, rejected=161; fitness=-0.006848912404; best_so_far=-0.022721928277
+Candidate 30/50: complete; proposals=259, accepted=50/50, rejected=209; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 31/50: complete; proposals=225, accepted=50/50, rejected=175; fitness=0.001087595532; best_so_far=-0.022721928277
+Candidate 32/50: complete; proposals=205, accepted=50/50, rejected=155; fitness=0.001087595532; best_so_far=-0.022721928277
+Candidate 33/50: complete; proposals=279, accepted=50/50, rejected=229; fitness=0.009024103469; best_so_far=-0.022721928277
+Candidate 34/50: complete; proposals=219, accepted=50/50, rejected=169; fitness=0.001087595532; best_so_far=-0.022721928277
+Candidate 35/50: complete; proposals=243, accepted=50/50, rejected=193; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 36/50: complete; proposals=175, accepted=50/50, rejected=125; fitness=0.016960611405; best_so_far=-0.022721928277
+Candidate 37/50: complete; proposals=181, accepted=50/50, rejected=131; fitness=0.009024103469; best_so_far=-0.022721928277
+Candidate 38/50: complete; proposals=197, accepted=50/50, rejected=147; fitness=0.016960611405; best_so_far=-0.022721928277
+Candidate 39/50: complete; proposals=245, accepted=50/50, rejected=195; fitness=0.001087595532; best_so_far=-0.022721928277
+Candidate 40/50: complete; proposals=288, accepted=50/50, rejected=238; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 41/50: complete; proposals=221, accepted=50/50, rejected=171; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 42/50: complete; proposals=228, accepted=50/50, rejected=178; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 43/50: complete; proposals=174, accepted=50/50, rejected=124; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 44/50: complete; proposals=180, accepted=50/50, rejected=130; fitness=0.001087595532; best_so_far=-0.022721928277
+Candidate 45/50: complete; proposals=227, accepted=50/50, rejected=177; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 46/50: complete; proposals=220, accepted=50/50, rejected=170; fitness=0.024897119342; best_so_far=-0.022721928277
+Candidate 47/50: complete; proposals=267, accepted=50/50, rejected=217; fitness=0.009024103469; best_so_far=-0.022721928277
+Candidate 48/50: complete; proposals=191, accepted=50/50, rejected=141; fitness=0.009024103469; best_so_far=-0.022721928277
+Candidate 49/50: complete; proposals=198, accepted=50/50, rejected=148; fitness=0.009024103469; best_so_far=-0.022721928277
+Candidate 50/50: complete; proposals=166, accepted=50/50, rejected=116; fitness=0.016960611405; best_so_far=-0.022721928277
+Best fitness: -0.022721928277 (candidate)
+Best chromosome replay verified: -0.022721928277
+Results saved to: C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\experiments_seed_52123\Experiment_C\random_search_ISS_seed_52123.json

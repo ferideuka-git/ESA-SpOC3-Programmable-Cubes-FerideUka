@@ -1,0 +1,392 @@
+{
+  "analysis_method": "official replay + udp.fitness + current legal move scans + depth-limited route/blocker probes",
+  "scenarios": [
+    {
+      "scenario": "ISS",
+      "best_result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\global_configuration_mcts\\global_configuration_mcts_ISS_seed_52123_20261123T002750_532453Z\\iss_seed_52123.json",
+      "cube_count": 148,
+      "type_count": 3,
+      "commands_in_verified_best": 903,
+      "official_command_limit": 6000,
+      "remaining_command_capacity_after_this_prefix": 5097,
+      "type_aware_exact_matches": 132,
+      "incorrect_cube_count": 16,
+      "all_positions_and_types_match_target": false,
+      "official_fitness": -0.853373897707231,
+      "initial_exact_matches": 22,
+      "initial_global_assignment_manhattan_cost": 478,
+      "final_global_assignment_manhattan_cost": 101,
+      "max_single_move_manhattan_displacement": 2,
+      "optimistic_initial_commands_lower_bound": 239,
+      "optimistic_suffix_commands_lower_bound_from_saved_final": 51,
+      "prefix_plus_suffix_lower_bound": 954,
+      "command_budget_can_be_ruled_out_by_this_lower_bound": false,
+      "target_occupancy_by_type": {
+        "0": {
+          "target_cells": 66,
+          "correctly_occupied": 58,
+          "wrong_type_occupied": 0,
+          "empty": 8
+        },
+        "1": {
+          "target_cells": 22,
+          "correctly_occupied": 19,
+          "wrong_type_occupied": 0,
+          "empty": 3
+        },
+        "2": {
+          "target_cells": 60,
+          "correctly_occupied": 55,
+          "wrong_type_occupied": 1,
+          "empty": 4
+        }
+      },
+      "type_counts": {
+        "0": {
+          "cubes": 66,
+          "exact": 58,
+          "not_exact": 8
+        },
+        "1": {
+          "cubes": 22,
+          "exact": 19,
+          "not_exact": 3
+        },
+        "2": {
+          "cubes": 60,
+          "exact": 55,
+          "not_exact": 5
+        }
+      },
+      "current_state_mobility_sweep": {
+        "movement_proposals": 888,
+        "legal_moves": 352,
+        "rejected_moves": 536,
+        "connectivity_rejections": 144,
+        "pivot_or_collision_rejections": 392,
+        "articulation_at_current_state_all_six_moves_rejected_by_connectivity": 24,
+        "correctly_placed_but_currently_immobile": 39,
+        "correctly_placed_and_mobile": 93,
+        "misplaced_but_currently_immobile": 7,
+        "misplaced_and_mobile": 9
+      },
+      "bounded_single_cube_route_screen": {
+        "tested_misplaced_cubes": 16,
+        "reachable_to_assigned_target_with_all_other_cubes_fixed_within_2_moves": 0,
+        "not_reached_within_2_moves_not_a_proof_of_unreachability": 16,
+        "movement_proposals": {
+          "proposals": 150,
+          "legal": 82,
+          "rejected": 68,
+          "connectivity_rejections": 36,
+          "geometry_rejections": 32,
+          "expanded": 25,
+          "bounded_out": 9
+        }
+      },
+      "bounded_blocker_probe": {
+        "proposals": 192,
+        "legal_blocker_relocations": 47,
+        "target_routes_enabled_within_4_moves": 0,
+        "frontier_improvements": 0,
+        "internal_inverse_calls": 0
+      },
+      "important_limit": "All route screens are bounded (2-move sweep / 4-move blocker probes). A route not found within these limits is unknown, not unreachable."
+    },
+    {
+      "scenario": "JWST",
+      "best_result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\global_configuration_mcts\\global_configuration_mcts_JWST_seed_52123_20261123T002905_103113Z\\jwst_seed_52123.json",
+      "cube_count": 643,
+      "type_count": 6,
+      "commands_in_verified_best": 1808,
+      "official_command_limit": 30000,
+      "remaining_command_capacity_after_this_prefix": 28192,
+      "type_aware_exact_matches": 388,
+      "incorrect_cube_count": 255,
+      "all_positions_and_types_match_target": false,
+      "official_fitness": -0.48138856296296306,
+      "initial_exact_matches": 143,
+      "initial_global_assignment_manhattan_cost": 2139,
+      "final_global_assignment_manhattan_cost": 1153,
+      "max_single_move_manhattan_displacement": 2,
+      "optimistic_initial_commands_lower_bound": 1070,
+      "optimistic_suffix_commands_lower_bound_from_saved_final": 577,
+      "prefix_plus_suffix_lower_bound": 2385,
+      "command_budget_can_be_ruled_out_by_this_lower_bound": false,
+      "target_occupancy_by_type": {
+        "0": {
+          "target_cells": 4,
+          "correctly_occupied": 2,
+          "wrong_type_occupied": 0,
+          "empty": 2
+        },
+        "1": {
+          "target_cells": 473,
+          "correctly_occupied": 302,
+          "wrong_type_occupied": 7,
+          "empty": 164
+        },
+        "2": {
+          "target_cells": 24,
+          "correctly_occupied": 10,
+          "wrong_type_occupied": 0,
+          "empty": 14
+        },
+        "3": {
+          "target_cells": 93,
+          "correctly_occupied": 51,
+          "wrong_type_occupied": 1,
+          "empty": 41
+        },
+        "4": {
+          "target_cells": 47,
+          "correctly_occupied": 21,
+          "wrong_type_occupied": 1,
+          "empty": 25
+        },
+        "5": {
+          "target_cells": 2,
+          "correctly_occupied": 2,
+          "wrong_type_occupied": 0,
+          "empty": 0
+        }
+      },
+      "type_counts": {
+        "0": {
+          "cubes": 4,
+          "exact": 2,
+          "not_exact": 2
+        },
+        "1": {
+          "cubes": 473,
+          "exact": 302,
+          "not_exact": 171
+        },
+        "2": {
+          "cubes": 24,
+          "exact": 10,
+          "not_exact": 14
+        },
+        "3": {
+          "cubes": 93,
+          "exact": 51,
+          "not_exact": 42
+        },
+        "4": {
+          "cubes": 47,
+          "exact": 21,
+          "not_exact": 26
+        },
+        "5": {
+          "cubes": 2,
+          "exact": 2,
+          "not_exact": 0
+        }
+      },
+      "current_state_mobility_sweep": {
+        "movement_proposals": 3858,
+        "legal_moves": 965,
+        "rejected_moves": 2893,
+        "connectivity_rejections": 1122,
+        "pivot_or_collision_rejections": 1771,
+        "articulation_at_current_state_all_six_moves_rejected_by_connectivity": 187,
+        "correctly_placed_but_currently_immobile": 180,
+        "correctly_placed_and_mobile": 208,
+        "misplaced_but_currently_immobile": 130,
+        "misplaced_and_mobile": 125
+      },
+      "bounded_single_cube_route_screen": {
+        "tested_misplaced_cubes": 255,
+        "reachable_to_assigned_target_with_all_other_cubes_fixed_within_2_moves": 1,
+        "not_reached_within_2_moves_not_a_proof_of_unreachability": 254,
+        "movement_proposals": {
+          "proposals": 2275,
+          "legal": 882,
+          "rejected": 1393,
+          "connectivity_rejections": 696,
+          "geometry_rejections": 697,
+          "expanded": 380,
+          "bounded_out": 124
+        }
+      },
+      "bounded_blocker_probe": {
+        "proposals": 192,
+        "legal_blocker_relocations": 35,
+        "target_routes_enabled_within_4_moves": 0,
+        "frontier_improvements": 1,
+        "internal_inverse_calls": 0
+      },
+      "important_limit": "All route screens are bounded (2-move sweep / 4-move blocker probes). A route not found within these limits is unknown, not unreachable."
+    },
+    {
+      "scenario": "Enterprise",
+      "best_result_json": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\global_configuration_mcts\\global_configuration_mcts_Enterprise_seed_12345_20261123T003218_023490Z\\enterprise_seed_12345.json",
+      "cube_count": 1472,
+      "type_count": 10,
+      "commands_in_verified_best": 2046,
+      "official_command_limit": 100000,
+      "remaining_command_capacity_after_this_prefix": 97954,
+      "type_aware_exact_matches": 784,
+      "incorrect_cube_count": 688,
+      "all_positions_and_types_match_target": false,
+      "official_fitness": -0.3914204694835682,
+      "initial_exact_matches": 336,
+      "initial_global_assignment_manhattan_cost": 4491,
+      "final_global_assignment_manhattan_cost": 3007,
+      "max_single_move_manhattan_displacement": 2,
+      "optimistic_initial_commands_lower_bound": 2246,
+      "optimistic_suffix_commands_lower_bound_from_saved_final": 1504,
+      "prefix_plus_suffix_lower_bound": 3550,
+      "command_budget_can_be_ruled_out_by_this_lower_bound": false,
+      "target_occupancy_by_type": {
+        "0": {
+          "target_cells": 1269,
+          "correctly_occupied": 739,
+          "wrong_type_occupied": 23,
+          "empty": 507
+        },
+        "1": {
+          "target_cells": 2,
+          "correctly_occupied": 2,
+          "wrong_type_occupied": 0,
+          "empty": 0
+        },
+        "2": {
+          "target_cells": 10,
+          "correctly_occupied": 1,
+          "wrong_type_occupied": 2,
+          "empty": 7
+        },
+        "3": {
+          "target_cells": 60,
+          "correctly_occupied": 11,
+          "wrong_type_occupied": 10,
+          "empty": 39
+        },
+        "4": {
+          "target_cells": 4,
+          "correctly_occupied": 2,
+          "wrong_type_occupied": 1,
+          "empty": 1
+        },
+        "5": {
+          "target_cells": 24,
+          "correctly_occupied": 4,
+          "wrong_type_occupied": 2,
+          "empty": 18
+        },
+        "6": {
+          "target_cells": 60,
+          "correctly_occupied": 20,
+          "wrong_type_occupied": 3,
+          "empty": 37
+        },
+        "7": {
+          "target_cells": 12,
+          "correctly_occupied": 1,
+          "wrong_type_occupied": 0,
+          "empty": 11
+        },
+        "8": {
+          "target_cells": 25,
+          "correctly_occupied": 3,
+          "wrong_type_occupied": 4,
+          "empty": 18
+        },
+        "9": {
+          "target_cells": 6,
+          "correctly_occupied": 1,
+          "wrong_type_occupied": 0,
+          "empty": 5
+        }
+      },
+      "type_counts": {
+        "0": {
+          "cubes": 1269,
+          "exact": 739,
+          "not_exact": 530
+        },
+        "1": {
+          "cubes": 2,
+          "exact": 2,
+          "not_exact": 0
+        },
+        "2": {
+          "cubes": 10,
+          "exact": 1,
+          "not_exact": 9
+        },
+        "3": {
+          "cubes": 60,
+          "exact": 11,
+          "not_exact": 49
+        },
+        "4": {
+          "cubes": 4,
+          "exact": 2,
+          "not_exact": 2
+        },
+        "5": {
+          "cubes": 24,
+          "exact": 4,
+          "not_exact": 20
+        },
+        "6": {
+          "cubes": 60,
+          "exact": 20,
+          "not_exact": 40
+        },
+        "7": {
+          "cubes": 12,
+          "exact": 1,
+          "not_exact": 11
+        },
+        "8": {
+          "cubes": 25,
+          "exact": 3,
+          "not_exact": 22
+        },
+        "9": {
+          "cubes": 6,
+          "exact": 1,
+          "not_exact": 5
+        }
+      },
+      "current_state_mobility_sweep": {
+        "movement_proposals": 8832,
+        "legal_moves": 2221,
+        "rejected_moves": 6611,
+        "connectivity_rejections": 3024,
+        "pivot_or_collision_rejections": 3587,
+        "articulation_at_current_state_all_six_moves_rejected_by_connectivity": 504,
+        "correctly_placed_but_currently_immobile": 343,
+        "correctly_placed_and_mobile": 441,
+        "misplaced_but_currently_immobile": 366,
+        "misplaced_and_mobile": 322
+      },
+      "bounded_single_cube_route_screen": {
+        "tested_misplaced_cubes": 688,
+        "reachable_to_assigned_target_with_all_other_cubes_fixed_within_2_moves": 8,
+        "not_reached_within_2_moves_not_a_proof_of_unreachability": 680,
+        "movement_proposals": {
+          "proposals": 6004,
+          "legal": 2280,
+          "rejected": 3724,
+          "connectivity_rejections": 1926,
+          "geometry_rejections": 1798,
+          "expanded": 1005,
+          "bounded_out": 314
+        }
+      },
+      "bounded_blocker_probe": {
+        "proposals": 192,
+        "legal_blocker_relocations": 36,
+        "target_routes_enabled_within_4_moves": 0,
+        "frontier_improvements": 0,
+        "internal_inverse_calls": 0
+      },
+      "important_limit": "All route screens are bounded (2-move sweep / 4-move blocker probes). A route not found within these limits is unknown, not unreachable."
+    }
+  ],
+  "limits": "bounded route failures do not prove global unreachability"
+}

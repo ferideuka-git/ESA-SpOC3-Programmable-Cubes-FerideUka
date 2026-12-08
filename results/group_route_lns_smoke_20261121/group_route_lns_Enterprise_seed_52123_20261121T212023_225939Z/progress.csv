@@ -1,0 +1,2 @@
+iteration,proposals,legal,rejected,destroy_op,repair_op,group_size,parking_routes,repair_routes,macro_commands,candidate_matches,current_matches,best_matches,candidate_blockers,candidate_assignment_cost,temperature,accepted,new_best_rank,archive_size
+1,100,25,75,regional_group,target_frontier,53,5,0,6,778,778,781,47,3026,2.2,1,0,3

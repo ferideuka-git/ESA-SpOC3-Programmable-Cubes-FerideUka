@@ -1,0 +1,57 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "group": [
+    302,
+    30,
+    616,
+    193
+  ],
+  "focus_cubes": [
+    302
+  ],
+  "baseline_exact_typed_placements": 508,
+  "assignment_cost": 754,
+  "group_assignment_variants": 2,
+  "distinct_focus_goal_variants": 1,
+  "parameters": {
+    "proposal_limit": 1600,
+    "state_limit": 700,
+    "max_depth": 10,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          11,
+          10,
+          7
+        ]
+      ],
+      "proposals": 168,
+      "legal_transitions": 14,
+      "rejected_transitions": 154,
+      "expanded_states": 7,
+      "unique_states": 7,
+      "max_depth": 3,
+      "goal_tests": 7,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 14,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "initial_focus_distance": 2,
+      "best_focus_distance": 2,
+      "focus_goal_reached": false,
+      "endpoint_kind": null
+    }
+  ],
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\articulation_neighbor_expansion\\goal_first_forward_JWST_20261205T151635_236014Z\\jwst_goal_first_forward.json"
+}

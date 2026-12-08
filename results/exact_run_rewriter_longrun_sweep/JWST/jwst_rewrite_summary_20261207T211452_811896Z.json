@@ -1,0 +1,31 @@
+{
+  "algorithm": "exact one-cube-run path rewriting",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_534_verified_direct_move_20261207T181943_909968Z.json",
+  "starting_exact_typed_placements": 534,
+  "final_exact_typed_placements": 534,
+  "exact_placement_gain": 0,
+  "source_commands": 29928,
+  "candidate_commands": 29928,
+  "commands_saved": 0,
+  "runs_eligible": 26,
+  "runs_with_shortening_lower_bound": 26,
+  "runs_searched": 10,
+  "ranked_runs_skipped": 16,
+  "successful_segment_replacements": 0,
+  "expanded_states": 819,
+  "legal_transitions": 3119,
+  "rejected_transitions": 1795,
+  "budget_exhausted": false,
+  "elapsed_seconds": 129.28006489994004,
+  "official_command_limit": 30000,
+  "verification_status": "NOT_SHORTER",
+  "candidate_result": null,
+  "limits": {
+    "min_run_length": 8,
+    "max_runs": 10,
+    "nodes_per_run": 200,
+    "total_nodes": 2000,
+    "time_limit_seconds": 240.0
+  }
+}

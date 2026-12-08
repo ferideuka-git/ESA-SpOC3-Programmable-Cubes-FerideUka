@@ -1,0 +1,82 @@
+{
+  "experiment": "target_preserving_same_type_shuttle",
+  "scenario": "Enterprise",
+  "baseline_correct_cubes": 1227,
+  "attempts": [
+    {
+      "rank": 1,
+      "shuttle": [
+        560,
+        5
+      ],
+      "focus": 586,
+      "goal": [
+        20,
+        12,
+        7
+      ],
+      "shuttle_matches": 1227,
+      "distance": 2,
+      "stats": {
+        "proposals": 900,
+        "accepted": 211,
+        "rejected": 689,
+        "beam_nodes": 204,
+        "max_depth_reached": 2
+      },
+      "metrics": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 15.25,
+        "best_node_score": 20.9,
+        "checkpoint_score": 20.9,
+        "root_node_score": 22.25,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "path": [
+        [
+          389,
+          4
+        ]
+      ],
+      "score": 1226,
+      "focus_at_goal": false,
+      "net_gain": -1
+    },
+    {
+      "rank": 2,
+      "shuttle": [
+        44,
+        4
+      ],
+      "focus": 481,
+      "goal": [
+        29,
+        10,
+        7
+      ],
+      "shuttle_matches": 1227,
+      "distance": 3,
+      "stats": {
+        "proposals": 900,
+        "accepted": 181,
+        "rejected": 719,
+        "beam_nodes": 177,
+        "max_depth_reached": 2
+      },
+      "metrics": {
+        "best_focus_distance": 3,
+        "best_precondition_cost": 15.0,
+        "best_node_score": 22.5,
+        "checkpoint_score": 22.5,
+        "root_node_score": 22.5,
+        "path_kind": "none"
+      },
+      "path": [],
+      "score": 1227,
+      "focus_at_goal": false,
+      "net_gain": 0
+    }
+  ],
+  "verified_improvement": null,
+  "status": "no_net_gain"
+}

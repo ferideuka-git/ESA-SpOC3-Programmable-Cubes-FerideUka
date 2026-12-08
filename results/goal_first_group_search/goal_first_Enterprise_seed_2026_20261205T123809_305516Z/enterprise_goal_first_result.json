@@ -1,0 +1,264 @@
+{
+  "algorithm": "Goal-first group arrangement with bidirectional ESA-validated search",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\enterprise_global_best_start.json",
+  "dependency_group": [
+    250,
+    1276,
+    152,
+    736,
+    431,
+    655,
+    723
+  ],
+  "group_initial_positions": {
+    "250": [
+      22,
+      6,
+      5
+    ],
+    "1276": [
+      23,
+      3,
+      7
+    ],
+    "152": [
+      23,
+      4,
+      7
+    ],
+    "736": [
+      24,
+      3,
+      7
+    ],
+    "431": [
+      23,
+      2,
+      7
+    ],
+    "655": [
+      22,
+      3,
+      7
+    ],
+    "723": [
+      23,
+      5,
+      7
+    ]
+  },
+  "group_assigned_target_positions": {
+    "250": [
+      23,
+      3,
+      7
+    ],
+    "1276": [
+      24,
+      4,
+      7
+    ],
+    "152": [
+      23,
+      4,
+      7
+    ],
+    "736": [
+      24,
+      3,
+      7
+    ],
+    "431": [
+      23,
+      2,
+      7
+    ],
+    "655": [
+      22,
+      3,
+      7
+    ],
+    "723": [
+      23,
+      5,
+      7
+    ]
+  },
+  "global_assignment_cost": 1732,
+  "baseline_exact_typed_placements": 1227,
+  "goal_variants_tried": [
+    {
+      "goal_positions": [
+        [
+          23,
+          3,
+          7
+        ],
+        [
+          24,
+          4,
+          7
+        ],
+        [
+          23,
+          4,
+          7
+        ],
+        [
+          24,
+          3,
+          7
+        ],
+        [
+          23,
+          2,
+          7
+        ],
+        [
+          22,
+          3,
+          7
+        ],
+        [
+          23,
+          5,
+          7
+        ]
+      ],
+      "proposals": 3000,
+      "legal_transitions": 443,
+      "rejected_transitions": 2557,
+      "expanded_forward": 32,
+      "expanded_backward": 5,
+      "states_forward": 231,
+      "states_backward": 48,
+      "inverse_restores": 389,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 54,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 5,
+      "max_backward_depth": 2,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          21,
+          6,
+          7
+        ],
+        [
+          24,
+          4,
+          7
+        ],
+        [
+          23,
+          4,
+          7
+        ],
+        [
+          24,
+          3,
+          7
+        ],
+        [
+          23,
+          2,
+          7
+        ],
+        [
+          22,
+          3,
+          7
+        ],
+        [
+          23,
+          5,
+          7
+        ]
+      ],
+      "proposals": 3000,
+      "legal_transitions": 350,
+      "rejected_transitions": 2650,
+      "expanded_forward": 22,
+      "expanded_backward": 7,
+      "states_forward": 157,
+      "states_backward": 81,
+      "inverse_restores": 256,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 94,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 3,
+      "max_backward_depth": 2,
+      "meeting": false,
+      "status": "no_meeting"
+    },
+    {
+      "goal_positions": [
+        [
+          22,
+          6,
+          8
+        ],
+        [
+          24,
+          4,
+          7
+        ],
+        [
+          23,
+          4,
+          7
+        ],
+        [
+          24,
+          3,
+          7
+        ],
+        [
+          23,
+          2,
+          7
+        ],
+        [
+          22,
+          3,
+          7
+        ],
+        [
+          23,
+          5,
+          7
+        ]
+      ],
+      "proposals": 3000,
+      "legal_transitions": 283,
+      "rejected_transitions": 2717,
+      "expanded_forward": 15,
+      "expanded_backward": 8,
+      "states_forward": 113,
+      "states_backward": 93,
+      "inverse_restores": 171,
+      "inverse_fallback_resets": 0,
+      "official_predecessor_checks": 112,
+      "precheck_false_positives": 0,
+      "max_forward_depth": 3,
+      "max_backward_depth": 2,
+      "meeting": false,
+      "status": "no_meeting"
+    }
+  ],
+  "parameters": {
+    "proposals_per_goal": 3000,
+    "states_per_goal": 3000,
+    "max_depth_per_side": 6,
+    "max_goal_variants": 3,
+    "fixed_outside_group": true
+  },
+  "elapsed_search_seconds": 31.122951800003648,
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\goal_first_Enterprise_seed_2026_20261205T123809_305516Z\\enterprise_goal_first_result.json"
+}

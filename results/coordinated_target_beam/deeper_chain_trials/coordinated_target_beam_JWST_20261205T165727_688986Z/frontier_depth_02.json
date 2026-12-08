@@ -1,0 +1,9 @@
+{
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "depth": 2,
+  "baseline_exact_typed_placements": 508,
+  "best_verified_exact_typed_placements": 508,
+  "visited_state_count": 3,
+  "frontier": []
+}

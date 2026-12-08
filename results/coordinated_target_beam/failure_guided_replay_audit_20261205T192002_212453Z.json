@@ -1,0 +1,471 @@
+{
+  "created_utc": "2026-12-05T19:20:02.212453+00:00",
+  "algorithm": "failure-diagnosis-guided coordinated target beam",
+  "current_global_bests": {
+    "ISS": {
+      "correct": 148,
+      "total": 148,
+      "touched": false
+    },
+    "JWST": {
+      "correct": 508,
+      "total": 643
+    },
+    "Enterprise": {
+      "correct": 1229,
+      "total": 1472
+    }
+  },
+  "preserved_best_revalidation": [
+    {
+      "scenario": "JWST",
+      "exact_typed_placements": 508,
+      "cube_count": 643,
+      "commands": 2592,
+      "fitness": -0.7176544,
+      "official_replay_positions_match": true,
+      "udp_positions_match_replay": true,
+      "saved_fitness_matches_udp": true,
+      "all_positions_and_types_match_target": false
+    },
+    {
+      "scenario": "Enterprise",
+      "exact_typed_placements": 1229,
+      "cube_count": 1472,
+      "commands": 4456,
+      "fitness": -0.7796760250391235,
+      "official_replay_positions_match": true,
+      "udp_positions_match_replay": true,
+      "saved_fitness_matches_udp": true,
+      "all_positions_and_types_match_target": false
+    }
+  ],
+  "run_count": 23,
+  "frontier_nodes_replayed": 420,
+  "runs": [
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\bounded_pilots\\coordinated_target_beam_Enterprise_20261205T164656_650224Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1227,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\bounded_pilots\\coordinated_target_beam_JWST_20261205T164654_214231Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        506,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\deeper_chain_trials\\coordinated_target_beam_Enterprise_20261205T165730_124736Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 40,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1228,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\deeper_chain_trials\\coordinated_target_beam_JWST_20261205T165727_688986Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 2,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        507
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\dependency_chain_trials\\coordinated_target_beam_Enterprise_20261205T164812_296987Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 36,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1225,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\dependency_chain_trials\\coordinated_target_beam_JWST_20261205T164804_237473Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 40,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        506,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\failure_guided_nonarticulation_trials\\continuations\\coordinated_target_beam_JWST_20261205T190631_830677Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\failure_guided_nonarticulation_trials\\coordinated_target_beam_Enterprise_20261205T190506_485963Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1226,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\failure_guided_nonarticulation_trials\\coordinated_target_beam_JWST_20261205T190457_090419Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\failure_guided_role_filter\\coordinated_target_beam_Enterprise_20261205T190256_620903Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 4,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1227,
+        1228
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\failure_guided_role_filter\\coordinated_target_beam_JWST_20261205T190254_217789Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 4,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\failure_guided_smoke\\coordinated_target_beam_JWST_20261205T185543_184159Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 4,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\failure_guided_smoke_bounded\\coordinated_target_beam_Enterprise_20261205T185804_814728Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 4,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1227,
+        1228
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\failure_guided_smoke_bounded\\coordinated_target_beam_JWST_20261205T185747_220000Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 4,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\helper_diverse_assignment_trials\\coordinated_target_beam_Enterprise_20261205T165504_402076Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 48,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1226,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\helper_diverse_assignment_trials\\coordinated_target_beam_JWST_20261205T165452_345336Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 48,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        504,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\multi_target_clusters\\coordinated_target_beam_Enterprise_20261205T165030_871367Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 36,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1224,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\multi_target_clusters\\coordinated_target_beam_JWST_20261205T165021_626075Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 36,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        504,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\preflight_dependency_closure_trials\\continuations\\coordinated_target_beam_JWST_20261205T191143_778978Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\preflight_dependency_closure_trials\\continuations\\coordinated_target_beam_JWST_20261205T191325_956819Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\preflight_dependency_closure_trials\\continuations\\depth6_ready4\\coordinated_target_beam_JWST_20261205T191503_380518Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 12,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "run": "results\\coordinated_target_beam\\preflight_dependency_closure_trials\\coordinated_target_beam_Enterprise_20261205T191005_973274Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 10,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        1228,
+        1229
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 1229,
+      "best": 1229,
+      "net_gain": 0
+    },
+    {
+      "scenario": "JWST",
+      "run": "results\\coordinated_target_beam\\preflight_dependency_closure_trials\\coordinated_target_beam_JWST_20261205T190951_485943Z",
+      "warm_replay_pass": true,
+      "frontier_nodes_replayed": 8,
+      "frontier_positions_and_exact_counts_match": true,
+      "frontier_exact_range": [
+        507,
+        508
+      ],
+      "command_limit_respected": true,
+      "proposal_counters_consistent": true,
+      "baseline": 508,
+      "best": 508,
+      "net_gain": 0
+    }
+  ],
+  "all_saved_frontier_paths_replayed": true,
+  "official_failure_cross_checks": {
+    "verbose_ESA_rejections_compared": 24,
+    "verbose_classifications_matched": 24,
+    "preflight_vs_apply_single_update_step_moves_compared": 18,
+    "preflight_predictions_matched_official_results": 18,
+    "simulator_files_modified": false
+  },
+  "same_focus_acceptance_comparison": [
+    {
+      "scenario": "JWST",
+      "focus": [
+        78,
+        205
+      ],
+      "before_dependency_preflight": {
+        "proposals": 600,
+        "legal": 141,
+        "legal_rate": 0.235,
+        "seconds": 11.6486051
+      },
+      "after_dependency_preflight": {
+        "proposals": 360,
+        "legal": 244,
+        "legal_rate": 0.6778,
+        "dependency_attempted": 243,
+        "dependency_legal": 243,
+        "preflight_checks": 1152,
+        "seconds": 16.1960072
+      },
+      "exact_placement_gain": 0
+    },
+    {
+      "scenario": "Enterprise",
+      "focus": [
+        572
+      ],
+      "before_dependency_preflight": {
+        "proposals": 600,
+        "legal": 156,
+        "legal_rate": 0.26,
+        "seconds": 9.8677761
+      },
+      "after_dependency_preflight": {
+        "proposals": 360,
+        "legal": 290,
+        "legal_rate": 0.8056,
+        "dependency_attempted": 142,
+        "dependency_legal": 142,
+        "preflight_checks": 1344,
+        "seconds": 29.8431558
+      },
+      "exact_placement_gain": 0
+    }
+  ],
+  "diagnosis_conclusion": "Preflight filtering raised the share of accepted transitions and every injected helper action passed official apply_single_update_step, but neither focused search completed a new Target placement. Acceptance rate alone is not a solution-quality gain."
+}

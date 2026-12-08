@@ -1,0 +1,16 @@
+{
+  "experiment": "transfer the verified 534-result final direct move to the shorter 512-placement warm start",
+  "scenario": "JWST",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_512_verified_20261207T152848_939889Z.json",
+  "macro_source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\bidirectional_bridge_planner\\verified_candidates\\JWST_direct_target_overlap533_replay_verified.json",
+  "action": [
+    592,
+    4
+  ],
+  "action_status": 0,
+  "placements_before": 512,
+  "placements_after": 512,
+  "net_gain": 0,
+  "accepted_commands": 2629,
+  "replay_status": "NOT_PROMOTED"
+}

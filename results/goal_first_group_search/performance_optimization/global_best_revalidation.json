@@ -1,0 +1,33 @@
+{
+  "verified_at_utc": "2026-12-05T16:31:29.331769+00:00",
+  "results": [
+    {
+      "scenario": "JWST",
+      "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+      "exact_typed_placements": 508,
+      "total_cubes": 643,
+      "incorrect_cubes": 135,
+      "accepted_commands": 2592,
+      "fitness_saved": -0.7176544,
+      "fitness_official": -0.7176544,
+      "fitness_matches_saved": true,
+      "independent_replay_from_initial": true,
+      "replay_matches_saved_positions": true,
+      "all_positions_and_types_match_target": false
+    },
+    {
+      "scenario": "Enterprise",
+      "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\saved_intermediate_gain\\goal_first_forward_Enterprise_20261205T151129_408118Z\\verified_global_best.json",
+      "exact_typed_placements": 1229,
+      "total_cubes": 1472,
+      "incorrect_cubes": 243,
+      "accepted_commands": 4456,
+      "fitness_saved": -0.7796760250391235,
+      "fitness_official": -0.7796760250391235,
+      "fitness_matches_saved": true,
+      "independent_replay_from_initial": true,
+      "replay_matches_saved_positions": true,
+      "all_positions_and_types_match_target": false
+    }
+  ]
+}

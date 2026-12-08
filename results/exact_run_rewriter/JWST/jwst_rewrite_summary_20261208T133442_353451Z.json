@@ -1,0 +1,31 @@
+{
+  "algorithm": "exact one-cube-run path rewriting",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261208T091738_762329Z\\jwst_scaffold_mobility_candidate.json",
+  "starting_exact_typed_placements": 544,
+  "final_exact_typed_placements": 544,
+  "exact_placement_gain": 0,
+  "source_commands": 29999,
+  "candidate_commands": 29999,
+  "commands_saved": 0,
+  "runs_eligible": 85,
+  "runs_with_shortening_lower_bound": 85,
+  "runs_searched": 8,
+  "ranked_runs_skipped": 2,
+  "successful_segment_replacements": 0,
+  "expanded_states": 1385,
+  "legal_transitions": 5344,
+  "rejected_transitions": 2965,
+  "budget_exhausted": true,
+  "elapsed_seconds": 120.0189926000312,
+  "official_command_limit": 30000,
+  "verification_status": "NOT_SHORTER",
+  "candidate_result": null,
+  "limits": {
+    "min_run_length": 4,
+    "max_runs": 20,
+    "nodes_per_run": 1000,
+    "total_nodes": 20000,
+    "time_limit_seconds": 120.0
+  }
+}

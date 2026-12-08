@@ -1,0 +1,105 @@
+{
+  "experiment": "near_target_shuttle_group_search",
+  "scenario": "JWST",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "starting_placements": 508,
+  "eligible_pairs_count": 386,
+  "groups_tested": [
+    {
+      "shuttle": [
+        327,
+        5
+      ],
+      "freed_target": [
+        11,
+        19,
+        4
+      ],
+      "destination": [
+        10,
+        19,
+        4
+      ],
+      "focus": 473,
+      "distance": 2,
+      "proposals": 472,
+      "accepted": 121,
+      "rejected": 351,
+      "depth": 2,
+      "result": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 15.25,
+        "best_node_score": 20.9,
+        "checkpoint_score": 20.9,
+        "root_node_score": 22.0,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        340,
+        1
+      ],
+      "freed_target": [
+        8,
+        14,
+        3
+      ],
+      "destination": [
+        8,
+        13,
+        3
+      ],
+      "focus": 231,
+      "distance": 2,
+      "proposals": 458,
+      "accepted": 128,
+      "rejected": 330,
+      "depth": 2,
+      "result": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 13.5,
+        "best_node_score": 19.15,
+        "checkpoint_score": 19.15,
+        "root_node_score": 20.25,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        463,
+        2
+      ],
+      "freed_target": [
+        9,
+        10,
+        4
+      ],
+      "destination": [
+        9,
+        11,
+        4
+      ],
+      "focus": 618,
+      "distance": 2,
+      "proposals": 424,
+      "accepted": 93,
+      "rejected": 331,
+      "depth": 2,
+      "result": {
+        "best_focus_distance": 1,
+        "best_precondition_cost": 0.0,
+        "best_node_score": 3.15,
+        "checkpoint_score": 3.15,
+        "root_node_score": 20.25,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "gain": 0
+    }
+  ],
+  "best_placements": 508,
+  "verified_gain": false,
+  "saved_result": null
+}

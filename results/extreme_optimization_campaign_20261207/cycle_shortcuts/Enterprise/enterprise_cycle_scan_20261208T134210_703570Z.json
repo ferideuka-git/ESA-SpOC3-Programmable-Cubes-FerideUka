@@ -1,0 +1,17 @@
+{
+  "algorithm": "exact repeated-configuration cycle deletion",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_exact_typed_placements": 1236,
+  "final_exact_typed_placements": 1236,
+  "source_commands": 4536,
+  "candidate_commands": 4536,
+  "verified_commands_removed": 0,
+  "command_limit": 100000,
+  "all_source_commands_accepted": true,
+  "repeated_state_cycles_found": 0,
+  "disjoint_cycles_selected": [],
+  "candidate_replay_status": "NO_CYCLES_FOUND",
+  "candidate_result": null,
+  "elapsed_seconds": 2.7868164000101388
+}

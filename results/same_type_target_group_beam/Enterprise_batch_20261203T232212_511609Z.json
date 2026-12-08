@@ -1,0 +1,111 @@
+{
+  "experiment": "refreshed_same_type_target_group_beam",
+  "scenario": "Enterprise",
+  "starting_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "starting_placements": 1227,
+  "fresh_candidates_available": 792,
+  "groups_tested": [
+    {
+      "shuttle": [
+        1083,
+        3
+      ],
+      "freed_target": [
+        13,
+        10,
+        7
+      ],
+      "destination": [
+        13,
+        9,
+        7
+      ],
+      "focus": 413,
+      "distance": 2,
+      "proposals": 287,
+      "accepted": 64,
+      "rejected": 223,
+      "depth": 1,
+      "path_kind": "heuristic_checkpoint",
+      "score": 1227,
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        1247,
+        4
+      ],
+      "freed_target": [
+        20,
+        8,
+        6
+      ],
+      "destination": [
+        19,
+        8,
+        7
+      ],
+      "focus": 1171,
+      "distance": 2,
+      "proposals": 67,
+      "accepted": 14,
+      "rejected": 53,
+      "depth": 1,
+      "path_kind": "heuristic_checkpoint",
+      "score": 1226,
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        17,
+        3
+      ],
+      "freed_target": [
+        28,
+        14,
+        7
+      ],
+      "destination": [
+        28,
+        13,
+        7
+      ],
+      "focus": 719,
+      "distance": 3,
+      "proposals": 265,
+      "accepted": 67,
+      "rejected": 198,
+      "depth": 1,
+      "path_kind": "none",
+      "score": 1227,
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        57,
+        1
+      ],
+      "freed_target": [
+        23,
+        28,
+        3
+      ],
+      "destination": [
+        23,
+        27,
+        3
+      ],
+      "focus": 793,
+      "distance": 3,
+      "proposals": 262,
+      "accepted": 74,
+      "rejected": 188,
+      "depth": 1,
+      "path_kind": "none",
+      "score": 1227,
+      "gain": 0
+    }
+  ],
+  "gain": 0,
+  "verified_result": null
+}

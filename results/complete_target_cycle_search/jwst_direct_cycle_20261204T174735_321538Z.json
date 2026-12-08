@@ -1,0 +1,139 @@
+{
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "occupant": 30,
+  "incoming": 257,
+  "goal": [
+    11,
+    10,
+    7
+  ],
+  "direct_sequence_tests": [
+    {
+      "occupant_move": 0,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 1,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 2,
+      "occupant_accepted": true,
+      "occupant_destination": [
+        11,
+        10,
+        6
+      ],
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": [
+        {
+          "move": 0,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 1,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 2,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 3,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 4,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 5,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        }
+      ]
+    },
+    {
+      "occupant_move": 3,
+      "occupant_accepted": true,
+      "occupant_destination": [
+        11,
+        9,
+        7
+      ],
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": [
+        {
+          "move": 0,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 1,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 2,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 3,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 4,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        },
+        {
+          "move": 5,
+          "accepted": false,
+          "destination": null,
+          "reaches_goal": false
+        }
+      ]
+    },
+    {
+      "occupant_move": 4,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    },
+    {
+      "occupant_move": 5,
+      "occupant_accepted": false,
+      "occupant_destination": null,
+      "occupant_reached_own_empty_target": false,
+      "incoming_moves": []
+    }
+  ],
+  "status": "no_direct_complete_cycle"
+}

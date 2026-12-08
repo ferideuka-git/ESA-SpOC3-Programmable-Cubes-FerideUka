@@ -1,0 +1,39 @@
+{
+  "algorithm": "incremental precondition-directed anytime goal search",
+  "scenario": "Enterprise",
+  "seed": 77777,
+  "initial_source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\Enterprise\\enterprise_885_verified_20261129T174141_249158Z.json",
+  "current_root_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\Enterprise\\enterprise_885_verified_20261129T174141_249158Z.json",
+  "starting_exact_placements": 885,
+  "best_exact_placements": 885,
+  "new_exact_placements": 0,
+  "all_positions_and_types_match_target": false,
+  "best_fitness": -0.4797760563380283,
+  "best_result": null,
+  "checkpoint": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\Enterprise\\enterprise_frontier_20261129T174348_342138Z.json.gz",
+  "checkpoint_resume_validated": true,
+  "statistics": {
+    "expanded_nodes": 37,
+    "generated_actions": 184,
+    "proposals": 60,
+    "accepted_moves": 60,
+    "rejected_moves": 0,
+    "duplicate_states": 12,
+    "dependency_requests": 364,
+    "target_moves": 28,
+    "target_placements": 0,
+    "restored_helpers": 0,
+    "restore_proposals": 0,
+    "restore_accepted": 0,
+    "restore_rejected": 0,
+    "elapsed_seconds_x1000": 18726
+  },
+  "remaining_frontier_nodes": 7,
+  "visited_states": 8,
+  "active_focus_cube": 885,
+  "focus_target": [
+    22,
+    2,
+    8
+  ]
+}

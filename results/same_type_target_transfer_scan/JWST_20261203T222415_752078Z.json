@@ -1,0 +1,19 @@
+{
+  "experiment": "same_type_target_shuttle_then_direct_incoming_move",
+  "scenario": "JWST",
+  "starting_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "starting_placements": 508,
+  "search": {
+    "baseline_matches": 508,
+    "target_shuttles_tested": 3048,
+    "legal_target_shuttles": 111,
+    "incoming_cube_move_tests": 54,
+    "incoming_legal_moves": 0,
+    "time_limit_seconds": 15.0,
+    "timed_out": false,
+    "elapsed_search_seconds": 2.985,
+    "correct_cubes_considered": 508,
+    "new_best_found": false
+  },
+  "verified_macro": null
+}

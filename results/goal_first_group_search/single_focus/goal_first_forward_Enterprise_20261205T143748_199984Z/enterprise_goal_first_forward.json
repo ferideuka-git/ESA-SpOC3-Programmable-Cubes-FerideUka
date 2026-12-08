@@ -1,0 +1,91 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\enterprise_global_best_start.json",
+  "group": [
+    572,
+    165,
+    801,
+    620,
+    1203,
+    625,
+    950
+  ],
+  "focus_cubes": [
+    572
+  ],
+  "baseline_exact_typed_placements": 1227,
+  "assignment_cost": 1732,
+  "group_assignment_variants": 8,
+  "distinct_focus_goal_variants": 3,
+  "parameters": {
+    "proposal_limit": 2500,
+    "state_limit": 300,
+    "max_depth": 20,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          17,
+          29,
+          9
+        ]
+      ],
+      "proposals": 1932,
+      "legal_transitions": 555,
+      "rejected_transitions": 1377,
+      "expanded_states": 46,
+      "unique_states": 303,
+      "max_depth": 3,
+      "goal_tests": 46,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 555,
+      "reset_restores": 0
+    },
+    {
+      "focus_goal_positions": [
+        [
+          16,
+          30,
+          9
+        ]
+      ],
+      "proposals": 1680,
+      "legal_transitions": 500,
+      "rejected_transitions": 1180,
+      "expanded_states": 40,
+      "unique_states": 300,
+      "max_depth": 3,
+      "goal_tests": 40,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 500,
+      "reset_restores": 0
+    },
+    {
+      "focus_goal_positions": [
+        [
+          22,
+          30,
+          3
+        ]
+      ],
+      "proposals": 1764,
+      "legal_transitions": 472,
+      "rejected_transitions": 1292,
+      "expanded_states": 42,
+      "unique_states": 300,
+      "max_depth": 5,
+      "goal_tests": 42,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 1227,
+      "inverse_restores": 472,
+      "reset_restores": 0
+    }
+  ],
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\single_focus\\goal_first_forward_Enterprise_20261205T143748_199984Z\\enterprise_goal_first_forward.json"
+}

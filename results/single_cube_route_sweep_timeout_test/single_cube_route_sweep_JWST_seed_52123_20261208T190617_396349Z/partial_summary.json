@@ -1,0 +1,28 @@
+{
+  "algorithm": "bounded BFS route sweep across misplaced same-type cubes",
+  "scenario": "JWST",
+  "seed": 52123,
+  "status": "TIME_LIMIT_DURING_WARM_START_REPLAY",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\budget_route_sweep\\jwst_548_verified_20261208T174910_399209Z.json",
+  "source_commands": 26530,
+  "source_commands_replayed": 0,
+  "best_verified_correct_cubes": null,
+  "best_verified_commands": null,
+  "parameters": {
+    "problem": "JWST",
+    "seed": 52123,
+    "start_result": "results\\exact_run_rewriter\\JWST\\budget_route_sweep\\jwst_548_verified_20261208T174910_399209Z.json",
+    "max_proposals": 10,
+    "time_limit_seconds": 0.01,
+    "max_route_nodes_per_cube": 10,
+    "max_route_depth": 4,
+    "max_macros": 1,
+    "sources_per_type": 1,
+    "candidate_offset": 0,
+    "output_root": "results\\single_cube_route_sweep_timeout_test"
+  },
+  "elapsed_seconds": 0.1891016960144043,
+  "monotonic_elapsed_seconds": 0.1880000000819564,
+  "time_limit_seconds": 0.01,
+  "deadline_expired": true
+}

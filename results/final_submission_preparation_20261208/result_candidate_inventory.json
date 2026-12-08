@@ -1,0 +1,59 @@
+{
+  "scanned_json_files": 2160,
+  "skipped": 97,
+  "parse_errors": 0,
+  "recognized_result_records": 874,
+  "best_by_scenario": {
+    "iss": {
+      "max_recorded": {
+        "scenario": "iss",
+        "correct": 148,
+        "commands": 1058,
+        "explicit_replay_pass": true,
+        "path": "results\\authoritative_backup_20261207T201221Z\\iss_authoritative.json"
+      },
+      "max_explicit_replay_pass": {
+        "scenario": "iss",
+        "correct": 148,
+        "commands": 1058,
+        "explicit_replay_pass": true,
+        "path": "results\\authoritative_backup_20261207T201221Z\\iss_authoritative.json"
+      },
+      "records_over_reference": []
+    },
+    "jwst": {
+      "max_recorded": {
+        "scenario": "jwst",
+        "correct": 553,
+        "commands": 26580,
+        "explicit_replay_pass": true,
+        "path": "results\\single_cube_route_sweep\\JWST_548_deadline_audited\\single_cube_route_sweep_JWST_seed_2026_20261208T191504_317630Z\\jwst_seed_2026_result.json"
+      },
+      "max_explicit_replay_pass": {
+        "scenario": "jwst",
+        "correct": 553,
+        "commands": 26580,
+        "explicit_replay_pass": true,
+        "path": "results\\single_cube_route_sweep\\JWST_548_deadline_audited\\single_cube_route_sweep_JWST_seed_2026_20261208T191504_317630Z\\jwst_seed_2026_result.json"
+      },
+      "records_over_reference": []
+    },
+    "enterprise": {
+      "max_recorded": {
+        "scenario": "enterprise",
+        "correct": 1236,
+        "commands": 4536,
+        "explicit_replay_pass": true,
+        "path": "results\\authoritative_backup_20261207T201221Z\\enterprise_authoritative.json"
+      },
+      "max_explicit_replay_pass": {
+        "scenario": "enterprise",
+        "correct": 1236,
+        "commands": 4536,
+        "explicit_replay_pass": true,
+        "path": "results\\authoritative_backup_20261207T201221Z\\enterprise_authoritative.json"
+      },
+      "records_over_reference": []
+    }
+  }
+}

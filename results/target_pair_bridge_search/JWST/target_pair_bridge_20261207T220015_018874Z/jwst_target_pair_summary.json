@@ -1,0 +1,104 @@
+{
+  "algorithm": "target-pair bidirectional exact-state bridge",
+  "scenario": "JWST",
+  "seed": 20261207,
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_512_verified_20261207T152848_939889Z.json",
+  "hypothesis": "Two selected same-type cubes may require an interleaved legal route to two adjacent empty Target cells even when fixed-state one-cube route sweeps fail.",
+  "baseline": {
+    "correct_cubes": 512,
+    "commands": 2629,
+    "fitness": -0.7254781703703703
+  },
+  "parameters": {
+    "time_limit_seconds": 90.0,
+    "max_simulator_calls": 12000,
+    "max_states_per_side": 600,
+    "max_depth_per_side": 5,
+    "max_assignments": 1,
+    "source_pool": 8,
+    "helper_ids": [
+      348,
+      617
+    ],
+    "helper_target_positions": [
+      5,
+      10,
+      2,
+      5,
+      10,
+      4
+    ],
+    "helper_goal_positions": [
+      [
+        5,
+        10,
+        2
+      ],
+      [
+        5,
+        10,
+        4
+      ]
+    ]
+  },
+  "search": {
+    "ranked_empty_same_type_target_pairs": 204,
+    "tested_assignments": [
+      {
+        "group": {
+          "score": 5,
+          "cube_type": 1,
+          "targets": [
+            [
+              5,
+              10,
+              3
+            ],
+            [
+              6,
+              10,
+              3
+            ]
+          ],
+          "cube_ids": [
+            305,
+            242
+          ],
+          "source_positions": [
+            [
+              4,
+              11,
+              3
+            ],
+            [
+              7,
+              10,
+              1
+            ]
+          ],
+          "helper_ids_returned_to_source": [
+            348,
+            617
+          ]
+        },
+        "search": {
+          "simulator_calls": 4744,
+          "expanded_forward": 88,
+          "expanded_backward": 86,
+          "unique_forward": 360,
+          "unique_backward": 357,
+          "legal_edges": 692,
+          "rejected_probes": 2678,
+          "inverse_checks": 571,
+          "duplicate_states": 803,
+          "stop_reason": "time_limit"
+        },
+        "route_found": false
+      }
+    ],
+    "simulator_calls": 4744,
+    "elapsed_seconds": 93.51688419980928,
+    "stop_reason": "time_limit"
+  },
+  "best_verified_candidate": null
+}

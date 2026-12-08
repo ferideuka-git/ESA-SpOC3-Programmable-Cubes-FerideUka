@@ -1,0 +1,207 @@
+{
+  "ISS": {
+    "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\occupied_target_chain_planner_resumable\\occupied_target_chain_ISS_seed_2026_148_verified_20261124T171921_501414Z\\iss_result.json",
+    "placements": 148,
+    "cube_count": 148,
+    "commands": 1058,
+    "command_limit": 6000,
+    "typed_target_occupancy": 148,
+    "empty_targets": 0,
+    "wrong_type_cube_occupies_target": 0,
+    "current_face_graph_articulations": 5,
+    "misplaced_articulation_cubes": 0,
+    "target_face_graph_articulations": 5,
+    "wrong_cube_action_failures": {
+      "connectivity_blocked": 0,
+      "pivot_geometry_blocked": 0,
+      "legal": 0
+    },
+    "misplaced_cubes_with_zero_legal_moves": 0,
+    "current_geometric_assignment_lower_bound": 0,
+    "initial_geometric_assignment_lower_bound": 252,
+    "per_type_lower_bounds": [
+      {
+        "type": 0,
+        "cubes": 66,
+        "targets": 66,
+        "current_lower_bound": 0,
+        "initial_lower_bound": 99
+      },
+      {
+        "type": 1,
+        "cubes": 22,
+        "targets": 22,
+        "current_lower_bound": 0,
+        "initial_lower_bound": 37
+      },
+      {
+        "type": 2,
+        "cubes": 60,
+        "targets": 60,
+        "current_lower_bound": 0,
+        "initial_lower_bound": 116
+      }
+    ],
+    "initial_target_position_overlap": 44
+  },
+  "JWST": {
+    "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_534_verified_direct_move_20261207T181943_909968Z.json",
+    "placements": 534,
+    "cube_count": 643,
+    "commands": 29928,
+    "command_limit": 30000,
+    "typed_target_occupancy": 534,
+    "empty_targets": 109,
+    "wrong_type_cube_occupies_target": 0,
+    "current_face_graph_articulations": 84,
+    "misplaced_articulation_cubes": 42,
+    "target_face_graph_articulations": 0,
+    "wrong_cube_action_failures": {
+      "connectivity_blocked": 252,
+      "pivot_geometry_blocked": 155,
+      "legal": 247
+    },
+    "misplaced_cubes_with_zero_legal_moves": 46,
+    "current_geometric_assignment_lower_bound": 410,
+    "initial_geometric_assignment_lower_bound": 1103,
+    "per_type_lower_bounds": [
+      {
+        "type": 0,
+        "cubes": 4,
+        "targets": 4,
+        "current_lower_bound": 15,
+        "initial_lower_bound": 19
+      },
+      {
+        "type": 1,
+        "cubes": 473,
+        "targets": 473,
+        "current_lower_bound": 198,
+        "initial_lower_bound": 683
+      },
+      {
+        "type": 2,
+        "cubes": 24,
+        "targets": 24,
+        "current_lower_bound": 51,
+        "initial_lower_bound": 72
+      },
+      {
+        "type": 3,
+        "cubes": 93,
+        "targets": 93,
+        "current_lower_bound": 63,
+        "initial_lower_bound": 209
+      },
+      {
+        "type": 4,
+        "cubes": 47,
+        "targets": 47,
+        "current_lower_bound": 77,
+        "initial_lower_bound": 113
+      },
+      {
+        "type": 5,
+        "cubes": 2,
+        "targets": 2,
+        "current_lower_bound": 6,
+        "initial_lower_bound": 7
+      }
+    ],
+    "initial_target_position_overlap": 202
+  },
+  "Enterprise": {
+    "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+    "placements": 1236,
+    "cube_count": 1472,
+    "commands": 4536,
+    "command_limit": 100000,
+    "typed_target_occupancy": 1255,
+    "empty_targets": 217,
+    "wrong_type_cube_occupies_target": 19,
+    "current_face_graph_articulations": 198,
+    "misplaced_articulation_cubes": 146,
+    "target_face_graph_articulations": 0,
+    "wrong_cube_action_failures": {
+      "connectivity_blocked": 876,
+      "pivot_geometry_blocked": 254,
+      "legal": 286
+    },
+    "misplaced_cubes_with_zero_legal_moves": 156,
+    "current_geometric_assignment_lower_bound": 866,
+    "initial_geometric_assignment_lower_bound": 2327,
+    "per_type_lower_bounds": [
+      {
+        "type": 0,
+        "cubes": 1269,
+        "targets": 1269,
+        "current_lower_bound": 548,
+        "initial_lower_bound": 1631
+      },
+      {
+        "type": 1,
+        "cubes": 2,
+        "targets": 2,
+        "current_lower_bound": 0,
+        "initial_lower_bound": 8
+      },
+      {
+        "type": 2,
+        "cubes": 10,
+        "targets": 10,
+        "current_lower_bound": 18,
+        "initial_lower_bound": 34
+      },
+      {
+        "type": 3,
+        "cubes": 60,
+        "targets": 60,
+        "current_lower_bound": 91,
+        "initial_lower_bound": 170
+      },
+      {
+        "type": 4,
+        "cubes": 4,
+        "targets": 4,
+        "current_lower_bound": 8,
+        "initial_lower_bound": 13
+      },
+      {
+        "type": 5,
+        "cubes": 24,
+        "targets": 24,
+        "current_lower_bound": 46,
+        "initial_lower_bound": 107
+      },
+      {
+        "type": 6,
+        "cubes": 60,
+        "targets": 60,
+        "current_lower_bound": 95,
+        "initial_lower_bound": 226
+      },
+      {
+        "type": 7,
+        "cubes": 12,
+        "targets": 12,
+        "current_lower_bound": 6,
+        "initial_lower_bound": 43
+      },
+      {
+        "type": 8,
+        "cubes": 25,
+        "targets": 25,
+        "current_lower_bound": 38,
+        "initial_lower_bound": 75
+      },
+      {
+        "type": 9,
+        "cubes": 6,
+        "targets": 6,
+        "current_lower_bound": 16,
+        "initial_lower_bound": 20
+      }
+    ],
+    "initial_target_position_overlap": 433
+  }
+}

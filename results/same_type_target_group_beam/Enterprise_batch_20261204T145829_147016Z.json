@@ -1,0 +1,107 @@
+{
+  "experiment": "refreshed_same_type_target_group_beam_next_batch",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline": 1227,
+  "ranked_groups": 792,
+  "attempts": [
+    {
+      "shuttle": [
+        1360,
+        2
+      ],
+      "goal": [
+        14,
+        10,
+        8
+      ],
+      "destination": [
+        14,
+        9,
+        8
+      ],
+      "focus": 413,
+      "distance": 2,
+      "proposals": 74,
+      "accepted": 15,
+      "rejected": 59,
+      "depth": 1,
+      "path_kind": "heuristic_checkpoint",
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        78,
+        0
+      ],
+      "goal": [
+        23,
+        21,
+        2
+      ],
+      "destination": [
+        23,
+        20,
+        2
+      ],
+      "focus": 693,
+      "distance": 3,
+      "proposals": 278,
+      "accepted": 57,
+      "rejected": 221,
+      "depth": 1,
+      "path_kind": "heuristic_checkpoint",
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        78,
+        0
+      ],
+      "goal": [
+        23,
+        21,
+        2
+      ],
+      "destination": [
+        23,
+        20,
+        2
+      ],
+      "focus": 1376,
+      "distance": 3,
+      "proposals": 290,
+      "accepted": 67,
+      "rejected": 223,
+      "depth": 2,
+      "path_kind": "heuristic_checkpoint",
+      "gain": 0
+    },
+    {
+      "shuttle": [
+        78,
+        0
+      ],
+      "goal": [
+        23,
+        21,
+        2
+      ],
+      "destination": [
+        23,
+        20,
+        2
+      ],
+      "focus": 1453,
+      "distance": 3,
+      "proposals": 239,
+      "accepted": 65,
+      "rejected": 174,
+      "depth": 1,
+      "path_kind": "none",
+      "gain": 0
+    }
+  ],
+  "gain": 0,
+  "verified_result": null
+}

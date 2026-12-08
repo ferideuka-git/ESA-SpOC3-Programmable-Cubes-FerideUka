@@ -1,0 +1,129 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "group": [
+    609,
+    379
+  ],
+  "focus_cubes": [
+    609
+  ],
+  "baseline_exact_typed_placements": 508,
+  "assignment_cost": 754,
+  "group_assignment_variants": 2,
+  "distinct_focus_goal_variants": 2,
+  "parameters": {
+    "proposal_limit": 1200,
+    "state_limit": 600,
+    "max_depth": 12,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          12,
+          7,
+          2
+        ]
+      ],
+      "proposals": 12,
+      "legal_transitions": 0,
+      "rejected_transitions": 12,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "official_simulator_calls": 12,
+      "simulator_evaluation_seconds": 0.0027201008051633835,
+      "state_feature_evaluations": 1,
+      "state_feature_cache_hits": 0,
+      "heuristic_evaluation_seconds": 0.0030106999911367893,
+      "path_replay_seconds": 0.0,
+      "full_state_reconstructions": 0,
+      "path_reconstruction_steps": 0,
+      "occupancy_set_rebuilds": 1,
+      "occupancy_delta_updates": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "initial_focus_distance": 5,
+      "best_focus_distance": 5,
+      "focus_goal_reached": false,
+      "endpoint_kind": null,
+      "elapsed_search_seconds": 0.03595549985766411,
+      "search_logic_seconds": 0.030224699061363935
+    },
+    {
+      "focus_goal_positions": [
+        [
+          13,
+          11,
+          3
+        ]
+      ],
+      "proposals": 12,
+      "legal_transitions": 0,
+      "rejected_transitions": 12,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "official_simulator_calls": 12,
+      "simulator_evaluation_seconds": 0.004581999033689499,
+      "state_feature_evaluations": 1,
+      "state_feature_cache_hits": 0,
+      "heuristic_evaluation_seconds": 0.00467310007661581,
+      "path_replay_seconds": 0.0,
+      "full_state_reconstructions": 0,
+      "path_reconstruction_steps": 0,
+      "occupancy_set_rebuilds": 1,
+      "occupancy_delta_updates": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "initial_focus_distance": 3,
+      "best_focus_distance": 3,
+      "focus_goal_reached": false,
+      "endpoint_kind": null,
+      "elapsed_search_seconds": 0.04088400024920702,
+      "search_logic_seconds": 0.03162890113890171
+    }
+  ],
+  "experiment_metrics": {
+    "proposals": 24,
+    "expanded_states": 2,
+    "unique_states": 2,
+    "legal_transitions": 0,
+    "rejected_transitions": 24,
+    "official_simulator_calls": 24,
+    "state_feature_evaluations": 2,
+    "state_feature_cache_hits": 0,
+    "path_reconstruction_steps": 0,
+    "occupancy_delta_updates": 0,
+    "full_state_reconstructions": 0,
+    "baseline_exact_typed_placements": 508,
+    "simulator_evaluation_seconds": 0.007302099838852882,
+    "heuristic_evaluation_seconds": 0.0076838000677526,
+    "search_logic_seconds": 0.061853600200265646,
+    "search_wall_seconds": 0.07683950010687113,
+    "final_exact_typed_placements": 508,
+    "verified_net_placement_gain": 0,
+    "total_wall_seconds": 5.32468849979341
+  },
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\performance_optimization\\target_attempts\\goal_first_forward_JWST_20261205T162815_828166Z\\jwst_goal_first_forward.json"
+}

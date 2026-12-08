@@ -1,0 +1,14 @@
+{
+  "algorithm": "one-step legal move exact placement sweep",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_534_verified_direct_move_20261207T181943_909968Z.json",
+  "baseline": {
+    "correct_cubes": 534,
+    "commands": 29928
+  },
+  "candidates_examined": 654,
+  "legal_moves": 247,
+  "strict_gains_found": 0,
+  "best_gain": null,
+  "candidate": null
+}

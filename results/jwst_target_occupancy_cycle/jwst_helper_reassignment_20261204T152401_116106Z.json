@@ -1,0 +1,62 @@
+{
+  "experiment": "JWST_reassign_displaced_helper_to_any_same_type_target",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\single_cube_helper_route_sweep\\single_cube_helper_route_sweep_JWST_seed_2026_20261202T212552_717243Z\\jwst_seed_2026_result.json",
+  "baseline_correct_cubes": 508,
+  "staged_macro": [
+    [
+      96,
+      4
+    ],
+    [
+      265,
+      0
+    ],
+    [
+      488,
+      3
+    ],
+    [
+      265,
+      0
+    ],
+    [
+      488,
+      1
+    ]
+  ],
+  "staged_positions": {
+    "focus_488": [
+      9,
+      15,
+      2
+    ],
+    "helper_265": [
+      7,
+      13,
+      2
+    ]
+  },
+  "staged_correct_cubes": 508,
+  "helper_cube": 265,
+  "helper_type": 1,
+  "available_same_type_targets": 99,
+  "search_limits": {
+    "nodes": 2400,
+    "depth": 50,
+    "proposals": 14400
+  },
+  "route_search": {
+    "nodes": 805,
+    "proposals": 4830,
+    "accepted": 3132,
+    "rejected": 1698,
+    "simulator_initialization_seconds": 0.033827200066298246,
+    "path_reposition_moves": 5865,
+    "reset_fallbacks": 0
+  },
+  "route_found": false,
+  "route": [],
+  "elapsed_seconds": 3.2560678999871016,
+  "status": "no_reachable_empty_same_type_target"
+}

@@ -1,0 +1,5 @@
+macro,agent,focus_type,focus_zone,operator,group_size,destroy_count,parking_found,repair_path_found,proposals_total,legal_total,rejected_total,candidate_correct,current_correct,best_correct,candidate_blockers,assignment_cost,accepted,new_global_best,repeat_state,archive_size,correct_by_type_json
+1,0,1,4,type_region_bundle,48,7,4,1,600,115,485,381,385,385,10,1173,0,0,0,3,"{""0"": 2, ""1"": 297, ""2"": 9, ""3"": 50, ""4"": 21, ""5"": 2}"
+2,1,1,0,release_correct_shell,48,8,1,1,1200,227,973,143,143,385,57,2138,1,0,0,4,"{""0"": 0, ""1"": 132, ""2"": 1, ""3"": 9, ""4"": 1, ""5"": 0}"
+3,2,1,0,release_correct_shell,48,8,5,1,1800,367,1433,380,385,385,10,1172,0,0,0,5,"{""0"": 2, ""1"": 296, ""2"": 9, ""3"": 50, ""4"": 21, ""5"": 2}"
+4,3,1,6,target_blockers,48,8,2,1,2400,455,1945,383,143,385,10,1168,0,0,0,6,"{""0"": 2, ""1"": 299, ""2"": 9, ""3"": 50, ""4"": 21, ""5"": 2}"

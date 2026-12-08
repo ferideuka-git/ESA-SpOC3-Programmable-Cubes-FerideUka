@@ -1,0 +1,4 @@
+scenario,cubes,correct,incorrect,match_percent,commands,fitness,command_limit,replay_status,complete,source_result
+ISS,148,142,6,95.9459,977,-0.9311293356848912,6000,PASS,False,C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\single_cube_route_sweep\single_cube_route_sweep_ISS_seed_2026_20261123T232611_285100Z\iss_seed_2026_result.json
+JWST,643,437,206,67.9627,2073,-0.5781263777777778,30000,PASS,False,C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\single_cube_route_sweep\single_cube_route_sweep_JWST_seed_99999_20261123T224108_508344Z\jwst_seed_99999_result.json
+Enterprise,1472,808,664,54.8913,2111,-0.41245364632237874,100000,PASS,False,C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\single_cube_route_sweep\single_cube_route_sweep_Enterprise_seed_99999_20261123T224127_825137Z\enterprise_seed_99999_result.json

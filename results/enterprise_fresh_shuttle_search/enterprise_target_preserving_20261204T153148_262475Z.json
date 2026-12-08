@@ -1,0 +1,98 @@
+{
+  "experiment": "target_preserving_same_type_shuttle",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T232036_452289Z\\enterprise_result.json",
+  "baseline_correct_cubes": 1227,
+  "ranking": {
+    "legal": 1249,
+    "rejected": 3676,
+    "fresh_groups": 422,
+    "scan_timed_out": true,
+    "scan_seconds": 37.26197170000523
+  },
+  "attempts": [
+    {
+      "rank": 1,
+      "shuttle": [
+        644,
+        5
+      ],
+      "goal": [
+        14,
+        14,
+        8
+      ],
+      "destination": [
+        15,
+        14,
+        8
+      ],
+      "focus": 1239,
+      "distance": 2,
+      "stats": {
+        "proposals": 900,
+        "accepted": 199,
+        "rejected": 701,
+        "beam_nodes": 195,
+        "max_depth_reached": 2
+      },
+      "metrics": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 13.5,
+        "best_node_score": 18.5,
+        "checkpoint_score": 18.5,
+        "root_node_score": 18.5,
+        "path_kind": "none"
+      },
+      "path": [],
+      "result_score": 1227,
+      "focus_reached_target": false,
+      "net_gain": 0
+    },
+    {
+      "rank": 2,
+      "shuttle": [
+        728,
+        2
+      ],
+      "goal": [
+        30,
+        9,
+        7
+      ],
+      "destination": [
+        30,
+        10,
+        7
+      ],
+      "focus": 535,
+      "distance": 2,
+      "stats": {
+        "proposals": 405,
+        "accepted": 76,
+        "rejected": 329,
+        "beam_nodes": 75,
+        "max_depth_reached": 1
+      },
+      "metrics": {
+        "best_focus_distance": 2,
+        "best_precondition_cost": 7.0,
+        "best_node_score": 12.65,
+        "checkpoint_score": 12.65,
+        "root_node_score": 19.0,
+        "path_kind": "heuristic_checkpoint"
+      },
+      "path": [
+        [
+          902,
+          4
+        ]
+      ],
+      "result_score": 1226,
+      "focus_reached_target": false,
+      "net_gain": -1
+    }
+  ],
+  "verified_improvement": null,
+  "status": "no_net_gain"
+}

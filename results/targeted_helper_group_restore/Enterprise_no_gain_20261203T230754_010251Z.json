@@ -1,0 +1,105 @@
+{
+  "experiment": "coordinate_restore_of_displaced_cube_after_focus_placement",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\targeted_exact_route_search_20261203\\Enterprise\\macro_search\\enterprise_1225_verified_20261203T224043_795203Z.json",
+  "focus_macro_source_diagnostic": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\targeted_exact_route_search_20261203\\Enterprise\\cube375_extended_restore_20261203T224753_881525Z.json",
+  "baseline_exact_placements": 1225,
+  "focus_cube_id": 375,
+  "focus_target": [
+    21,
+    29,
+    4
+  ],
+  "helper_cube_id": 164,
+  "helper_origin_target": [
+    21,
+    28,
+    4
+  ],
+  "candidate_helper_goals": [
+    [
+      21,
+      28,
+      4
+    ],
+    [
+      22,
+      30,
+      3
+    ],
+    [
+      21,
+      27,
+      4
+    ]
+  ],
+  "attempts": [
+    {
+      "goal": [
+        21,
+        28,
+        4
+      ],
+      "start_distance": 3,
+      "proposals": 467,
+      "accepted": 160,
+      "rejected": 307,
+      "depth": 2,
+      "path_found": false,
+      "score_after": 1225,
+      "details": {
+        "best_focus_distance": 3,
+        "best_precondition_cost": 15.0,
+        "best_node_score": 22.5,
+        "checkpoint_score": 22.5,
+        "root_node_score": 22.5,
+        "path_kind": "none"
+      }
+    },
+    {
+      "goal": [
+        22,
+        30,
+        3
+      ],
+      "start_distance": 3,
+      "proposals": 483,
+      "accepted": 172,
+      "rejected": 311,
+      "depth": 2,
+      "path_found": false,
+      "score_after": 1225,
+      "details": {
+        "best_focus_distance": 3,
+        "best_precondition_cost": 15.0,
+        "best_node_score": 22.5,
+        "checkpoint_score": 22.5,
+        "root_node_score": 22.5,
+        "path_kind": "none"
+      }
+    },
+    {
+      "goal": [
+        21,
+        27,
+        4
+      ],
+      "start_distance": 4,
+      "proposals": 405,
+      "accepted": 155,
+      "rejected": 250,
+      "depth": 2,
+      "path_found": false,
+      "score_after": 1225,
+      "details": {
+        "best_focus_distance": 4,
+        "best_precondition_cost": 16.5,
+        "best_node_score": 26.5,
+        "checkpoint_score": 26.5,
+        "root_node_score": 26.5,
+        "path_kind": "none"
+      }
+    }
+  ],
+  "verified_result": null
+}

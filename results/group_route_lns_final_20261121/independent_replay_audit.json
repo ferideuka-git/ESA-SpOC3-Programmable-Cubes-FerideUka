@@ -1,0 +1,263 @@
+{
+  "method": "Independent replay from each original Initial_Config.npy using official ProgrammableCubes; separate udp.fitness() replay; type-aware set intersection against original Target_Config.npy and Target_Cube_Types.npy.",
+  "results": [
+    {
+      "scenario": "ISS",
+      "seed": 99999,
+      "result_json": "results/group_route_lns_deep_experiments_20261121/group_route_lns_ISS_seed_99999_20261121T214248_033084Z/iss_seed_99999.json",
+      "cube_count": 148,
+      "initial_type_counts": {
+        "0": 66,
+        "1": 22,
+        "2": 60
+      },
+      "target_type_counts": {
+        "0": 66,
+        "1": 22,
+        "2": 60
+      },
+      "matches_by_type": {
+        "0": {
+          "initial_cubes": 66,
+          "target_positions": 66,
+          "correct": 58,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "initial_cubes": 22,
+          "target_positions": 22,
+          "correct": 19,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "initial_cubes": 60,
+          "target_positions": 60,
+          "correct": 55,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "correct_positions": 132,
+      "incorrect_positions": 16,
+      "match_percent": 89.1891891891892,
+      "all_positions_and_types_match_target": false,
+      "fitness_saved": -0.853504409171076,
+      "fitness_official_independent": -0.853504409171076,
+      "fitness_equal": true,
+      "accepted_commands": 897,
+      "official_command_limit": 6000,
+      "proposals": 8000,
+      "legal_proposals": 3817,
+      "rejected_proposals": 4183,
+      "elapsed_seconds": 32.765088799991645,
+      "independent_replay_all_commands_accepted": true,
+      "saved_positions_match_independent_replay": true,
+      "official_udp_positions_match_independent_replay": true,
+      "replay_status": "PASS"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 99999,
+      "result_json": "results/group_route_lns_deep_experiments_20261121/group_route_lns_JWST_seed_99999_20261121T214324_314646Z/jwst_seed_99999.json",
+      "cube_count": 643,
+      "initial_type_counts": {
+        "0": 4,
+        "1": 473,
+        "2": 24,
+        "3": 93,
+        "4": 47,
+        "5": 2
+      },
+      "target_type_counts": {
+        "0": 4,
+        "1": 473,
+        "2": 24,
+        "3": 93,
+        "4": 47,
+        "5": 2
+      },
+      "matches_by_type": {
+        "0": {
+          "initial_cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "initial_cubes": 473,
+          "target_positions": 473,
+          "correct": 301,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "initial_cubes": 24,
+          "target_positions": 24,
+          "correct": 9,
+          "incorrect": 15,
+          "all_positions_match": false
+        },
+        "3": {
+          "initial_cubes": 93,
+          "target_positions": 93,
+          "correct": 50,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "initial_cubes": 47,
+          "target_positions": 47,
+          "correct": 21,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "initial_cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "correct_positions": 385,
+      "incorrect_positions": 258,
+      "match_percent": 59.8755832037325,
+      "all_positions_and_types_match_target": false,
+      "fitness_saved": -0.4754885851851852,
+      "fitness_official_independent": -0.4754885851851852,
+      "fitness_equal": true,
+      "accepted_commands": 1787,
+      "official_command_limit": 30000,
+      "proposals": 4000,
+      "legal_proposals": 781,
+      "rejected_proposals": 3219,
+      "elapsed_seconds": 36.163710699998774,
+      "independent_replay_all_commands_accepted": true,
+      "saved_positions_match_independent_replay": true,
+      "official_udp_positions_match_independent_replay": true,
+      "replay_status": "PASS"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 77777,
+      "result_json": "results/enterprise_region_experiments_20261121/group_route_lns_Enterprise_seed_77777_20261121T214705_994919Z/enterprise_seed_77777.json",
+      "cube_count": 1472,
+      "initial_type_counts": {
+        "0": 1269,
+        "1": 2,
+        "2": 10,
+        "3": 60,
+        "4": 4,
+        "5": 24,
+        "6": 60,
+        "7": 12,
+        "8": 25,
+        "9": 6
+      },
+      "target_type_counts": {
+        "0": 1269,
+        "1": 2,
+        "2": 10,
+        "3": 60,
+        "4": 4,
+        "5": 24,
+        "6": 60,
+        "7": 12,
+        "8": 25,
+        "9": 6
+      },
+      "matches_by_type": {
+        "0": {
+          "initial_cubes": 1269,
+          "target_positions": 1269,
+          "correct": 737,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "initial_cubes": 2,
+          "target_positions": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "initial_cubes": 10,
+          "target_positions": 10,
+          "correct": 1,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "initial_cubes": 60,
+          "target_positions": 60,
+          "correct": 11,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "initial_cubes": 4,
+          "target_positions": 4,
+          "correct": 2,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "initial_cubes": 24,
+          "target_positions": 24,
+          "correct": 4,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "initial_cubes": 60,
+          "target_positions": 60,
+          "correct": 20,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "initial_cubes": 12,
+          "target_positions": 12,
+          "correct": 1,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "initial_cubes": 25,
+          "target_positions": 25,
+          "correct": 3,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "initial_cubes": 6,
+          "target_positions": 6,
+          "correct": 1,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "correct_positions": 782,
+      "incorrect_positions": 690,
+      "match_percent": 53.125,
+      "all_positions_and_types_match_target": false,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_official_independent": -0.3896887010954617,
+      "fitness_equal": true,
+      "accepted_commands": 2026,
+      "official_command_limit": 100000,
+      "proposals": 4000,
+      "legal_proposals": 593,
+      "rejected_proposals": 3407,
+      "elapsed_seconds": 93.4510600999929,
+      "independent_replay_all_commands_accepted": true,
+      "saved_positions_match_independent_replay": true,
+      "official_udp_positions_match_independent_replay": true,
+      "replay_status": "PASS"
+    }
+  ]
+}

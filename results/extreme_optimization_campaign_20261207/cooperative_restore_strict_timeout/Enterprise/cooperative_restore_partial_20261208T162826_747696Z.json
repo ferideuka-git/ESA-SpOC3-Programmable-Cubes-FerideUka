@@ -1,0 +1,11 @@
+{
+  "algorithm": "cooperative support moves then restore helper",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "status": "TIME_LIMIT_DURING_WARM_START_REPLAY",
+  "warm_start_commands": 4536,
+  "warm_start_commands_replayed": 0,
+  "elapsed_seconds": 0.16156768798828125,
+  "monotonic_elapsed_seconds": 0.1559999999590218,
+  "time_limit_seconds": 0.01
+}

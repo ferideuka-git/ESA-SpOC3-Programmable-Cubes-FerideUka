@@ -1,0 +1,224 @@
+{
+  "algorithm": "target-pair bidirectional exact-state bridge",
+  "scenario": "JWST",
+  "seed": 20261207,
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_534_verified_direct_move_20261207T181943_909968Z.json",
+  "hypothesis": "Two selected same-type cubes may require an interleaved legal route to two adjacent empty Target cells even when fixed-state one-cube route sweeps fail.",
+  "baseline": {
+    "correct_cubes": 534,
+    "commands": 29928,
+    "fitness": -0.6394540444444445
+  },
+  "parameters": {
+    "time_limit_seconds": 90.0,
+    "max_simulator_calls": 10000,
+    "max_states_per_side": 350,
+    "max_depth_per_side": 4,
+    "max_assignments": 4,
+    "source_pool": 8,
+    "helper_ids": [],
+    "helper_target_positions": [],
+    "helper_goal_positions": []
+  },
+  "search": {
+    "ranked_empty_same_type_target_pairs": 96,
+    "tested_assignments": [
+      {
+        "group": {
+          "score": 4,
+          "cube_type": 1,
+          "targets": [
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              9,
+              6,
+              1
+            ]
+          ],
+          "cube_ids": [
+            225,
+            160
+          ],
+          "source_positions": [
+            [
+              9,
+              5,
+              -1
+            ],
+            [
+              9,
+              7,
+              0
+            ]
+          ],
+          "helper_ids_returned_to_source": []
+        },
+        "search": {
+          "simulator_calls": 314,
+          "expanded_forward": 19,
+          "expanded_backward": 5,
+          "unique_forward": 29,
+          "unique_backward": 22,
+          "legal_edges": 49,
+          "rejected_probes": 186,
+          "inverse_checks": 26,
+          "duplicate_states": 53,
+          "stop_reason": "frontier_exhausted_or_depth_limit"
+        },
+        "route_found": false
+      },
+      {
+        "group": {
+          "score": 5,
+          "cube_type": 1,
+          "targets": [
+            [
+              7,
+              12,
+              3
+            ],
+            [
+              7,
+              13,
+              3
+            ]
+          ],
+          "cube_ids": [
+            362,
+            294
+          ],
+          "source_positions": [
+            [
+              6,
+              12,
+              2
+            ],
+            [
+              8,
+              14,
+              2
+            ]
+          ],
+          "helper_ids_returned_to_source": []
+        },
+        "search": {
+          "simulator_calls": 24,
+          "expanded_forward": 1,
+          "expanded_backward": 1,
+          "unique_forward": 8,
+          "unique_backward": 1,
+          "legal_edges": 7,
+          "rejected_probes": 16,
+          "inverse_checks": 0,
+          "duplicate_states": 1,
+          "stop_reason": "frontier_exhausted_or_depth_limit"
+        },
+        "route_found": false
+      },
+      {
+        "group": {
+          "score": 5,
+          "cube_type": 1,
+          "targets": [
+            [
+              7,
+              12,
+              3
+            ],
+            [
+              7,
+              13,
+              3
+            ]
+          ],
+          "cube_ids": [
+            362,
+            305
+          ],
+          "source_positions": [
+            [
+              6,
+              12,
+              2
+            ],
+            [
+              7,
+              16,
+              3
+            ]
+          ],
+          "helper_ids_returned_to_source": []
+        },
+        "search": {
+          "simulator_calls": 24,
+          "expanded_forward": 1,
+          "expanded_backward": 1,
+          "unique_forward": 6,
+          "unique_backward": 1,
+          "legal_edges": 5,
+          "rejected_probes": 18,
+          "inverse_checks": 0,
+          "duplicate_states": 1,
+          "stop_reason": "frontier_exhausted_or_depth_limit"
+        },
+        "route_found": false
+      },
+      {
+        "group": {
+          "score": 5,
+          "cube_type": 1,
+          "targets": [
+            [
+              9,
+              5,
+              1
+            ],
+            [
+              9,
+              6,
+              1
+            ]
+          ],
+          "cube_ids": [
+            225,
+            5
+          ],
+          "source_positions": [
+            [
+              9,
+              5,
+              -1
+            ],
+            [
+              9,
+              7,
+              -1
+            ]
+          ],
+          "helper_ids_returned_to_source": []
+        },
+        "search": {
+          "simulator_calls": 318,
+          "expanded_forward": 19,
+          "expanded_backward": 5,
+          "unique_forward": 29,
+          "unique_backward": 22,
+          "legal_edges": 49,
+          "rejected_probes": 186,
+          "inverse_checks": 30,
+          "duplicate_states": 53,
+          "stop_reason": "frontier_exhausted_or_depth_limit"
+        },
+        "route_found": false
+      }
+    ],
+    "simulator_calls": 680,
+    "elapsed_seconds": 27.578357900027186,
+    "stop_reason": "bounded_assignments_exhausted_or_no_bridge"
+  },
+  "best_verified_candidate": null
+}

@@ -1,0 +1,13 @@
+{
+  "experiment": "direct BFS over cube772 single-cube state graph after 181 unlock sequence",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_placements": 1236,
+  "status": "TIME_LIMIT",
+  "route772": null,
+  "expanded_positions": 260,
+  "unique_positions": 287,
+  "legal_transitions": 1101,
+  "rejected_transitions": 453,
+  "elapsed_seconds": 30.0372531414032,
+  "result": null
+}

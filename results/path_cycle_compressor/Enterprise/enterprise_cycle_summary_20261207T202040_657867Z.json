@@ -1,0 +1,15 @@
+{
+  "algorithm": "exact repeated-state cycle erasure",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "source_replay_accepted": 4536,
+  "source_commands": 4536,
+  "source_exact_typed_placements": 1236,
+  "repeated_full_states_erased": 0,
+  "commands_removed": 0,
+  "candidate_commands": 4536,
+  "candidate_exact_typed_placements": 1236,
+  "candidate_fitness": null,
+  "candidate_replay_status": "NOT_NEEDED",
+  "candidate_result": null
+}

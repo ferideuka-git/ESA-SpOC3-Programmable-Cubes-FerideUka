@@ -1,0 +1,2078 @@
+{
+  "algorithm": "Random Search with Legal Moves",
+  "scenario": "ISS",
+  "seed": 52123,
+  "parameters": {
+    "candidate_count": 100,
+    "legal_moves_per_candidate": 100,
+    "max_proposals_per_candidate": 10000,
+    "iss_max_commands": 6000,
+    "cube_count": 148
+  },
+  "baseline_fitness": -0.0,
+  "best": {
+    "source": "candidate",
+    "candidate_index": 19,
+    "fitness": -0.021634332745443817,
+    "chromosome": [
+      62,
+      1,
+      95,
+      0,
+      110,
+      5,
+      30,
+      4,
+      108,
+      2,
+      63,
+      5,
+      134,
+      1,
+      121,
+      2,
+      76,
+      0,
+      54,
+      1,
+      124,
+      5,
+      17,
+      1,
+      101,
+      4,
+      50,
+      3,
+      1,
+      0,
+      50,
+      1,
+      119,
+      0,
+      96,
+      1,
+      105,
+      2,
+      14,
+      2,
+      96,
+      0,
+      90,
+      5,
+      0,
+      1,
+      90,
+      2,
+      90,
+      1,
+      124,
+      4,
+      105,
+      1,
+      105,
+      2,
+      5,
+      0,
+      107,
+      4,
+      6,
+      3,
+      10,
+      2,
+      7,
+      2,
+      65,
+      1,
+      0,
+      1,
+      117,
+      4,
+      98,
+      0,
+      107,
+      3,
+      121,
+      3,
+      98,
+      3,
+      121,
+      2,
+      121,
+      4,
+      50,
+      1,
+      90,
+      2,
+      105,
+      3,
+      14,
+      1,
+      112,
+      2,
+      90,
+      0,
+      42,
+      5,
+      63,
+      3,
+      48,
+      4,
+      90,
+      0,
+      54,
+      0,
+      108,
+      3,
+      127,
+      2,
+      48,
+      3,
+      65,
+      1,
+      101,
+      0,
+      82,
+      4,
+      146,
+      1,
+      87,
+      4,
+      50,
+      3,
+      117,
+      1,
+      111,
+      5,
+      111,
+      3,
+      139,
+      3,
+      64,
+      1,
+      32,
+      5,
+      76,
+      5,
+      62,
+      5,
+      128,
+      3,
+      42,
+      2,
+      108,
+      1,
+      90,
+      4,
+      116,
+      4,
+      63,
+      0,
+      146,
+      1,
+      12,
+      0,
+      0,
+      5,
+      54,
+      3,
+      17,
+      1,
+      99,
+      1,
+      98,
+      2,
+      64,
+      5,
+      6,
+      1,
+      36,
+      3,
+      139,
+      4,
+      26,
+      0,
+      101,
+      1,
+      101,
+      0,
+      0,
+      5,
+      64,
+      2,
+      1,
+      4,
+      135,
+      5,
+      26,
+      2,
+      89,
+      5,
+      41,
+      4,
+      39,
+      1,
+      0,
+      3,
+      127,
+      5,
+      -1
+    ],
+    "accepted_movements": 100,
+    "proposals": 446,
+    "rejected_proposals": 346,
+    "completed": true,
+    "verified_fitness": -0.021634332745443817,
+    "replay_verified": true,
+    "final_positions": [
+      [
+        1,
+        3,
+        -2
+      ],
+      [
+        7,
+        3,
+        6
+      ],
+      [
+        9,
+        5,
+        5
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        4,
+        5,
+        5
+      ],
+      [
+        12,
+        4,
+        2
+      ],
+      [
+        5,
+        5,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        0,
+        6,
+        4
+      ],
+      [
+        8,
+        5,
+        5
+      ],
+      [
+        7,
+        -3,
+        -2
+      ],
+      [
+        7,
+        -1,
+        -2
+      ],
+      [
+        10,
+        6,
+        7
+      ],
+      [
+        8,
+        3,
+        -1
+      ],
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        12,
+        6,
+        2
+      ],
+      [
+        4,
+        3,
+        2
+      ],
+      [
+        2,
+        6,
+        2
+      ],
+      [
+        5,
+        1,
+        5
+      ],
+      [
+        9,
+        7,
+        6
+      ],
+      [
+        7,
+        3,
+        -1
+      ],
+      [
+        9,
+        5,
+        3
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1
+      ],
+      [
+        8,
+        1,
+        -2
+      ],
+      [
+        11,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        5,
+        5,
+        6
+      ],
+      [
+        12,
+        6,
+        1
+      ],
+      [
+        6,
+        5,
+        5
+      ],
+      [
+        9,
+        7,
+        5
+      ],
+      [
+        8,
+        3,
+        2
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        8,
+        3,
+        1
+      ],
+      [
+        10,
+        7,
+        7
+      ],
+      [
+        9,
+        4,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        7,
+        5,
+        6
+      ],
+      [
+        7,
+        4,
+        3
+      ],
+      [
+        12,
+        8,
+        1
+      ],
+      [
+        1,
+        3,
+        -1
+      ],
+      [
+        -1,
+        4,
+        4
+      ],
+      [
+        2,
+        8,
+        5
+      ],
+      [
+        5,
+        1,
+        4
+      ],
+      [
+        11,
+        6,
+        2
+      ],
+      [
+        0,
+        6,
+        2
+      ],
+      [
+        8,
+        2,
+        -2
+      ],
+      [
+        6,
+        1,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        11,
+        4,
+        4
+      ],
+      [
+        10,
+        3,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        11,
+        7,
+        7
+      ],
+      [
+        10,
+        6,
+        6
+      ],
+      [
+        10,
+        7,
+        2
+      ],
+      [
+        1,
+        6,
+        5
+      ],
+      [
+        9,
+        4,
+        5
+      ],
+      [
+        2,
+        7,
+        5
+      ],
+      [
+        2,
+        5,
+        5
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        6,
+        6,
+        6
+      ],
+      [
+        2,
+        6,
+        5
+      ],
+      [
+        7,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        3
+      ],
+      [
+        -1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        7,
+        4,
+        5
+      ],
+      [
+        10,
+        5,
+        6
+      ],
+      [
+        12,
+        7,
+        1
+      ],
+      [
+        0,
+        7,
+        2
+      ],
+      [
+        7,
+        4,
+        1
+      ],
+      [
+        0,
+        6,
+        3
+      ],
+      [
+        8,
+        -1,
+        -2
+      ],
+      [
+        12,
+        5,
+        0
+      ],
+      [
+        10,
+        4,
+        3
+      ],
+      [
+        1,
+        6,
+        2
+      ],
+      [
+        6,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        10,
+        3,
+        2
+      ],
+      [
+        10,
+        5,
+        3
+      ],
+      [
+        4,
+        5,
+        3
+      ],
+      [
+        4,
+        5,
+        2
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        2,
+        6,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        10,
+        4,
+        2
+      ],
+      [
+        2,
+        4,
+        3
+      ],
+      [
+        1,
+        5,
+        5
+      ],
+      [
+        12,
+        6,
+        0
+      ],
+      [
+        10,
+        5,
+        5
+      ],
+      [
+        5,
+        5,
+        3
+      ],
+      [
+        7,
+        2,
+        3
+      ],
+      [
+        11,
+        7,
+        8
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        5
+      ],
+      [
+        11,
+        6,
+        8
+      ],
+      [
+        6,
+        3,
+        3
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        11,
+        3,
+        1
+      ],
+      [
+        10,
+        6,
+        2
+      ],
+      [
+        8,
+        3,
+        0
+      ],
+      [
+        6,
+        1,
+        3
+      ],
+      [
+        12,
+        7,
+        2
+      ],
+      [
+        12,
+        4,
+        0
+      ],
+      [
+        5,
+        4,
+        3
+      ],
+      [
+        7,
+        7,
+        6
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        10,
+        5,
+        2
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        11,
+        4,
+        1
+      ],
+      [
+        5,
+        5,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        5,
+        6,
+        6
+      ],
+      [
+        1,
+        4,
+        -1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        11,
+        4,
+        2
+      ],
+      [
+        8,
+        3,
+        3
+      ],
+      [
+        13,
+        4,
+        0
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        4,
+        4,
+        2
+      ],
+      [
+        2,
+        4,
+        4
+      ],
+      [
+        7,
+        -2,
+        -2
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        5,
+        3
+      ],
+      [
+        10,
+        4,
+        4
+      ],
+      [
+        7,
+        5,
+        1
+      ],
+      [
+        8,
+        7,
+        6
+      ],
+      [
+        8,
+        2,
+        -1
+      ],
+      [
+        7,
+        4,
+        4
+      ],
+      [
+        6,
+        3,
+        -1
+      ],
+      [
+        10,
+        7,
+        6
+      ],
+      [
+        7,
+        6,
+        6
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        7,
+        3,
+        3
+      ],
+      [
+        12,
+        6,
+        6
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        3,
+        6,
+        6
+      ],
+      [
+        7,
+        3,
+        1
+      ],
+      [
+        7,
+        3,
+        5
+      ],
+      [
+        7,
+        5,
+        5
+      ],
+      [
+        8,
+        0,
+        -2
+      ],
+      [
+        12,
+        8,
+        2
+      ],
+      [
+        11,
+        6,
+        6
+      ]
+    ]
+  },
+  "summary": {
+    "candidates_evaluated": 100,
+    "total_proposals": 43881,
+    "total_accepted_movements": 10000,
+    "total_rejected_proposals": 33881,
+    "elapsed_seconds": 7.67846239998471
+  },
+  "candidate_statistics": [
+    {
+      "candidate_index": 1,
+      "proposals": 436,
+      "accepted_movements": 100,
+      "rejected_proposals": 336,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 2,
+      "proposals": 448,
+      "accepted_movements": 100,
+      "rejected_proposals": 348,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 3,
+      "proposals": 409,
+      "accepted_movements": 100,
+      "rejected_proposals": 309,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 4,
+      "proposals": 531,
+      "accepted_movements": 100,
+      "rejected_proposals": 431,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 5,
+      "proposals": 419,
+      "accepted_movements": 100,
+      "rejected_proposals": 319,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 6,
+      "proposals": 447,
+      "accepted_movements": 100,
+      "rejected_proposals": 347,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 7,
+      "proposals": 335,
+      "accepted_movements": 100,
+      "rejected_proposals": 235,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 8,
+      "proposals": 489,
+      "accepted_movements": 100,
+      "rejected_proposals": 389,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 9,
+      "proposals": 520,
+      "accepted_movements": 100,
+      "rejected_proposals": 420,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 10,
+      "proposals": 473,
+      "accepted_movements": 100,
+      "rejected_proposals": 373,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 11,
+      "proposals": 529,
+      "accepted_movements": 100,
+      "rejected_proposals": 429,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 12,
+      "proposals": 425,
+      "accepted_movements": 100,
+      "rejected_proposals": 325,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 13,
+      "proposals": 450,
+      "accepted_movements": 100,
+      "rejected_proposals": 350,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 14,
+      "proposals": 482,
+      "accepted_movements": 100,
+      "rejected_proposals": 382,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 15,
+      "proposals": 468,
+      "accepted_movements": 100,
+      "rejected_proposals": 368,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 16,
+      "proposals": 480,
+      "accepted_movements": 100,
+      "rejected_proposals": 380,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 17,
+      "proposals": 494,
+      "accepted_movements": 100,
+      "rejected_proposals": 394,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 18,
+      "proposals": 437,
+      "accepted_movements": 100,
+      "rejected_proposals": 337,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 19,
+      "proposals": 446,
+      "accepted_movements": 100,
+      "rejected_proposals": 346,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.021634332745443817,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 20,
+      "proposals": 436,
+      "accepted_movements": 100,
+      "rejected_proposals": 336,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04979423868312761,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 21,
+      "proposals": 417,
+      "accepted_movements": 100,
+      "rejected_proposals": 317,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 22,
+      "proposals": 411,
+      "accepted_movements": 100,
+      "rejected_proposals": 311,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04979423868312761,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 23,
+      "proposals": 466,
+      "accepted_movements": 100,
+      "rejected_proposals": 366,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 24,
+      "proposals": 442,
+      "accepted_movements": 100,
+      "rejected_proposals": 342,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 25,
+      "proposals": 473,
+      "accepted_movements": 100,
+      "rejected_proposals": 373,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 26,
+      "proposals": 438,
+      "accepted_movements": 100,
+      "rejected_proposals": 338,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 27,
+      "proposals": 448,
+      "accepted_movements": 100,
+      "rejected_proposals": 348,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 28,
+      "proposals": 443,
+      "accepted_movements": 100,
+      "rejected_proposals": 343,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 29,
+      "proposals": 409,
+      "accepted_movements": 100,
+      "rejected_proposals": 309,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 30,
+      "proposals": 382,
+      "accepted_movements": 100,
+      "rejected_proposals": 282,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 31,
+      "proposals": 340,
+      "accepted_movements": 100,
+      "rejected_proposals": 240,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 32,
+      "proposals": 335,
+      "accepted_movements": 100,
+      "rejected_proposals": 235,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 33,
+      "proposals": 456,
+      "accepted_movements": 100,
+      "rejected_proposals": 356,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 34,
+      "proposals": 403,
+      "accepted_movements": 100,
+      "rejected_proposals": 303,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.01369782480893589,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 35,
+      "proposals": 371,
+      "accepted_movements": 100,
+      "rejected_proposals": 271,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 36,
+      "proposals": 440,
+      "accepted_movements": 100,
+      "rejected_proposals": 340,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 37,
+      "proposals": 457,
+      "accepted_movements": 100,
+      "rejected_proposals": 357,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 38,
+      "proposals": 434,
+      "accepted_movements": 100,
+      "rejected_proposals": 334,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.021634332745443817,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 39,
+      "proposals": 435,
+      "accepted_movements": 100,
+      "rejected_proposals": 335,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 40,
+      "proposals": 484,
+      "accepted_movements": 100,
+      "rejected_proposals": 384,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 41,
+      "proposals": 475,
+      "accepted_movements": 100,
+      "rejected_proposals": 375,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.01369782480893589,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 42,
+      "proposals": 436,
+      "accepted_movements": 100,
+      "rejected_proposals": 336,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 43,
+      "proposals": 439,
+      "accepted_movements": 100,
+      "rejected_proposals": 339,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.01369782480893589,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 44,
+      "proposals": 407,
+      "accepted_movements": 100,
+      "rejected_proposals": 307,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 45,
+      "proposals": 417,
+      "accepted_movements": 100,
+      "rejected_proposals": 317,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 46,
+      "proposals": 430,
+      "accepted_movements": 100,
+      "rejected_proposals": 330,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 47,
+      "proposals": 459,
+      "accepted_movements": 100,
+      "rejected_proposals": 359,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 48,
+      "proposals": 352,
+      "accepted_movements": 100,
+      "rejected_proposals": 252,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 49,
+      "proposals": 497,
+      "accepted_movements": 100,
+      "rejected_proposals": 397,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 50,
+      "proposals": 500,
+      "accepted_movements": 100,
+      "rejected_proposals": 400,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 51,
+      "proposals": 475,
+      "accepted_movements": 100,
+      "rejected_proposals": 375,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 52,
+      "proposals": 388,
+      "accepted_movements": 100,
+      "rejected_proposals": 288,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.01369782480893589,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 53,
+      "proposals": 448,
+      "accepted_movements": 100,
+      "rejected_proposals": 348,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.01369782480893589,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 54,
+      "proposals": 435,
+      "accepted_movements": 100,
+      "rejected_proposals": 335,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04979423868312761,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 55,
+      "proposals": 492,
+      "accepted_movements": 100,
+      "rejected_proposals": 392,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 56,
+      "proposals": 460,
+      "accepted_movements": 100,
+      "rejected_proposals": 360,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 57,
+      "proposals": 449,
+      "accepted_movements": 100,
+      "rejected_proposals": 349,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 58,
+      "proposals": 463,
+      "accepted_movements": 100,
+      "rejected_proposals": 363,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 59,
+      "proposals": 501,
+      "accepted_movements": 100,
+      "rejected_proposals": 401,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 60,
+      "proposals": 486,
+      "accepted_movements": 100,
+      "rejected_proposals": 386,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 61,
+      "proposals": 405,
+      "accepted_movements": 100,
+      "rejected_proposals": 305,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 62,
+      "proposals": 408,
+      "accepted_movements": 100,
+      "rejected_proposals": 308,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 63,
+      "proposals": 451,
+      "accepted_movements": 100,
+      "rejected_proposals": 351,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 64,
+      "proposals": 452,
+      "accepted_movements": 100,
+      "rejected_proposals": 352,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 65,
+      "proposals": 389,
+      "accepted_movements": 100,
+      "rejected_proposals": 289,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 66,
+      "proposals": 404,
+      "accepted_movements": 100,
+      "rejected_proposals": 304,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 67,
+      "proposals": 385,
+      "accepted_movements": 100,
+      "rejected_proposals": 285,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 68,
+      "proposals": 469,
+      "accepted_movements": 100,
+      "rejected_proposals": 369,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 69,
+      "proposals": 433,
+      "accepted_movements": 100,
+      "rejected_proposals": 333,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 70,
+      "proposals": 449,
+      "accepted_movements": 100,
+      "rejected_proposals": 349,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 71,
+      "proposals": 443,
+      "accepted_movements": 100,
+      "rejected_proposals": 343,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 72,
+      "proposals": 385,
+      "accepted_movements": 100,
+      "rejected_proposals": 285,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 73,
+      "proposals": 428,
+      "accepted_movements": 100,
+      "rejected_proposals": 328,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 74,
+      "proposals": 465,
+      "accepted_movements": 100,
+      "rejected_proposals": 365,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 75,
+      "proposals": 360,
+      "accepted_movements": 100,
+      "rejected_proposals": 260,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 76,
+      "proposals": 446,
+      "accepted_movements": 100,
+      "rejected_proposals": 346,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 77,
+      "proposals": 390,
+      "accepted_movements": 100,
+      "rejected_proposals": 290,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 78,
+      "proposals": 439,
+      "accepted_movements": 100,
+      "rejected_proposals": 339,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 79,
+      "proposals": 369,
+      "accepted_movements": 100,
+      "rejected_proposals": 269,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 80,
+      "proposals": 429,
+      "accepted_movements": 100,
+      "rejected_proposals": 329,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 81,
+      "proposals": 455,
+      "accepted_movements": 100,
+      "rejected_proposals": 355,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 82,
+      "proposals": 453,
+      "accepted_movements": 100,
+      "rejected_proposals": 353,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 83,
+      "proposals": 461,
+      "accepted_movements": 100,
+      "rejected_proposals": 361,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.01369782480893589,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 84,
+      "proposals": 432,
+      "accepted_movements": 100,
+      "rejected_proposals": 332,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 85,
+      "proposals": 471,
+      "accepted_movements": 100,
+      "rejected_proposals": 371,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 86,
+      "proposals": 420,
+      "accepted_movements": 100,
+      "rejected_proposals": 320,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 87,
+      "proposals": 441,
+      "accepted_movements": 100,
+      "rejected_proposals": 341,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 88,
+      "proposals": 451,
+      "accepted_movements": 100,
+      "rejected_proposals": 351,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.033921222810111756,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 89,
+      "proposals": 530,
+      "accepted_movements": 100,
+      "rejected_proposals": 430,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 90,
+      "proposals": 486,
+      "accepted_movements": 100,
+      "rejected_proposals": 386,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 91,
+      "proposals": 497,
+      "accepted_movements": 100,
+      "rejected_proposals": 397,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.002175191064079967,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 92,
+      "proposals": 511,
+      "accepted_movements": 100,
+      "rejected_proposals": 411,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.04185773074661968,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 93,
+      "proposals": 448,
+      "accepted_movements": 100,
+      "rejected_proposals": 348,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": -0.005761316872427925,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 94,
+      "proposals": 433,
+      "accepted_movements": 100,
+      "rejected_proposals": 333,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 95,
+      "proposals": 382,
+      "accepted_movements": 100,
+      "rejected_proposals": 282,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 96,
+      "proposals": 446,
+      "accepted_movements": 100,
+      "rejected_proposals": 346,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 97,
+      "proposals": 361,
+      "accepted_movements": 100,
+      "rejected_proposals": 261,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.025984714873603824,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 98,
+      "proposals": 417,
+      "accepted_movements": 100,
+      "rejected_proposals": 317,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 99,
+      "proposals": 370,
+      "accepted_movements": 100,
+      "rejected_proposals": 270,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.01804820693709586,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    },
+    {
+      "candidate_index": 100,
+      "proposals": 370,
+      "accepted_movements": 100,
+      "rejected_proposals": 270,
+      "requested_legal_movements": 100,
+      "completed": true,
+      "fitness": 0.010111699000587933,
+      "chromosome_length": 201,
+      "replay_positions_match": true
+    }
+  ]
+}

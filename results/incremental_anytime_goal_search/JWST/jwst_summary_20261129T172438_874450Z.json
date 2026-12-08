@@ -1,0 +1,38 @@
+{
+  "algorithm": "incremental precondition-directed anytime goal search",
+  "scenario": "JWST",
+  "seed": 52123,
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\jwst_464_cube60_helper_restore_verified.json",
+  "starting_exact_placements": 464,
+  "best_exact_placements": 464,
+  "new_exact_placements": 0,
+  "all_positions_and_types_match_target": false,
+  "best_fitness": -0.6312499925925926,
+  "best_result": null,
+  "checkpoint": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\incremental_anytime_goal_search\\JWST\\jwst_frontier_20261129T172420_376096Z.json.gz",
+  "checkpoint_resume_validated": false,
+  "statistics": {
+    "expanded_nodes": 1,
+    "generated_actions": 0,
+    "proposals": 0,
+    "accepted_moves": 0,
+    "rejected_moves": 0,
+    "duplicate_states": 0,
+    "dependency_requests": 208,
+    "target_moves": 0,
+    "target_placements": 0,
+    "restored_helpers": 0,
+    "restore_proposals": 0,
+    "restore_accepted": 0,
+    "restore_rejected": 0,
+    "elapsed_seconds_x1000": 20452
+  },
+  "remaining_frontier_nodes": 1,
+  "visited_states": 1,
+  "active_focus_cube": 30,
+  "focus_target": [
+    12,
+    10,
+    4
+  ]
+}

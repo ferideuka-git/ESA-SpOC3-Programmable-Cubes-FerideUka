@@ -1,0 +1,235 @@
+{
+  "algorithm": "complete restoration closure after target macro",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "cooperative_restore_report": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\cooperative_restore_smoke\\Enterprise\\enterprise_cooperative_restore_summary_20261208T162707_328679Z.json",
+  "baseline_placements": 1236,
+  "best_verified_placements": 1236,
+  "verified_net_gain": 0,
+  "best_verified_result": null,
+  "best_verified_commands": 4536,
+  "restoration_groups": 4,
+  "restoration_routes_tested": 4,
+  "restoration_routes_found": 0,
+  "results": [
+    {
+      "focus": 1365,
+      "first_restored_cube": 178,
+      "support_path": [
+        [
+          181,
+          4
+        ],
+        [
+          181,
+          0
+        ]
+      ],
+      "first_route": [
+        [
+          178,
+          3
+        ],
+        [
+          178,
+          5
+        ]
+      ],
+      "placements_after_first_restore": 1236,
+      "focus_still_target": true,
+      "remaining_baseline_correct_cubes_to_restore": [
+        181
+      ],
+      "restoration_orders": [
+        {
+          "order": [
+            181
+          ],
+          "routes": [
+            {
+              "cube": 181,
+              "route": null,
+              "stats": {
+                "expanded": 17,
+                "legal_transitions": 124,
+                "rejected_transitions": 36,
+                "unique_positions": 12,
+                "inverse_checks": 124,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            }
+          ],
+          "status": "no_route"
+        }
+      ],
+      "status": "closure_incomplete_or_no_gain"
+    },
+    {
+      "focus": 1365,
+      "first_restored_cube": 178,
+      "support_path": [
+        [
+          181,
+          4
+        ],
+        [
+          181,
+          1
+        ]
+      ],
+      "first_route": [
+        [
+          178,
+          3
+        ],
+        [
+          178,
+          5
+        ]
+      ],
+      "placements_after_first_restore": 1236,
+      "focus_still_target": true,
+      "remaining_baseline_correct_cubes_to_restore": [
+        181
+      ],
+      "restoration_orders": [
+        {
+          "order": [
+            181
+          ],
+          "routes": [
+            {
+              "cube": 181,
+              "route": null,
+              "stats": {
+                "expanded": 19,
+                "legal_transitions": 146,
+                "rejected_transitions": 38,
+                "unique_positions": 13,
+                "inverse_checks": 146,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            }
+          ],
+          "status": "no_route"
+        }
+      ],
+      "status": "closure_incomplete_or_no_gain"
+    },
+    {
+      "focus": 1365,
+      "first_restored_cube": 772,
+      "support_path": [
+        [
+          181,
+          4
+        ],
+        [
+          178,
+          0
+        ]
+      ],
+      "first_route": [
+        [
+          772,
+          5
+        ]
+      ],
+      "placements_after_first_restore": 1236,
+      "focus_still_target": true,
+      "remaining_baseline_correct_cubes_to_restore": [
+        181
+      ],
+      "restoration_orders": [
+        {
+          "order": [
+            181
+          ],
+          "routes": [
+            {
+              "cube": 181,
+              "route": null,
+              "stats": {
+                "expanded": 19,
+                "legal_transitions": 144,
+                "rejected_transitions": 36,
+                "unique_positions": 13,
+                "inverse_checks": 144,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            }
+          ],
+          "status": "no_route"
+        }
+      ],
+      "status": "closure_incomplete_or_no_gain"
+    },
+    {
+      "focus": 1365,
+      "first_restored_cube": 772,
+      "support_path": [
+        [
+          181,
+          4
+        ],
+        [
+          181,
+          1
+        ]
+      ],
+      "first_route": [
+        [
+          772,
+          3
+        ],
+        [
+          772,
+          5
+        ]
+      ],
+      "placements_after_first_restore": 1236,
+      "focus_still_target": true,
+      "remaining_baseline_correct_cubes_to_restore": [
+        181
+      ],
+      "restoration_orders": [
+        {
+          "order": [
+            181
+          ],
+          "routes": [
+            {
+              "cube": 181,
+              "route": null,
+              "stats": {
+                "expanded": 19,
+                "legal_transitions": 151,
+                "rejected_transitions": 38,
+                "unique_positions": 13,
+                "inverse_checks": 151,
+                "inverse_resets": 0,
+                "stop_reason": "time_limit"
+              }
+            }
+          ],
+          "status": "no_route"
+        }
+      ],
+      "status": "closure_incomplete_or_no_gain"
+    }
+  ],
+  "elapsed_seconds": 8.248994827270508,
+  "monotonic_elapsed_seconds": 8.25,
+  "deadline_expired": false,
+  "verification_reserve_seconds": 15.0,
+  "parameters": {
+    "time_limit_seconds": 60.0,
+    "route_seconds": 1.0,
+    "route_nodes": 600,
+    "route_depth": 18,
+    "max_group": 4
+  }
+}

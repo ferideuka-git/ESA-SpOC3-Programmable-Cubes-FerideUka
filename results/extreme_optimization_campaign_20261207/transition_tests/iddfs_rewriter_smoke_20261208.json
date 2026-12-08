@@ -1,0 +1,49 @@
+{
+  "test": "exact-run rewriter IDDFS route engine, known reachable route",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\scaffold_mobility\\JWST\\scaffold_mobility_20261207T225012_471402Z\\jwst_scaffold_mobility_candidate.json",
+  "start_prefix": [
+    [
+      57,
+      1
+    ]
+  ],
+  "focus_cube": 382,
+  "goal": [
+    14,
+    9,
+    7
+  ],
+  "goal_is_empty_same_type_target": true,
+  "route": [
+    [
+      382,
+      1
+    ],
+    [
+      382,
+      4
+    ],
+    [
+      382,
+      3
+    ],
+    [
+      382,
+      3
+    ]
+  ],
+  "route_length": 4,
+  "route_statistics": {
+    "expanded": 27,
+    "legal_transitions": 203,
+    "rejected_transitions": 54,
+    "unique_positions": 15,
+    "inverse_checks": 203,
+    "inverse_resets": 0,
+    "stop_reason": "target_route_found"
+  },
+  "every_route_move_accepted": true,
+  "focus_reached_goal": true,
+  "simulator_state_restored_after_search": true,
+  "official_simulator_used": true
+}

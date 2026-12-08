@@ -1,0 +1,2705 @@
+{
+  "algorithm": "exact mixed-cube segment rewriting",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_run_rewriter\\JWST\\mixed_cube_windows_4cube\\JWST\\jwst_group_shortened_20261208T143945_886934Z.json",
+  "starting_exact_typed_placements": 544,
+  "final_exact_typed_placements": 544,
+  "exact_placement_gain": 0,
+  "source_commands": 29928,
+  "candidate_commands": 29928,
+  "commands_saved": 0,
+  "candidate_windows": 200,
+  "windows_tested": 84,
+  "tested_windows": [
+    {
+      "start": 2280,
+      "end": 2292,
+      "old_length": 12,
+      "cubes": [
+        32,
+        85,
+        113,
+        463,
+        485
+      ],
+      "goals": [
+        [
+          7,
+          11,
+          4
+        ],
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          5
+        ]
+      ],
+      "lower_bound": 1,
+      "theoretical_savings": 11,
+      "route": null,
+      "expanded": 8,
+      "legal": 66,
+      "rejected": 158,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2020,
+      "end": 2031,
+      "old_length": 11,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 19,
+      "legal": 91,
+      "rejected": 92,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2019,
+      "end": 2031,
+      "old_length": 12,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 20,
+      "legal": 95,
+      "rejected": 124,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2444,
+      "end": 2456,
+      "old_length": 12,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 16,
+      "legal": 91,
+      "rejected": 76,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2020,
+      "end": 2032,
+      "old_length": 12,
+      "cubes": [
+        462,
+        633,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ],
+        [
+          9,
+          12,
+          6
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 11,
+      "legal": 89,
+      "rejected": 67,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2281,
+      "end": 2291,
+      "old_length": 10,
+      "cubes": [
+        32,
+        85,
+        463,
+        485
+      ],
+      "goals": [
+        [
+          7,
+          11,
+          4
+        ],
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          5
+        ]
+      ],
+      "lower_bound": 1,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 12,
+      "legal": 85,
+      "rejected": 178,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2300,
+      "end": 2312,
+      "old_length": 12,
+      "cubes": [
+        29,
+        57,
+        283,
+        435
+      ],
+      "goals": [
+        [
+          8,
+          9,
+          7
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          9,
+          4,
+          1
+        ],
+        [
+          8,
+          10,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 8,
+      "legal": 88,
+      "rejected": 83,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2280,
+      "end": 2291,
+      "old_length": 11,
+      "cubes": [
+        32,
+        85,
+        113,
+        463,
+        485
+      ],
+      "goals": [
+        [
+          7,
+          11,
+          4
+        ],
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          12,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          5
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 10,
+      "legal": 82,
+      "rejected": 165,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2281,
+      "end": 2292,
+      "old_length": 11,
+      "cubes": [
+        32,
+        85,
+        113,
+        463,
+        485
+      ],
+      "goals": [
+        [
+          7,
+          11,
+          4
+        ],
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          5
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 12,
+      "legal": 92,
+      "rejected": 200,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2257,
+      "end": 2269,
+      "old_length": 12,
+      "cubes": [
+        30,
+        41,
+        57,
+        113,
+        470
+      ],
+      "goals": [
+        [
+          11,
+          10,
+          7
+        ],
+        [
+          11,
+          12,
+          3
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          11,
+          12,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 13,
+      "legal": 73,
+      "rejected": 251,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2258,
+      "end": 2270,
+      "old_length": 12,
+      "cubes": [
+        30,
+        41,
+        57,
+        113,
+        470
+      ],
+      "goals": [
+        [
+          11,
+          10,
+          7
+        ],
+        [
+          11,
+          12,
+          3
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          11,
+          12,
+          6
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 14,
+      "legal": 88,
+      "rejected": 283,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2259,
+      "end": 2271,
+      "old_length": 12,
+      "cubes": [
+        30,
+        41,
+        57,
+        113,
+        470
+      ],
+      "goals": [
+        [
+          11,
+          10,
+          7
+        ],
+        [
+          11,
+          12,
+          3
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          11,
+          11,
+          6
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 13,
+      "legal": 79,
+      "rejected": 257,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2279,
+      "end": 2291,
+      "old_length": 12,
+      "cubes": [
+        32,
+        85,
+        113,
+        463,
+        485
+      ],
+      "goals": [
+        [
+          7,
+          11,
+          4
+        ],
+        [
+          10,
+          10,
+          4
+        ],
+        [
+          12,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          4
+        ],
+        [
+          9,
+          10,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 9,
+      "route": null,
+      "expanded": 13,
+      "legal": 89,
+      "rejected": 214,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2031,
+      "end": 2042,
+      "old_length": 11,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          3,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 15,
+      "legal": 90,
+      "rejected": 65,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2033,
+      "end": 2044,
+      "old_length": 11,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 16,
+      "legal": 87,
+      "rejected": 83,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2444,
+      "end": 2455,
+      "old_length": 11,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 17,
+      "legal": 97,
+      "rejected": 78,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2445,
+      "end": 2456,
+      "old_length": 11,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 18,
+      "legal": 92,
+      "rejected": 87,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2447,
+      "end": 2458,
+      "old_length": 11,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 20,
+      "legal": 90,
+      "rejected": 112,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1599,
+      "end": 1611,
+      "old_length": 12,
+      "cubes": [
+        64,
+        512
+      ],
+      "goals": [
+        [
+          9,
+          8,
+          7
+        ],
+        [
+          10,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 22,
+      "legal": 94,
+      "rejected": 121,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1600,
+      "end": 1612,
+      "old_length": 12,
+      "cubes": [
+        482,
+        512
+      ],
+      "goals": [
+        [
+          10,
+          7,
+          5
+        ],
+        [
+          10,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 16,
+      "legal": 96,
+      "rejected": 77,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2018,
+      "end": 2030,
+      "old_length": 12,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          10,
+          13,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 21,
+      "legal": 81,
+      "rejected": 130,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2023,
+      "end": 2035,
+      "old_length": 12,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          11,
+          14,
+          6
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 20,
+      "legal": 91,
+      "rejected": 115,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2025,
+      "end": 2037,
+      "old_length": 12,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 15,
+      "legal": 96,
+      "rejected": 66,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2031,
+      "end": 2043,
+      "old_length": 12,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          2,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 16,
+      "legal": 95,
+      "rejected": 67,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2032,
+      "end": 2044,
+      "old_length": 12,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 17,
+      "legal": 90,
+      "rejected": 85,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2033,
+      "end": 2045,
+      "old_length": 12,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 15,
+      "legal": 83,
+      "rejected": 74,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2355,
+      "end": 2367,
+      "old_length": 12,
+      "cubes": [
+        55,
+        594
+      ],
+      "goals": [
+        [
+          10,
+          17,
+          5
+        ],
+        [
+          11,
+          2,
+          7
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 18,
+      "legal": 100,
+      "rejected": 71,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2428,
+      "end": 2440,
+      "old_length": 12,
+      "cubes": [
+        326,
+        424
+      ],
+      "goals": [
+        [
+          13,
+          9,
+          9
+        ],
+        [
+          10,
+          8,
+          4
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 20,
+      "legal": 75,
+      "rejected": 136,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2443,
+      "end": 2455,
+      "old_length": 12,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 17,
+      "legal": 85,
+      "rejected": 78,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2445,
+      "end": 2457,
+      "old_length": 12,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          7,
+          3
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 16,
+      "legal": 84,
+      "rejected": 71,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2446,
+      "end": 2458,
+      "old_length": 12,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 17,
+      "legal": 82,
+      "rejected": 83,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1815,
+      "end": 1827,
+      "old_length": 12,
+      "cubes": [
+        294,
+        348,
+        370
+      ],
+      "goals": [
+        [
+          10,
+          21,
+          2
+        ],
+        [
+          5,
+          10,
+          2
+        ],
+        [
+          14,
+          11,
+          1
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 14,
+      "legal": 86,
+      "rejected": 145,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1924,
+      "end": 1936,
+      "old_length": 12,
+      "cubes": [
+        282,
+        286,
+        300
+      ],
+      "goals": [
+        [
+          10,
+          12,
+          6
+        ],
+        [
+          9,
+          10,
+          7
+        ],
+        [
+          10,
+          20,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 13,
+      "legal": 88,
+      "rejected": 100,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1926,
+      "end": 1938,
+      "old_length": 12,
+      "cubes": [
+        286,
+        300,
+        339
+      ],
+      "goals": [
+        [
+          9,
+          10,
+          7
+        ],
+        [
+          10,
+          20,
+          5
+        ],
+        [
+          14,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 11,
+      "legal": 87,
+      "rejected": 61,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2027,
+      "end": 2039,
+      "old_length": 12,
+      "cubes": [
+        9,
+        462,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          6,
+          -1
+        ],
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 9,
+      "legal": 92,
+      "rejected": 51,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2028,
+      "end": 2040,
+      "old_length": 12,
+      "cubes": [
+        9,
+        462,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          0
+        ],
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 13,
+      "legal": 90,
+      "rejected": 73,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2030,
+      "end": 2042,
+      "old_length": 12,
+      "cubes": [
+        9,
+        462,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          3,
+          0
+        ],
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 10,
+      "legal": 95,
+      "rejected": 56,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2447,
+      "end": 2459,
+      "old_length": 12,
+      "cubes": [
+        93,
+        219,
+        610
+      ],
+      "goals": [
+        [
+          7,
+          16,
+          5
+        ],
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 7,
+      "legal": 67,
+      "rejected": 40,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2301,
+      "end": 2312,
+      "old_length": 11,
+      "cubes": [
+        29,
+        57,
+        283,
+        435
+      ],
+      "goals": [
+        [
+          8,
+          9,
+          7
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          9,
+          4,
+          1
+        ],
+        [
+          8,
+          10,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 7,
+      "legal": 76,
+      "rejected": 82,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2313,
+      "end": 2323,
+      "old_length": 10,
+      "cubes": [
+        123,
+        175,
+        358,
+        548,
+        554
+      ],
+      "goals": [
+        [
+          12,
+          17,
+          3
+        ],
+        [
+          11,
+          17,
+          3
+        ],
+        [
+          11,
+          17,
+          2
+        ],
+        [
+          11,
+          16,
+          4
+        ],
+        [
+          11,
+          18,
+          4
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 12,
+      "legal": 92,
+      "rejected": 210,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2258,
+      "end": 2269,
+      "old_length": 11,
+      "cubes": [
+        30,
+        41,
+        57,
+        113,
+        470
+      ],
+      "goals": [
+        [
+          11,
+          10,
+          7
+        ],
+        [
+          11,
+          12,
+          3
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          11,
+          12,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 15,
+      "legal": 88,
+      "rejected": 291,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2259,
+      "end": 2270,
+      "old_length": 11,
+      "cubes": [
+        30,
+        41,
+        57,
+        113,
+        470
+      ],
+      "goals": [
+        [
+          11,
+          10,
+          7
+        ],
+        [
+          11,
+          12,
+          3
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          11,
+          12,
+          6
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 12,
+      "legal": 75,
+      "rejected": 234,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2312,
+      "end": 2323,
+      "old_length": 11,
+      "cubes": [
+        123,
+        175,
+        358,
+        548,
+        554
+      ],
+      "goals": [
+        [
+          12,
+          17,
+          3
+        ],
+        [
+          11,
+          17,
+          3
+        ],
+        [
+          11,
+          17,
+          2
+        ],
+        [
+          11,
+          16,
+          4
+        ],
+        [
+          11,
+          18,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 14,
+      "legal": 93,
+      "rejected": 243,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2256,
+      "end": 2268,
+      "old_length": 12,
+      "cubes": [
+        30,
+        41,
+        57,
+        113,
+        470
+      ],
+      "goals": [
+        [
+          11,
+          10,
+          7
+        ],
+        [
+          11,
+          12,
+          4
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          11,
+          10,
+          4
+        ],
+        [
+          11,
+          12,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 14,
+      "legal": 90,
+      "rejected": 271,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2301,
+      "end": 2313,
+      "old_length": 12,
+      "cubes": [
+        29,
+        57,
+        283,
+        358,
+        435
+      ],
+      "goals": [
+        [
+          8,
+          9,
+          7
+        ],
+        [
+          8,
+          10,
+          5
+        ],
+        [
+          9,
+          4,
+          1
+        ],
+        [
+          11,
+          17,
+          4
+        ],
+        [
+          8,
+          10,
+          4
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 8,
+      "route": null,
+      "expanded": 8,
+      "legal": 83,
+      "rejected": 103,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2022,
+      "end": 2031,
+      "old_length": 9,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 16,
+      "legal": 77,
+      "rejected": 101,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2023,
+      "end": 2032,
+      "old_length": 9,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          9,
+          12,
+          6
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 15,
+      "legal": 78,
+      "rejected": 85,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2033,
+      "end": 2042,
+      "old_length": 9,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          3,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 15,
+      "legal": 83,
+      "rejected": 77,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2447,
+      "end": 2456,
+      "old_length": 9,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          4
+        ]
+      ],
+      "lower_bound": 2,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 18,
+      "legal": 86,
+      "rejected": 102,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1599,
+      "end": 1609,
+      "old_length": 10,
+      "cubes": [
+        64,
+        512
+      ],
+      "goals": [
+        [
+          9,
+          8,
+          7
+        ],
+        [
+          10,
+          7,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 11,
+      "legal": 47,
+      "rejected": 58,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1926,
+      "end": 1936,
+      "old_length": 10,
+      "cubes": [
+        286,
+        300
+      ],
+      "goals": [
+        [
+          9,
+          10,
+          7
+        ],
+        [
+          10,
+          20,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 8,
+      "legal": 44,
+      "rejected": 39,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2020,
+      "end": 2030,
+      "old_length": 10,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          10,
+          13,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 8,
+      "legal": 42,
+      "rejected": 31,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2021,
+      "end": 2031,
+      "old_length": 10,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 13,
+      "legal": 59,
+      "rejected": 73,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2023,
+      "end": 2033,
+      "old_length": 10,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          13,
+          6
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 14,
+      "legal": 66,
+      "rejected": 78,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2027,
+      "end": 2037,
+      "old_length": 10,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 10,
+      "legal": 68,
+      "rejected": 34,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2031,
+      "end": 2041,
+      "old_length": 10,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          4,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 13,
+      "legal": 74,
+      "rejected": 48,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2032,
+      "end": 2042,
+      "old_length": 10,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          3,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 12,
+      "legal": 55,
+      "rejected": 49,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2033,
+      "end": 2043,
+      "old_length": 10,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          2,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 11,
+      "legal": 58,
+      "rejected": 53,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2445,
+      "end": 2455,
+      "old_length": 10,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 11,
+      "legal": 61,
+      "rejected": 46,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2446,
+      "end": 2456,
+      "old_length": 10,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          4
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 14,
+      "legal": 73,
+      "rejected": 71,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2447,
+      "end": 2457,
+      "old_length": 10,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          7,
+          3
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 17,
+      "legal": 76,
+      "rejected": 96,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2448,
+      "end": 2458,
+      "old_length": 10,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 16,
+      "legal": 78,
+      "rejected": 96,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2449,
+      "end": 2459,
+      "old_length": 10,
+      "cubes": [
+        93,
+        610
+      ],
+      "goals": [
+        [
+          7,
+          16,
+          5
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 3,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 11,
+      "legal": 74,
+      "rejected": 28,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1599,
+      "end": 1610,
+      "old_length": 11,
+      "cubes": [
+        64,
+        512
+      ],
+      "goals": [
+        [
+          9,
+          8,
+          7
+        ],
+        [
+          10,
+          8,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 15,
+      "legal": 66,
+      "rejected": 81,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2019,
+      "end": 2030,
+      "old_length": 11,
+      "cubes": [
+        462,
+        633
+      ],
+      "goals": [
+        [
+          10,
+          13,
+          6
+        ],
+        [
+          14,
+          14,
+          4
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 16,
+      "legal": 68,
+      "rejected": 87,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2023,
+      "end": 2034,
+      "old_length": 11,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          11,
+          13,
+          6
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 13,
+      "legal": 62,
+      "rejected": 75,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2026,
+      "end": 2037,
+      "old_length": 11,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 11,
+      "legal": 72,
+      "rejected": 33,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2032,
+      "end": 2043,
+      "old_length": 11,
+      "cubes": [
+        9,
+        635
+      ],
+      "goals": [
+        [
+          10,
+          2,
+          0
+        ],
+        [
+          10,
+          14,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 14,
+      "legal": 68,
+      "rejected": 60,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2351,
+      "end": 2362,
+      "old_length": 11,
+      "cubes": [
+        327,
+        594
+      ],
+      "goals": [
+        [
+          11,
+          19,
+          4
+        ],
+        [
+          11,
+          2,
+          7
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 13,
+      "legal": 74,
+      "rejected": 61,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2428,
+      "end": 2439,
+      "old_length": 11,
+      "cubes": [
+        326,
+        424
+      ],
+      "goals": [
+        [
+          13,
+          9,
+          9
+        ],
+        [
+          10,
+          8,
+          5
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 19,
+      "legal": 68,
+      "rejected": 121,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2446,
+      "end": 2457,
+      "old_length": 11,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          16,
+          7,
+          3
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 12,
+      "legal": 60,
+      "rejected": 72,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2449,
+      "end": 2460,
+      "old_length": 11,
+      "cubes": [
+        93,
+        610
+      ],
+      "goals": [
+        [
+          7,
+          17,
+          4
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 10,
+      "legal": 61,
+      "rejected": 23,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 29905,
+      "end": 29916,
+      "old_length": 11,
+      "cubes": [
+        251,
+        299
+      ],
+      "goals": [
+        [
+          9,
+          8,
+          3
+        ],
+        [
+          9,
+          4,
+          4
+        ]
+      ],
+      "lower_bound": 4,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 9,
+      "legal": 55,
+      "rejected": 36,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1601,
+      "end": 1613,
+      "old_length": 12,
+      "cubes": [
+        482,
+        512
+      ],
+      "goals": [
+        [
+          10,
+          8,
+          5
+        ],
+        [
+          10,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 14,
+      "legal": 64,
+      "rejected": 61,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1844,
+      "end": 1856,
+      "old_length": 12,
+      "cubes": [
+        27,
+        39
+      ],
+      "goals": [
+        [
+          8,
+          6,
+          3
+        ],
+        [
+          8,
+          17,
+          5
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 7,
+      "legal": 60,
+      "rejected": 11,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1877,
+      "end": 1889,
+      "old_length": 12,
+      "cubes": [
+        125,
+        148
+      ],
+      "goals": [
+        [
+          16,
+          11,
+          3
+        ],
+        [
+          8,
+          7,
+          3
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 8,
+      "legal": 52,
+      "rejected": 19,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1879,
+      "end": 1891,
+      "old_length": 12,
+      "cubes": [
+        148,
+        152
+      ],
+      "goals": [
+        [
+          8,
+          7,
+          3
+        ],
+        [
+          11,
+          9,
+          1
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 7,
+      "legal": 38,
+      "rejected": 13,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 1982,
+      "end": 1994,
+      "old_length": 12,
+      "cubes": [
+        518,
+        533
+      ],
+      "goals": [
+        [
+          12,
+          9,
+          1
+        ],
+        [
+          14,
+          16,
+          4
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 10,
+      "legal": 43,
+      "rejected": 52,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2024,
+      "end": 2036,
+      "old_length": 12,
+      "cubes": [
+        462,
+        635
+      ],
+      "goals": [
+        [
+          11,
+          12,
+          6
+        ],
+        [
+          10,
+          15,
+          6
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 8,
+      "legal": 39,
+      "rejected": 41,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2427,
+      "end": 2439,
+      "old_length": 12,
+      "cubes": [
+        326,
+        424
+      ],
+      "goals": [
+        [
+          13,
+          9,
+          9
+        ],
+        [
+          10,
+          8,
+          5
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 13,
+      "legal": 46,
+      "rejected": 72,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2433,
+      "end": 2445,
+      "old_length": 12,
+      "cubes": [
+        219,
+        424
+      ],
+      "goals": [
+        [
+          10,
+          7,
+          4
+        ],
+        [
+          10,
+          7,
+          3
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 15,
+      "legal": 67,
+      "rejected": 72,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2434,
+      "end": 2446,
+      "old_length": 12,
+      "cubes": [
+        219,
+        424
+      ],
+      "goals": [
+        [
+          9,
+          6,
+          4
+        ],
+        [
+          10,
+          7,
+          3
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 10,
+      "legal": 59,
+      "rejected": 35,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2442,
+      "end": 2454,
+      "old_length": 12,
+      "cubes": [
+        219,
+        610
+      ],
+      "goals": [
+        [
+          10,
+          5,
+          3
+        ],
+        [
+          15,
+          9,
+          5
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 13,
+      "legal": 65,
+      "rejected": 56,
+      "search_status": "time_limit"
+    },
+    {
+      "start": 2449,
+      "end": 2461,
+      "old_length": 12,
+      "cubes": [
+        93,
+        610
+      ],
+      "goals": [
+        [
+          8,
+          17,
+          3
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "lower_bound": 5,
+      "theoretical_savings": 7,
+      "route": null,
+      "expanded": 3,
+      "legal": 8,
+      "rejected": 4,
+      "search_status": "time_limit"
+    }
+  ],
+  "expanded_states": 1117,
+  "legal_transitions": 6312,
+  "rejected_transitions": 7957,
+  "independent_replay_and_udp_fitness": "NO_SHORTER_GROUP_ROUTE",
+  "candidate_result": null,
+  "deadline_seconds": 120.0,
+  "elapsed_seconds": 75.07824540138245,
+  "monotonic_elapsed_seconds": 75.0789999999106,
+  "time_limit_exhausted": false,
+  "search_stopped_for_verification_reserve": true,
+  "verification_reserve_seconds": 39.928,
+  "verification_guard_seconds": 5.0,
+  "parameters": {
+    "min_window": 5,
+    "max_window": 12,
+    "max_group": 5,
+    "max_windows": 200,
+    "nodes_per_window": 500,
+    "total_nodes": 60000
+  }
+}

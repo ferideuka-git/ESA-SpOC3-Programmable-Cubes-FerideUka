@@ -1,0 +1,14 @@
+{
+  "experiment": "fresh_one_command_target_scan_after_verified_macro",
+  "scenario": "Enterprise",
+  "start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\same_type_target_group_beam\\Enterprise_verified_20261203T222815_748730Z\\enterprise_result.json",
+  "baseline_exact_placements": 1224,
+  "search": {
+    "proposals": 1488,
+    "accepted": 312,
+    "rejected": 1176,
+    "misplaced_cubes_checked": 248,
+    "elapsed_seconds": 4.124
+  },
+  "verified_move": null
+}

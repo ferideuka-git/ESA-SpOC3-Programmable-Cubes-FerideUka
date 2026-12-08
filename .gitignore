@@ -1,0 +1,20 @@
+# Local Python environments and generated interpreter/cache files
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.numba_cache/
+**/.numba_cache/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Machine-local secrets and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# The results/ folder is intentionally tracked; it contains the experiment
+# history, verified results, and resumable checkpoints.

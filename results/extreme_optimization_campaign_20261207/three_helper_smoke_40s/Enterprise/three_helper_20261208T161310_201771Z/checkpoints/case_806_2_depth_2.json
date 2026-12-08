@@ -1,0 +1,36 @@
+{
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "pair_diagnostic": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\two_scaffold_route\\Enterprise\\two_scaffold_route_20261208T092232_447452Z\\enterprise_two_scaffold_route_summary.json",
+  "focus_cube": 806,
+  "pair_prefix": [
+    [
+      802,
+      5
+    ],
+    [
+      750,
+      4
+    ]
+  ],
+  "depth": 2,
+  "frontier": [],
+  "visited_state_hashes_sha256": [
+    "13622e13ed88118e13a11a9ace20e0eab4be29484c3ee67eecc9edff1d939d43",
+    "023cceb3f0ae2e13504701694c4d9df792a196322b3d0084528a86287cba91f3"
+  ],
+  "unique_visited_states": 2,
+  "search_statistics": {
+    "starting_placements": 1236,
+    "pair_focus_cases": 6,
+    "helper_proposals": 143,
+    "legal_helper_moves": 1,
+    "rejected_helper_moves": 142,
+    "unique_helper_states": 1,
+    "route_attempts": 1,
+    "routes_found": 0,
+    "verified_gains": 0
+  },
+  "elapsed_seconds": 3.422842025756836,
+  "time_limit_seconds": 40.0
+}

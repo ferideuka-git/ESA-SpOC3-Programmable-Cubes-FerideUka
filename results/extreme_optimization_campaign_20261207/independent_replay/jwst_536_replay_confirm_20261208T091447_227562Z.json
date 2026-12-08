@@ -1,0 +1,16 @@
+{
+  "scenario": "JWST",
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\short_command_alternatives\\JWST\\jwst_536_shorter_verified_20261207T235649_621816Z.json",
+  "sha256": "45371864fc6ef12388c508fa3e585670301a6c90707a603ea23a4eefb8088de4",
+  "typed_target_matches": 536,
+  "total_cubes": 643,
+  "commands": 29940,
+  "command_limit": 30000,
+  "all_commands_accepted": true,
+  "saved_positions_match": true,
+  "udp_positions_match": true,
+  "fitness_saved": -0.6433968888888889,
+  "fitness_replayed": -0.6433968888888889,
+  "all_positions_and_types_match_target": false,
+  "elapsed_seconds": 11.79567540017888
+}

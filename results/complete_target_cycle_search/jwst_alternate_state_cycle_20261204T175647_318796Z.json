@@ -1,0 +1,33 @@
+{
+  "scenario": "JWST",
+  "experiment": "alternate_group_lns_state_target_cycle",
+  "alternate_start_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\complete_target_cycle_search\\group_lns\\group_route_lns_JWST_seed_2026_20261204T175056_710563Z\\jwst_seed_2026.json",
+  "preserved_global_best": 508,
+  "alternate_start_exact_placements": 508,
+  "occupant_cube": 30,
+  "incoming_cube": 257,
+  "target": [
+    12,
+    10,
+    6
+  ],
+  "search": {
+    "search_kind": "interleaved_global_legal_move_beam",
+    "cooperative_depth": 2,
+    "beam_nodes_expanded": 24,
+    "accepted_states": 830,
+    "rejected_actions": 0,
+    "route_probes": 0,
+    "route_nodes_expanded": 0,
+    "best_focus_distance": 3,
+    "best_assignment_cost": 613,
+    "best_pattern_cost": 1.5,
+    "search_complete": false
+  },
+  "proposals": 918,
+  "accepted": 918,
+  "rejected": 0,
+  "suffix": [],
+  "reported_score": 508,
+  "status": "no_chain_found"
+}

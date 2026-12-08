@@ -1,0 +1,2600 @@
+{
+  "algorithm": "two-scaffold coordinated target-route search",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "hypothesis": "A second legal scaffold relocation can resolve an interacting pivot/connectivity dependency that survives one scaffold move, after which a focus cube may route to any empty same-type Target.",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536,
+    "fitness": -0.7857228169014084,
+    "misplaced_cubes": 236,
+    "active_cube_count": 923
+  },
+  "parameters": {
+    "time_limit_seconds": 90.0,
+    "root_cube_offset": 480,
+    "root_proposal_limit": 360,
+    "first_scaffold_limit": 2,
+    "second_proposals_per_root": 90,
+    "pair_state_limit": 2,
+    "focus_cube_limit": 3,
+    "route_node_limit": 2000,
+    "route_depth_limit": 40,
+    "route_time_limit_seconds": 5.0,
+    "route_engine": "dfs"
+  },
+  "search": {
+    "counters": {
+      "root_action_proposals": 360,
+      "root_legal_actions": 95,
+      "second_action_proposals": 180,
+      "second_legal_actions": 39,
+      "second_rejected_connectivity": 36,
+      "second_rejected_pivot_geometry": 105,
+      "distinct_pair_states": 15,
+      "pairs_meeting_nonloss_filter": 15,
+      "focus_actions_tested": 2832,
+      "focus_legal_moves": 623,
+      "focus_target_progress_moves": 173,
+      "routes_tested": 6,
+      "route_expanded": 1830,
+      "route_legal_transitions": 14817,
+      "route_rejected_transitions": 3540,
+      "routes_found": 0,
+      "candidates_replay_verified": 0
+    },
+    "first_scaffold_states": [
+      {
+        "action": [
+          802,
+          5
+        ],
+        "placements": 1236,
+        "articulation_count": 195,
+        "articulation_delta": -3,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "components": 1
+      },
+      {
+        "action": [
+          750,
+          4
+        ],
+        "placements": 1236,
+        "articulation_count": 196,
+        "articulation_delta": -2,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "components": 1
+      }
+    ],
+    "second_action_tests": [
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          741,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          741,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          741,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          741,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          741,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "1037ee76831d689f",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          741,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "38cb183e86671bd6",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 195,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          742,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          742,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          742,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "aa07ad26a21283f6",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 195,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          742,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "a86bb47670f4d42d",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          742,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          742,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          745,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "8d1fad9f732e115d",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          745,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "d5db87cc4f65136b",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          745,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          745,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          745,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          745,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          749,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          749,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          749,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          749,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          749,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          749,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "51d2d6a93619984e",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 194,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "52451a06ce6d4663",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 195,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "023cceb3f0ae2e13",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 193,
+        "cycle_rank": 1076,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "1c402332dcfafbdc",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 195,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          752,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          752,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          752,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          752,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          752,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          752,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          755,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          755,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "5517e30bc477aee9",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          755,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "c923ee2207858397",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          755,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          755,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "39d69e8257202473",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          755,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "dc3a689479e35440",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          756,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          756,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          756,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          756,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          756,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "5b62e97bddf87b07",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          756,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          757,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "e35fe1d8798ecb36",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          757,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "29e014f1eb7d0bf0",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 195,
+        "cycle_rank": 1073,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          757,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          757,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          757,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          757,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          758,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          758,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          758,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "8f60335c7e8af8e0",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          758,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          758,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          758,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          760,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          760,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          760,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          760,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          760,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          760,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          761,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          761,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          761,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          761,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          761,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "e37309061538b56f",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          761,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          763,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          763,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          763,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          763,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          763,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          763,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          771,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          771,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          771,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          771,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          771,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          771,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          773,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          773,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          773,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          773,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          773,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          773,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          741,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          741,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          741,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          741,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          741,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "90814f5c28694128",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          741,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "e36d3aadf3a06f16",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 196,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          742,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          742,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          742,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "f39d9dc486c20393",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 196,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          742,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "29e6d1c46a035b4a",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          742,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          742,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          745,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "b9e9846d34bcc3b6",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          745,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "fed0ff1bd1f622f9",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          745,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          745,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          745,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          745,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          749,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          749,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          749,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          749,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          749,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          749,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          750,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "db9126ff8be8cf2c",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 196,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          750,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "084c7186c542c712",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 198,
+        "cycle_rank": 1074,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          750,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "07a7a5e2757cd452",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 198,
+        "cycle_rank": 1074,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          750,
+          3
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "694c5d42e2c23aef",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 196,
+        "cycle_rank": 1075,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          750,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          750,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "c175f9af2c5b5d69",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 198,
+        "cycle_rank": 1074,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          752,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          752,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          752,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          752,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          752,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          752,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          755,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          755,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "0374fdb2700a6d23",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          755,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "772a6bb6502daa42",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          755,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          755,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "a8c306d6262d40b2",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          755,
+          5
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "fac796918884f349",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          756,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          756,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          756,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          756,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          756,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "43148eeae3c788ae",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          756,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          757,
+          0
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "8c3754a702e717f9",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          757,
+          1
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "9d62f0411277945a",
+        "placements_after_pair": 1236,
+        "components": 1,
+        "articulation_count": 196,
+        "cycle_rank": 1073,
+        "net_placement_delta_after_pair": 0
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          757,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          757,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          757,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          757,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          758,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          758,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          758,
+          2
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "7ab8e3bb0856ac36",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          758,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          758,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          758,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          760,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          760,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          760,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          760,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          760,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          760,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          761,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          761,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          761,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          761,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          761,
+          4
+        ],
+        "legal": true,
+        "rejection_reason": null,
+        "state_hash_prefix": "30fc06fc338f47c5",
+        "placements_after_pair": 1235
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          761,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          763,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          763,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          763,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          763,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          763,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          763,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          771,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          771,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          771,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          771,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          771,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          771,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "connectivity"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          773,
+          0
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          773,
+          1
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          773,
+          2
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          773,
+          3
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          773,
+          4
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      },
+      {
+        "first_action": [
+          750,
+          4
+        ],
+        "second_action": [
+          773,
+          5
+        ],
+        "legal": false,
+        "rejection_reason": "pivot_geometry"
+      }
+    ],
+    "retained_pair_states": [
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          4
+        ],
+        "placements": 1236,
+        "articulation_count": 193,
+        "articulation_delta": -5,
+        "cycle_rank": 1076,
+        "cycle_rank_delta": 2,
+        "components": 1,
+        "state_hash_prefix": "023cceb3f0ae2e13"
+      },
+      {
+        "first_action": [
+          802,
+          5
+        ],
+        "second_action": [
+          750,
+          2
+        ],
+        "placements": 1236,
+        "articulation_count": 194,
+        "articulation_delta": -4,
+        "cycle_rank": 1076,
+        "cycle_rank_delta": 2,
+        "components": 1,
+        "state_hash_prefix": "51d2d6a93619984e"
+      }
+    ],
+    "route_tests": [
+      {
+        "prefix": [
+          [
+            802,
+            5
+          ],
+          [
+            750,
+            4
+          ]
+        ],
+        "focus_cube": 806,
+        "empty_compatible_target_count": 15,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -5,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.005162899848074,
+        "route_stats": {
+          "expanded": 393,
+          "legal_transitions": 3293,
+          "rejected_transitions": 705,
+          "unique_positions": 103,
+          "inverse_checks": 3293,
+          "inverse_resets": 0,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            802,
+            5
+          ],
+          [
+            750,
+            4
+          ]
+        ],
+        "focus_cube": 832,
+        "empty_compatible_target_count": 18,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -5,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.00884829973802,
+        "route_stats": {
+          "expanded": 270,
+          "legal_transitions": 2129,
+          "rejected_transitions": 551,
+          "unique_positions": 69,
+          "inverse_checks": 2129,
+          "inverse_resets": 0,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            802,
+            5
+          ],
+          [
+            750,
+            4
+          ]
+        ],
+        "focus_cube": 1239,
+        "empty_compatible_target_count": 151,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -5,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.0042286003008485,
+        "route_stats": {
+          "expanded": 229,
+          "legal_transitions": 1757,
+          "rejected_transitions": 491,
+          "unique_positions": 48,
+          "inverse_checks": 1757,
+          "inverse_resets": 0,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            802,
+            5
+          ],
+          [
+            750,
+            2
+          ]
+        ],
+        "focus_cube": 806,
+        "empty_compatible_target_count": 15,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -4,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.006415799725801,
+        "route_stats": {
+          "expanded": 417,
+          "legal_transitions": 3494,
+          "rejected_transitions": 749,
+          "unique_positions": 105,
+          "inverse_checks": 3494,
+          "inverse_resets": 0,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            802,
+            5
+          ],
+          [
+            750,
+            2
+          ]
+        ],
+        "focus_cube": 832,
+        "empty_compatible_target_count": 18,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -4,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.00711979996413,
+        "route_stats": {
+          "expanded": 291,
+          "legal_transitions": 2306,
+          "rejected_transitions": 589,
+          "unique_positions": 70,
+          "inverse_checks": 2306,
+          "inverse_resets": 0,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      },
+      {
+        "prefix": [
+          [
+            802,
+            5
+          ],
+          [
+            750,
+            2
+          ]
+        ],
+        "focus_cube": 1365,
+        "empty_compatible_target_count": 151,
+        "focus_has_immediate_target_progress_move": true,
+        "placements_after_pair": 1236,
+        "pair_structural_delta": {
+          "articulations": -4,
+          "cycle_rank": 2
+        },
+        "route_elapsed_seconds": 5.003323399927467,
+        "route_stats": {
+          "expanded": 230,
+          "legal_transitions": 1838,
+          "rejected_transitions": 455,
+          "unique_positions": 66,
+          "inverse_checks": 1838,
+          "inverse_resets": 0,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      }
+    ],
+    "elapsed_seconds": 60.138371400069445,
+    "stop_reason": "bounded_pair_route_search_exhausted"
+  },
+  "best_verified_candidate": null
+}

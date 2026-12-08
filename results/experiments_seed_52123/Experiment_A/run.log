@@ -1,0 +1,15 @@
+ISS no-move baseline fitness: -0.000000000000
+Settings: candidates=10, legal_moves_per_candidate=10, max_proposals_per_candidate=10000, seed=52123
+Candidate 1/10: complete; proposals=44, accepted=10/10, rejected=34; fitness=0.008154027043; best_so_far=-0.000000000000
+Candidate 2/10: complete; proposals=31, accepted=10/10, rejected=21; fitness=0.000217519106; best_so_far=-0.000000000000
+Candidate 3/10: complete; proposals=45, accepted=10/10, rejected=35; fitness=0.000217519106; best_so_far=-0.000000000000
+Candidate 4/10: complete; proposals=45, accepted=10/10, rejected=35; fitness=-0.007718988830; best_so_far=-0.007718988830
+Candidate 5/10: complete; proposals=25, accepted=10/10, rejected=15; fitness=0.000217519106; best_so_far=-0.007718988830
+Candidate 6/10: complete; proposals=39, accepted=10/10, rejected=29; fitness=-0.015655496767; best_so_far=-0.015655496767
+Candidate 7/10: complete; proposals=57, accepted=10/10, rejected=47; fitness=0.000217519106; best_so_far=-0.015655496767
+Candidate 8/10: complete; proposals=31, accepted=10/10, rejected=21; fitness=-0.007718988830; best_so_far=-0.015655496767
+Candidate 9/10: complete; proposals=60, accepted=10/10, rejected=50; fitness=0.016090534979; best_so_far=-0.015655496767
+Candidate 10/10: complete; proposals=38, accepted=10/10, rejected=28; fitness=0.008154027043; best_so_far=-0.015655496767
+Best fitness: -0.015655496767 (candidate)
+Best chromosome replay verified: -0.015655496767
+Results saved to: C:\Users\Lenovo\Desktop\AlgoritmeProjekti\results\experiments_seed_52123\Experiment_A\random_search_ISS_seed_52123.json

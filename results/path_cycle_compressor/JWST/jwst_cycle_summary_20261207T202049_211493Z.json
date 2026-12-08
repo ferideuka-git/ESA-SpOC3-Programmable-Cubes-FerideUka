@@ -1,0 +1,15 @@
+{
+  "algorithm": "exact repeated-state cycle erasure",
+  "scenario": "JWST",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\JWST\\macro_search\\jwst_534_verified_direct_move_20261207T181943_909968Z.json",
+  "source_replay_accepted": 29928,
+  "source_commands": 29928,
+  "source_exact_typed_placements": 534,
+  "repeated_full_states_erased": 0,
+  "commands_removed": 0,
+  "candidate_commands": 29928,
+  "candidate_exact_typed_placements": 534,
+  "candidate_fitness": null,
+  "candidate_replay_status": "NOT_NEEDED",
+  "candidate_result": null
+}

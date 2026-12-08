@@ -1,0 +1,4 @@
+scenario,baseline_best,new_best,improvement,match_percent,incorrect,fitness,commands,proposals,legal_proposals,rejected_proposals,elapsed_seconds,best_seed,replay,full_target
+ISS,132,132,0,89.1891891891892,16,-0.853504409171076,897,2400,1705,695,3.03559139999561,12345,PASS,False
+JWST,385,385,0,59.8755832037325,258,-0.47547905925925926,1789,3000,1831,1169,8.110004400019534,12345,PASS,False
+Enterprise,782,782,0,53.125,690,-0.3896887010954617,2026,2500,907,1593,26.075362899922766,12345,PASS,False

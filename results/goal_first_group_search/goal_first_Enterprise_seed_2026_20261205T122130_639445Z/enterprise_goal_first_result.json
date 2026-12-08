@@ -1,0 +1,92 @@
+{
+  "algorithm": "Goal-first group arrangement with bidirectional ESA-validated search",
+  "scenario": "Enterprise",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\enterprise_global_best_start.json",
+  "dependency_group": [
+    77,
+    1341
+  ],
+  "group_initial_positions": {
+    "77": [
+      16,
+      28,
+      13
+    ],
+    "1341": [
+      16,
+      28,
+      9
+    ]
+  },
+  "group_assigned_target_positions": {
+    "77": [
+      16,
+      28,
+      9
+    ],
+    "1341": [
+      14,
+      21,
+      10
+    ]
+  },
+  "global_assignment_cost": 1732,
+  "baseline_exact_typed_placements": 1227,
+  "goal_variants_tried": [
+    {
+      "goal_positions": [
+        [
+          16,
+          28,
+          9
+        ],
+        [
+          14,
+          21,
+          10
+        ]
+      ],
+      "status": "goal_configuration_disconnected"
+    },
+    {
+      "goal_positions": [
+        [
+          15,
+          26,
+          10
+        ],
+        [
+          14,
+          21,
+          10
+        ]
+      ],
+      "status": "goal_configuration_disconnected"
+    },
+    {
+      "goal_positions": [
+        [
+          16,
+          30,
+          9
+        ],
+        [
+          14,
+          21,
+          10
+        ]
+      ],
+      "status": "goal_configuration_disconnected"
+    }
+  ],
+  "parameters": {
+    "proposals_per_goal": 900,
+    "states_per_goal": 1400,
+    "max_depth_per_side": 4,
+    "max_goal_variants": 3,
+    "fixed_outside_group": true
+  },
+  "elapsed_search_seconds": 0.5980661995708942,
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\goal_first_Enterprise_seed_2026_20261205T122130_639445Z\\enterprise_goal_first_result.json"
+}

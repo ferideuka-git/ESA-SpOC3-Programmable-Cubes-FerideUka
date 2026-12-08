@@ -1,0 +1,3 @@
+reverse JWST: resumed 100003 proposals, current suffix=11035, best overlap=530
+connector JWST anchor=0: resumed 74683 proposals, current overlap=523/643, best=530
+connector JWST anchor=1: resumed 74462 proposals, current overlap=526/643, best=531

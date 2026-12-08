@@ -1,0 +1,103 @@
+{
+  "algorithm": "two-scaffold coordinated target-route search",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "hypothesis": "A second legal scaffold relocation can resolve an interacting pivot/connectivity dependency that survives one scaffold move, after which a focus cube may route to any empty same-type Target.",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536,
+    "fitness": -0.7857228169014084,
+    "misplaced_cubes": 236,
+    "active_cube_count": 923
+  },
+  "parameters": {
+    "time_limit_seconds": 150.0,
+    "root_cube_offset": 360,
+    "root_proposal_limit": 720,
+    "first_scaffold_limit": 4,
+    "second_proposals_per_root": 300,
+    "pair_state_limit": 6,
+    "focus_cube_limit": 6,
+    "route_node_limit": 6000,
+    "route_depth_limit": 40,
+    "route_time_limit_seconds": 8.0,
+    "route_engine": "dfs"
+  },
+  "search": {
+    "counters": {
+      "root_action_proposals": 50,
+      "root_legal_actions": 9,
+      "second_action_proposals": 0,
+      "second_legal_actions": 0,
+      "second_rejected_connectivity": 0,
+      "second_rejected_pivot_geometry": 0,
+      "distinct_pair_states": 0,
+      "pairs_meeting_nonloss_filter": 0,
+      "focus_actions_tested": 0,
+      "focus_legal_moves": 0,
+      "focus_target_progress_moves": 0,
+      "routes_tested": 0,
+      "route_expanded": 0,
+      "route_legal_transitions": 0,
+      "route_rejected_transitions": 0,
+      "routes_found": 0,
+      "candidates_replay_verified": 0
+    },
+    "first_scaffold_states": [
+      {
+        "action": [
+          568,
+          2
+        ],
+        "placements": 1236,
+        "articulation_count": 198,
+        "articulation_delta": 0,
+        "cycle_rank": 1074,
+        "cycle_rank_delta": 0,
+        "components": 1
+      },
+      {
+        "action": [
+          570,
+          0
+        ],
+        "placements": 1236,
+        "articulation_count": 198,
+        "articulation_delta": 0,
+        "cycle_rank": 1074,
+        "cycle_rank_delta": 0,
+        "components": 1
+      },
+      {
+        "action": [
+          561,
+          1
+        ],
+        "placements": 1236,
+        "articulation_count": 199,
+        "articulation_delta": 1,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "components": 1
+      },
+      {
+        "action": [
+          560,
+          0
+        ],
+        "placements": 1236,
+        "articulation_count": 199,
+        "articulation_delta": 1,
+        "cycle_rank": 1074,
+        "cycle_rank_delta": 0,
+        "components": 1
+      }
+    ],
+    "second_action_tests": [],
+    "retained_pair_states": [],
+    "route_tests": [],
+    "elapsed_seconds": 20165.529561900068,
+    "stop_reason": "time_limit"
+  },
+  "best_verified_candidate": null
+}

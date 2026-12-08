@@ -1,0 +1,102 @@
+{
+  "algorithm": "goal_first_group_planner forward search performance pass",
+  "profile_method": "cProfile, same 600-proposal slices, same warm starts, same groups and focus goals before and after",
+  "official_simulator_modified": false,
+  "changes": [
+    "Merged focus precondition and progress evaluation into one exact pass per unique group state.",
+    "Used the simulator-maintained neighbor graph with ESA check_connectivity_of_cubes for the same articulation predicate.",
+    "Maintained an exact occupancy-coordinate set incrementally for every accepted official move and inverse/restore.",
+    "Avoided full ensemble state copies for each child and checked group keys instead.",
+    "Cached focus metrics by complete moving-group state; outside-group positions remain fixed.",
+    "Simplified target-distance and focus-hit calculations without changing their integer values."
+  ],
+  "before": {
+    "JWST": {
+      "wall_seconds": 8.103,
+      "proposals": 600,
+      "expanded_states": 20,
+      "unique_states": 187,
+      "legal_transitions": 284,
+      "rejected_transitions": 316,
+      "exact_typed_placements_seen": 508,
+      "hot_paths_seconds": {
+        "_connected_without_cube_cumulative": 5.429,
+        "_focus_precondition_cost_cumulative": 3.964,
+        "_focus_progress_move_count_cumulative": 3.494,
+        "official_apply_single_update_step_cumulative": 0.496
+      },
+      "custom_articulation_calls": 374
+    },
+    "Enterprise": {
+      "wall_seconds": 14.634,
+      "proposals": 600,
+      "expanded_states": 100,
+      "unique_states": 140,
+      "legal_transitions": 430,
+      "rejected_transitions": 170,
+      "exact_typed_placements_seen": 1229,
+      "hot_paths_seconds": {
+        "_connected_without_cube_cumulative": 10.968,
+        "_focus_precondition_cost_cumulative": 7.082,
+        "_focus_progress_move_count_cumulative": 6.709,
+        "official_apply_single_update_step_cumulative": 0.504
+      },
+      "custom_articulation_calls": 282
+    }
+  },
+  "after": {
+    "JWST": {
+      "wall_seconds": 1.608,
+      "proposals": 600,
+      "expanded_states": 20,
+      "unique_states": 187,
+      "legal_transitions": 284,
+      "rejected_transitions": 316,
+      "exact_typed_placements_seen": 508,
+      "simulator_evaluation_seconds": 0.56,
+      "heuristic_evaluation_seconds": 0.907,
+      "search_logic_seconds": 0.098,
+      "official_simulator_calls": 927,
+      "state_feature_evaluations": 187,
+      "occupancy_set_rebuilds": 1,
+      "occupancy_delta_updates": 611,
+      "full_state_reconstructions": 0
+    },
+    "Enterprise": {
+      "wall_seconds": 1.252,
+      "proposals": 600,
+      "expanded_states": 100,
+      "unique_states": 140,
+      "legal_transitions": 430,
+      "rejected_transitions": 170,
+      "exact_typed_placements_seen": 1229,
+      "simulator_evaluation_seconds": 0.429,
+      "heuristic_evaluation_seconds": 0.56,
+      "search_logic_seconds": 0.164,
+      "official_simulator_calls": 1616,
+      "state_feature_evaluations": 140,
+      "state_feature_cache_hits": 1,
+      "occupancy_set_rebuilds": 1,
+      "occupancy_delta_updates": 1446,
+      "full_state_reconstructions": 0
+    }
+  },
+  "speedup_x": {
+    "JWST": 5.04,
+    "Enterprise": 11.69
+  },
+  "time_reduction_fraction": {
+    "JWST": 0.8016,
+    "Enterprise": 0.9144
+  },
+  "behavior_comparison": "Proposal, expansion, unique-state, legal/rejected transition, and exact-placement counts were identical within each scenario before and after.",
+  "heuristic_equivalence_test": {
+    "JWST": "PASS; old and combined metrics equal on the start state and 6 legal child states.",
+    "Enterprise": "PASS; old and combined metrics equal on the start state and 5 legal child states."
+  },
+  "target_completion_gain_in_benchmark": {
+    "JWST": 0,
+    "Enterprise": 0
+  },
+  "timestamp_utc": "20261205T162743_508131Z"
+}

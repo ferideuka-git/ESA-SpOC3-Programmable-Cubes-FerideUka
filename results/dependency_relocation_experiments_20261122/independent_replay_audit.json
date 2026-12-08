@@ -1,0 +1,656 @@
+{
+  "audited_result_files": 9,
+  "replay_pass_count": 9,
+  "replay_fail_count": 0,
+  "fitness_calls_during_independent_audit": 9,
+  "results": [
+    {
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_replayed": -0.3896887010954617,
+      "accepted_commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 1231,
+      "rejected_proposals": 1269,
+      "internal_inverse_calls": 1231,
+      "search_move_api_calls": 3731,
+      "elapsed_seconds": 71.38475049997214,
+      "macros": 2,
+      "plans_attempted": 30,
+      "dependency_states_expanded": 11,
+      "dependency_edges": 5,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_Enterprise_seed_12345_20261122T223956_314654Z\\enterprise_seed_12345.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 32,
+        "blocker_restore_route_unavailable": 12,
+        "target_reached_but_no_net_match_gain_after_restoration": 3,
+        "dependency_plan_node_limit_reached": 1,
+        "no_net_improving_dependency_sequence": 2
+      }
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_replayed": -0.3896887010954617,
+      "accepted_commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 1105,
+      "rejected_proposals": 1395,
+      "internal_inverse_calls": 1105,
+      "search_move_api_calls": 3605,
+      "elapsed_seconds": 86.59030889999121,
+      "macros": 2,
+      "plans_attempted": 30,
+      "dependency_states_expanded": 13,
+      "dependency_edges": 0,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_Enterprise_seed_2026_20261122T224111_503421Z\\enterprise_seed_2026.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 59,
+        "dependency_plan_node_limit_reached": 1,
+        "no_net_improving_dependency_sequence": 2,
+        "proposal_or_time_budget_exhausted": 1
+      }
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "cube_count": 1472,
+      "correct": 782,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "fitness_saved": -0.3896887010954617,
+      "fitness_replayed": -0.3896887010954617,
+      "accepted_commands": 2026,
+      "proposals": 2500,
+      "legal_proposals": 1105,
+      "rejected_proposals": 1395,
+      "internal_inverse_calls": 1105,
+      "search_move_api_calls": 3605,
+      "elapsed_seconds": 48.671655699959956,
+      "macros": 2,
+      "plans_attempted": 30,
+      "dependency_states_expanded": 13,
+      "dependency_edges": 0,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_Enterprise_seed_52123_20261122T223903_725497Z\\enterprise_seed_52123.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 59,
+        "dependency_plan_node_limit_reached": 1,
+        "no_net_improving_dependency_sequence": 2,
+        "proposal_or_time_budget_exhausted": 1
+      }
+    },
+    {
+      "scenario": "ISS",
+      "seed": 12345,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "fitness_saved": -0.853504409171076,
+      "fitness_replayed": -0.853504409171076,
+      "accepted_commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1760,
+      "rejected_proposals": 640,
+      "internal_inverse_calls": 1760,
+      "search_move_api_calls": 4160,
+      "elapsed_seconds": 4.231423999997787,
+      "macros": 1,
+      "plans_attempted": 14,
+      "dependency_states_expanded": 2,
+      "dependency_edges": 6,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_ISS_seed_12345_20261122T223745_703851Z\\iss_seed_12345.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 5,
+        "no_net_improving_dependency_sequence": 1
+      }
+    },
+    {
+      "scenario": "ISS",
+      "seed": 2026,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "fitness_saved": -0.853504409171076,
+      "fitness_replayed": -0.853504409171076,
+      "accepted_commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1569,
+      "rejected_proposals": 831,
+      "internal_inverse_calls": 1569,
+      "search_move_api_calls": 3969,
+      "elapsed_seconds": 3.864511000108905,
+      "macros": 1,
+      "plans_attempted": 16,
+      "dependency_states_expanded": 5,
+      "dependency_edges": 8,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_ISS_seed_2026_20261122T223752_890958Z\\iss_seed_2026.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 18,
+        "no_net_improving_dependency_sequence": 1
+      }
+    },
+    {
+      "scenario": "ISS",
+      "seed": 52123,
+      "cube_count": 148,
+      "correct": 132,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "fitness_saved": -0.853504409171076,
+      "fitness_replayed": -0.853504409171076,
+      "accepted_commands": 897,
+      "proposals": 2400,
+      "legal_proposals": 1610,
+      "rejected_proposals": 790,
+      "internal_inverse_calls": 1610,
+      "search_move_api_calls": 4010,
+      "elapsed_seconds": 3.845765699981712,
+      "macros": 1,
+      "plans_attempted": 16,
+      "dependency_states_expanded": 3,
+      "dependency_edges": 6,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_ISS_seed_52123_20261122T223739_167296Z\\iss_seed_52123.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 7,
+        "no_net_improving_dependency_sequence": 1
+      }
+    },
+    {
+      "scenario": "JWST",
+      "seed": 12345,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "fitness_saved": -0.4754885851851852,
+      "fitness_replayed": -0.4754885851851852,
+      "accepted_commands": 1787,
+      "proposals": 3000,
+      "legal_proposals": 1268,
+      "rejected_proposals": 1732,
+      "internal_inverse_calls": 1268,
+      "search_move_api_calls": 4268,
+      "elapsed_seconds": 17.248616499942727,
+      "macros": 2,
+      "plans_attempted": 40,
+      "dependency_states_expanded": 9,
+      "dependency_edges": 0,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 9,
+          "total": 24,
+          "incorrect": 15,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_JWST_seed_12345_20261122T223814_015990Z\\jwst_seed_12345.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 31,
+        "dependency_plan_node_limit_reached": 1,
+        "no_net_improving_dependency_sequence": 2
+      }
+    },
+    {
+      "scenario": "JWST",
+      "seed": 2026,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "fitness_saved": -0.4754885851851852,
+      "fitness_replayed": -0.4754885851851852,
+      "accepted_commands": 1787,
+      "proposals": 3000,
+      "legal_proposals": 1225,
+      "rejected_proposals": 1775,
+      "internal_inverse_calls": 1225,
+      "search_move_api_calls": 4225,
+      "elapsed_seconds": 24.169182399986312,
+      "macros": 3,
+      "plans_attempted": 38,
+      "dependency_states_expanded": 10,
+      "dependency_edges": 0,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 9,
+          "total": 24,
+          "incorrect": 15,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_JWST_seed_2026_20261122T223835_706300Z\\jwst_seed_2026.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 37,
+        "dependency_plan_node_limit_reached": 1,
+        "no_net_improving_dependency_sequence": 3
+      }
+    },
+    {
+      "scenario": "JWST",
+      "seed": 52123,
+      "cube_count": 643,
+      "correct": 385,
+      "incorrect": 258,
+      "match_percent": 59.8755832037325,
+      "fitness_saved": -0.4754885851851852,
+      "fitness_replayed": -0.4754885851851852,
+      "accepted_commands": 1787,
+      "proposals": 3000,
+      "legal_proposals": 1579,
+      "rejected_proposals": 1421,
+      "internal_inverse_calls": 1579,
+      "search_move_api_calls": 4579,
+      "elapsed_seconds": 11.755773000069894,
+      "macros": 1,
+      "plans_attempted": 22,
+      "dependency_states_expanded": 5,
+      "dependency_edges": 5,
+      "dependency_cycles": 0,
+      "accepted_plans": 0,
+      "full_target": false,
+      "replay_status": "PASS",
+      "matches_by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 9,
+          "total": 24,
+          "incorrect": 15,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "stop_reason": "proposal_limit",
+      "result_json": "results\\dependency_relocation_experiments_20261122\\dependency_relocation_JWST_seed_52123_20261122T223759_683715Z\\jwst_seed_52123.json",
+      "failure_reasons": {
+        "no_safe_legal_parking_position": 18,
+        "no_net_improving_dependency_sequence": 1
+      }
+    }
+  ]
+}

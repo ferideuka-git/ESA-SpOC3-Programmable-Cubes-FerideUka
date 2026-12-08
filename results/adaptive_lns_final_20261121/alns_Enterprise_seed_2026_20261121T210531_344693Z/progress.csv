@@ -1,0 +1,2 @@
+iteration,proposals,legal,rejected,destroy_operator,repair_operator,group_size,macro_accepted_moves,current_matches,best_matches,current_blockers,best_blockers,assignment_cost,temperature,annealing_accepted,new_global_best,destroy_weight,repair_weight,archive_size
+1,600,122,478,regional_cluster,target_frontier,58,38,338,781,87,48,4507,2.0,1,0,1.88,1.88,3

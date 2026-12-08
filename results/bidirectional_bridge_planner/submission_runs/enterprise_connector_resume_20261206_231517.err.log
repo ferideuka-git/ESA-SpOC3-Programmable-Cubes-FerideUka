@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\AlgoritmeProjekti\bidirectional_bridge_planner.py", line 1075, in <module>
+    replay_status = "PASS"
+                 ^^^^^^
+  File "C:\Users\Lenovo\Desktop\AlgoritmeProjekti\bidirectional_bridge_planner.py", line 1070, in main
+    "commands": full_solution["commands"],
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\Desktop\AlgoritmeProjekti\bidirectional_bridge_planner.py", line 946, in run
+    data = Path(udp.setup["path"])
+                              ^^^^
+  File "C:\Users\Lenovo\Desktop\AlgoritmeProjekti\bidirectional_bridge_planner.py", line 811, in _connect_forward
+    root = BeamNode(
+                    
+  File "C:\Users\Lenovo\Desktop\AlgoritmeProjekti\bidirectional_bridge_planner.py", line 695, in _annealed_anchor_connect
+    checkpoint = {
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\Desktop\AlgoritmeProjekti\bidirectional_bridge_planner.py", line 599, in save_checkpoint
+    "best_positions": best_positions.tolist(),
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python311\Lib\pathlib.py", line 1188, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\bidirectional_bridge_planner\\bidirectional_bridge_Enterprise_seed_52123_20261206T215915_397138Z\\anchor_connector_3_checkpoint.json.tmp' -> 'C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\bidirectional_bridge_planner\\bidirectional_bridge_Enterprise_seed_52123_20261206T215915_397138Z\\anchor_connector_3_checkpoint.json'

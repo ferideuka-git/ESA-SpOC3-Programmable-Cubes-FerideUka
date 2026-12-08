@@ -1,0 +1,157 @@
+{
+  "algorithm": "Goal-first forward A* with unconstrained helper endpoints",
+  "scenario": "JWST",
+  "warm_start": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\region_rearrangement_experiments\\inputs\\jwst_global_best_start.json",
+  "group": [
+    616,
+    502,
+    433
+  ],
+  "focus_cubes": [
+    616
+  ],
+  "baseline_exact_typed_placements": 508,
+  "assignment_cost": 754,
+  "group_assignment_variants": 6,
+  "distinct_focus_goal_variants": 5,
+  "parameters": {
+    "proposal_limit": 2500,
+    "state_limit": 320,
+    "max_depth": 18,
+    "helper_endpoints_unconstrained": true
+  },
+  "goal_attempts": [
+    {
+      "focus_goal_positions": [
+        [
+          12,
+          9,
+          3
+        ]
+      ],
+      "proposals": 18,
+      "legal_transitions": 0,
+      "rejected_transitions": 18,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "focus_goal_reached": false
+    },
+    {
+      "focus_goal_positions": [
+        [
+          15,
+          10,
+          3
+        ]
+      ],
+      "proposals": 18,
+      "legal_transitions": 0,
+      "rejected_transitions": 18,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "focus_goal_reached": false
+    },
+    {
+      "focus_goal_positions": [
+        [
+          16,
+          10,
+          3
+        ]
+      ],
+      "proposals": 18,
+      "legal_transitions": 0,
+      "rejected_transitions": 18,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "focus_goal_reached": false
+    },
+    {
+      "focus_goal_positions": [
+        [
+          12,
+          10,
+          4
+        ]
+      ],
+      "proposals": 18,
+      "legal_transitions": 0,
+      "rejected_transitions": 18,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "focus_goal_reached": false
+    },
+    {
+      "focus_goal_positions": [
+        [
+          13,
+          10,
+          3
+        ]
+      ],
+      "proposals": 18,
+      "legal_transitions": 0,
+      "rejected_transitions": 18,
+      "expanded_states": 1,
+      "unique_states": 1,
+      "max_depth": 0,
+      "goal_tests": 1,
+      "best_focus_cubes_on_assigned_targets": 0,
+      "best_exact_placements_seen": 508,
+      "best_exact_gain_path_found": false,
+      "inverse_restores": 0,
+      "reset_restores": 0,
+      "initial_focus_precondition_cost": 12,
+      "best_focus_precondition_cost": 12,
+      "initial_legal_target_progress_moves": 0,
+      "best_legal_target_progress_moves": 0,
+      "focus_goal_reached": false
+    }
+  ],
+  "improvement_found": false,
+  "result_path": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\goal_first_group_search\\fresh_occupancy_conflicts\\goal_first_forward_JWST_20261205T145526_259697Z\\jwst_goal_first_forward.json"
+}

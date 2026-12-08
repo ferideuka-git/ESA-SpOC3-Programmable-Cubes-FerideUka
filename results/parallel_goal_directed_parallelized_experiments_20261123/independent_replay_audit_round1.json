@@ -1,0 +1,773 @@
+{
+  "audited_files": 9,
+  "replay_pass": 9,
+  "replay_fail": 0,
+  "fitness_replay_calls": 9,
+  "results": [
+    {
+      "scenario": "Enterprise",
+      "seed": 12345,
+      "correct": 782,
+      "cube_count": 1472,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "fitness": -0.3896887010954617,
+      "commands": 2026,
+      "proposals": 2500,
+      "legal": 925,
+      "rejected": 1575,
+      "elapsed_seconds": 75.96149090002291,
+      "generations": 2,
+      "beam_expansions": 5,
+      "macro_actions": 21,
+      "unique_states": 19,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "f760b9605ecbd17a82e231869944b01d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "3b4efb268d988bd3d6d1d7a24a484109",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "033687020945e36748b90f849fd4f846",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "bf6fed29842a7048ee5e26cd792a77b1",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "03bee36ee181c13106504162a80d0194",
+          "cap": 375,
+          "used": 375
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_Enterprise_seed_12345_20261122T233919_588292Z\\enterprise_seed_12345.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 2026,
+      "correct": 782,
+      "cube_count": 1472,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "fitness": -0.3896887010954617,
+      "commands": 2026,
+      "proposals": 2500,
+      "legal": 924,
+      "rejected": 1576,
+      "elapsed_seconds": 49.08802980009932,
+      "generations": 2,
+      "beam_expansions": 5,
+      "macro_actions": 21,
+      "unique_states": 19,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "f760b9605ecbd17a82e231869944b01d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "3b4efb268d988bd3d6d1d7a24a484109",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "033687020945e36748b90f849fd4f846",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "bf6fed29842a7048ee5e26cd792a77b1",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "03bee36ee181c13106504162a80d0194",
+          "cap": 375,
+          "used": 375
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_Enterprise_seed_2026_20261122T234036_268233Z\\enterprise_seed_2026.json"
+    },
+    {
+      "scenario": "Enterprise",
+      "seed": 52123,
+      "correct": 782,
+      "cube_count": 1472,
+      "incorrect": 690,
+      "match_percent": 53.125,
+      "fitness": -0.3896887010954617,
+      "commands": 2026,
+      "proposals": 2500,
+      "legal": 924,
+      "rejected": 1576,
+      "elapsed_seconds": 90.02322209998965,
+      "generations": 2,
+      "beam_expansions": 5,
+      "macro_actions": 21,
+      "unique_states": 19,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "f760b9605ecbd17a82e231869944b01d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "3b4efb268d988bd3d6d1d7a24a484109",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "033687020945e36748b90f849fd4f846",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "bf6fed29842a7048ee5e26cd792a77b1",
+          "cap": 375,
+          "used": 375
+        },
+        {
+          "generation": 2,
+          "parent_digest": "03bee36ee181c13106504162a80d0194",
+          "cap": 375,
+          "used": 375
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 737,
+          "total": 1269,
+          "incorrect": 532,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        },
+        "2": {
+          "correct": 1,
+          "total": 10,
+          "incorrect": 9,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 11,
+          "total": 60,
+          "incorrect": 49,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 4,
+          "total": 24,
+          "incorrect": 20,
+          "all_positions_match": false
+        },
+        "6": {
+          "correct": 20,
+          "total": 60,
+          "incorrect": 40,
+          "all_positions_match": false
+        },
+        "7": {
+          "correct": 1,
+          "total": 12,
+          "incorrect": 11,
+          "all_positions_match": false
+        },
+        "8": {
+          "correct": 3,
+          "total": 25,
+          "incorrect": 22,
+          "all_positions_match": false
+        },
+        "9": {
+          "correct": 1,
+          "total": 6,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_Enterprise_seed_52123_20261122T233744_457139Z\\enterprise_seed_52123.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 12345,
+      "correct": 132,
+      "cube_count": 148,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "fitness": -0.853504409171076,
+      "commands": 897,
+      "proposals": 2400,
+      "legal": 1698,
+      "rejected": 702,
+      "elapsed_seconds": 5.769252200028859,
+      "generations": 2,
+      "beam_expansions": 3,
+      "macro_actions": 9,
+      "unique_states": 10,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "80adc40d7768074a0b5b82ef7cccd234",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "c42632177dfb278a70287dc6d6522612",
+          "cap": 700,
+          "used": 700
+        },
+        {
+          "generation": 2,
+          "parent_digest": "0f79cd24b207f90476bacd99013affd9",
+          "cap": 700,
+          "used": 700
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_ISS_seed_12345_20261122T233616_326198Z\\iss_seed_12345.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 2026,
+      "correct": 132,
+      "cube_count": 148,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "fitness": -0.853504409171076,
+      "commands": 897,
+      "proposals": 2400,
+      "legal": 1698,
+      "rejected": 702,
+      "elapsed_seconds": 4.401274999952875,
+      "generations": 2,
+      "beam_expansions": 3,
+      "macro_actions": 9,
+      "unique_states": 10,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "80adc40d7768074a0b5b82ef7cccd234",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "c42632177dfb278a70287dc6d6522612",
+          "cap": 700,
+          "used": 700
+        },
+        {
+          "generation": 2,
+          "parent_digest": "0f79cd24b207f90476bacd99013affd9",
+          "cap": 700,
+          "used": 700
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_ISS_seed_2026_20261122T233625_132266Z\\iss_seed_2026.json"
+    },
+    {
+      "scenario": "ISS",
+      "seed": 52123,
+      "correct": 132,
+      "cube_count": 148,
+      "incorrect": 16,
+      "match_percent": 89.1891891891892,
+      "fitness": -0.853504409171076,
+      "commands": 897,
+      "proposals": 2400,
+      "legal": 1698,
+      "rejected": 702,
+      "elapsed_seconds": 4.360688499989919,
+      "generations": 2,
+      "beam_expansions": 3,
+      "macro_actions": 9,
+      "unique_states": 10,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "80adc40d7768074a0b5b82ef7cccd234",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "c42632177dfb278a70287dc6d6522612",
+          "cap": 700,
+          "used": 700
+        },
+        {
+          "generation": 2,
+          "parent_digest": "0f79cd24b207f90476bacd99013affd9",
+          "cap": 700,
+          "used": 700
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 58,
+          "total": 66,
+          "incorrect": 8,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 19,
+          "total": 22,
+          "incorrect": 3,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 55,
+          "total": 60,
+          "incorrect": 5,
+          "all_positions_match": false
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_ISS_seed_52123_20261122T233606_773581Z\\iss_seed_52123.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 12345,
+      "correct": 386,
+      "cube_count": 643,
+      "incorrect": 257,
+      "match_percent": 60.031104199066874,
+      "fitness": -0.4774742962962963,
+      "commands": 1790,
+      "proposals": 3000,
+      "legal": 1807,
+      "rejected": 1193,
+      "elapsed_seconds": 18.81548180000391,
+      "generations": 2,
+      "beam_expansions": 3,
+      "macro_actions": 13,
+      "unique_states": 14,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "3b13f57ccbc5705647589a295a2b747d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "3999a082792fcd587f5117089f53a18d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "4a47e35fbcfb22b309f1d624abddd26f",
+          "cap": 1000,
+          "used": 1000
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_JWST_seed_12345_20261122T233658_013778Z\\jwst_seed_12345.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 2026,
+      "correct": 386,
+      "cube_count": 643,
+      "incorrect": 257,
+      "match_percent": 60.031104199066874,
+      "fitness": -0.4774742962962963,
+      "commands": 1790,
+      "proposals": 3000,
+      "legal": 1807,
+      "rejected": 1193,
+      "elapsed_seconds": 19.073136100079864,
+      "generations": 2,
+      "beam_expansions": 3,
+      "macro_actions": 13,
+      "unique_states": 14,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "3b13f57ccbc5705647589a295a2b747d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "3999a082792fcd587f5117089f53a18d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "4a47e35fbcfb22b309f1d624abddd26f",
+          "cap": 1000,
+          "used": 1000
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_JWST_seed_2026_20261122T233720_050290Z\\jwst_seed_2026.json"
+    },
+    {
+      "scenario": "JWST",
+      "seed": 52123,
+      "correct": 386,
+      "cube_count": 643,
+      "incorrect": 257,
+      "match_percent": 60.031104199066874,
+      "fitness": -0.4774742962962963,
+      "commands": 1790,
+      "proposals": 3000,
+      "legal": 1807,
+      "rejected": 1193,
+      "elapsed_seconds": 18.655511499964632,
+      "generations": 2,
+      "beam_expansions": 3,
+      "macro_actions": 13,
+      "unique_states": 14,
+      "slices": [
+        {
+          "generation": 1,
+          "parent_digest": "3b13f57ccbc5705647589a295a2b747d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "3999a082792fcd587f5117089f53a18d",
+          "cap": 1000,
+          "used": 1000
+        },
+        {
+          "generation": 2,
+          "parent_digest": "4a47e35fbcfb22b309f1d624abddd26f",
+          "cap": 1000,
+          "used": 1000
+        }
+      ],
+      "full_target": false,
+      "replay": "PASS",
+      "by_type": {
+        "0": {
+          "correct": 2,
+          "total": 4,
+          "incorrect": 2,
+          "all_positions_match": false
+        },
+        "1": {
+          "correct": 301,
+          "total": 473,
+          "incorrect": 172,
+          "all_positions_match": false
+        },
+        "2": {
+          "correct": 10,
+          "total": 24,
+          "incorrect": 14,
+          "all_positions_match": false
+        },
+        "3": {
+          "correct": 50,
+          "total": 93,
+          "incorrect": 43,
+          "all_positions_match": false
+        },
+        "4": {
+          "correct": 21,
+          "total": 47,
+          "incorrect": 26,
+          "all_positions_match": false
+        },
+        "5": {
+          "correct": 2,
+          "total": 2,
+          "incorrect": 0,
+          "all_positions_match": true
+        }
+      },
+      "result_json": "results\\parallel_goal_directed_parallelized_experiments_20261123\\parallel_goal_directed_JWST_seed_52123_20261122T233635_366876Z\\jwst_seed_52123.json"
+    }
+  ]
+}

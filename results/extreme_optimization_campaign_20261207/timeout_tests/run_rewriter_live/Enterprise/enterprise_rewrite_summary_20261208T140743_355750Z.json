@@ -1,0 +1,32 @@
+{
+  "algorithm": "exact one-cube-run path rewriting",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "starting_exact_typed_placements": 1236,
+  "final_exact_typed_placements": 1236,
+  "exact_placement_gain": 0,
+  "source_commands": 4536,
+  "candidate_commands": 4536,
+  "commands_saved": 0,
+  "runs_eligible": 251,
+  "runs_with_shortening_lower_bound": 250,
+  "runs_searched": 1,
+  "ranked_runs_skipped": 0,
+  "successful_segment_replacements": 0,
+  "expanded_states": 44,
+  "legal_transitions": 182,
+  "rejected_transitions": 77,
+  "budget_exhausted": true,
+  "elapsed_seconds": 12.01589846611023,
+  "monotonic_elapsed_seconds": 12.015999999828637,
+  "official_command_limit": 100000,
+  "verification_status": "TIME_LIMIT",
+  "candidate_result": null,
+  "limits": {
+    "min_run_length": 4,
+    "max_runs": 10,
+    "nodes_per_run": 100,
+    "total_nodes": 1000,
+    "time_limit_seconds": 12.0
+  }
+}

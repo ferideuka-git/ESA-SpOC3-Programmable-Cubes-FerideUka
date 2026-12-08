@@ -1,0 +1,1698 @@
+{
+  "algorithm": "articulation-aware scaffold mobility search",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "hypothesis": "Connectivity dominates rejected actions; legal moves that add face-contact cycles or reduce articulation points may unlock target-directed moves on the next step.",
+  "baseline": {
+    "correct_cubes": 1236,
+    "commands": 4536,
+    "fitness": -0.7857228169014084,
+    "face_graph_components": 1,
+    "articulation_count": 198,
+    "cycle_rank": 1074,
+    "misplaced_cubes": 236,
+    "active_cubes": 923,
+    "active_cubes_definition": "all misplaced cubes, current articulation cubes, and cubes face-adjacent to empty Target cells"
+  },
+  "parameters": {
+    "time_limit_seconds": 8.0,
+    "max_root_proposals": 120,
+    "root_cube_offset": 0,
+    "active_cube_count": 923,
+    "root_cube_ids_tested": [
+      0,
+      3,
+      4,
+      6,
+      10,
+      11,
+      13,
+      14,
+      17,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      30,
+      31,
+      33,
+      35,
+      36
+    ],
+    "top_scaffold_states": 2,
+    "focus_proposals_per_state": 300,
+    "route_focus_limit": 1,
+    "route_node_limit": 20,
+    "route_depth_limit": 8,
+    "route_time_limit_seconds": 2.0
+  },
+  "search": {
+    "counters": {
+      "root_proposals": 120,
+      "root_legal": 33,
+      "root_rejected_connectivity": 18,
+      "root_rejected_pivot_geometry": 69,
+      "root_inverse_checks": 33,
+      "root_inverse_failures": 0,
+      "distinct_scaffold_states": 31,
+      "focused_second_step_proposals": 600,
+      "newly_legal_focus_actions": 104,
+      "target_progressing_second_moves": 23,
+      "strict_two_move_gains": 0,
+      "route_seeds_tested": 1,
+      "route_search_expanded": 16,
+      "route_search_legal_transitions": 62,
+      "route_search_rejected_transitions": 31,
+      "route_candidates_found": 0,
+      "route_candidates_command_budget_rejected": 0,
+      "route_candidates_replay_verified": 0
+    },
+    "best_scaffold_states": [
+      {
+        "action": [
+          3,
+          4
+        ],
+        "cube_was_initially_correct": true,
+        "cube_was_articulation": false,
+        "face_graph_components": 1,
+        "articulation_count": 198,
+        "articulation_delta": 0,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "placements_after_first_move": 1236,
+        "placement_delta_after_first_move": 0,
+        "exact_inverse_restored": true,
+        "destination": [
+          13,
+          9,
+          7
+        ],
+        "pattern_id": 0
+      },
+      {
+        "action": [
+          17,
+          3
+        ],
+        "cube_was_initially_correct": true,
+        "cube_was_articulation": false,
+        "face_graph_components": 1,
+        "articulation_count": 198,
+        "articulation_delta": 0,
+        "cycle_rank": 1075,
+        "cycle_rank_delta": 1,
+        "placements_after_first_move": 1236,
+        "placement_delta_after_first_move": 0,
+        "exact_inverse_restored": true,
+        "destination": [
+          28,
+          13,
+          7
+        ],
+        "pattern_id": 4
+      }
+    ],
+    "focused_second_step_tests": [
+      {
+        "scaffold_action": {
+          "action": [
+            3,
+            4
+          ],
+          "cube_was_initially_correct": true,
+          "cube_was_articulation": false,
+          "face_graph_components": 1,
+          "articulation_count": 198,
+          "articulation_delta": 0,
+          "cycle_rank": 1075,
+          "cycle_rank_delta": 1,
+          "placements_after_first_move": 1236,
+          "placement_delta_after_first_move": 0,
+          "exact_inverse_restored": true,
+          "destination": [
+            13,
+            9,
+            7
+          ],
+          "pattern_id": 0
+        },
+        "newly_legal_actions": [
+          {
+            "cube_id": 43,
+            "move": 0,
+            "destination": [
+              20,
+              18,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 43,
+            "move": 1,
+            "destination": [
+              20,
+              20,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 45,
+            "move": 2,
+            "destination": [
+              18,
+              38,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 45,
+            "move": 3,
+            "destination": [
+              18,
+              36,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 45,
+            "move": 4,
+            "destination": [
+              19,
+              37,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 59,
+            "move": 0,
+            "destination": [
+              17,
+              10,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 59,
+            "move": 1,
+            "destination": [
+              17,
+              12,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 59,
+            "move": 4,
+            "destination": [
+              17,
+              11,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 59,
+            "move": 5,
+            "destination": [
+              16,
+              11,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 62,
+            "move": 0,
+            "destination": [
+              28,
+              10,
+              12
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 62,
+            "move": 1,
+            "destination": [
+              28,
+              12,
+              12
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 62,
+            "move": 4,
+            "destination": [
+              27,
+              11,
+              11
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 62,
+            "move": 5,
+            "destination": [
+              28,
+              11,
+              13
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 79,
+            "move": 1,
+            "destination": [
+              23,
+              17,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 79,
+            "move": 2,
+            "destination": [
+              22,
+              18,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 79,
+            "move": 3,
+            "destination": [
+              22,
+              17,
+              1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 79,
+            "move": 4,
+            "destination": [
+              23,
+              17,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 83,
+            "move": 2,
+            "destination": [
+              21,
+              22,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 83,
+            "move": 3,
+            "destination": [
+              21,
+              20,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 93,
+            "move": 0,
+            "destination": [
+              13,
+              12,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 93,
+            "move": 1,
+            "destination": [
+              12,
+              14,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 93,
+            "move": 5,
+            "destination": [
+              13,
+              13,
+              11
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 165,
+            "move": 4,
+            "destination": [
+              17,
+              29,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 165,
+            "move": 5,
+            "destination": [
+              17,
+              29,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 177,
+            "move": 0,
+            "destination": [
+              23,
+              18,
+              12
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 177,
+            "move": 1,
+            "destination": [
+              23,
+              16,
+              12
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 177,
+            "move": 4,
+            "destination": [
+              23,
+              17,
+              13
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 177,
+            "move": 5,
+            "destination": [
+              23,
+              17,
+              11
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 252,
+            "move": 0,
+            "destination": [
+              24,
+              14,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 252,
+            "move": 1,
+            "destination": [
+              22,
+              13,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 252,
+            "move": 2,
+            "destination": [
+              23,
+              13,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 252,
+            "move": 3,
+            "destination": [
+              23,
+              14,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 274,
+            "move": 1,
+            "destination": [
+              20,
+              20,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 298,
+            "move": 1,
+            "destination": [
+              24,
+              26,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 298,
+            "move": 2,
+            "destination": [
+              25,
+              25,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 298,
+            "move": 3,
+            "destination": [
+              25,
+              26,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 330,
+            "move": 2,
+            "destination": [
+              17,
+              19,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -2
+          },
+          {
+            "cube_id": 330,
+            "move": 3,
+            "destination": [
+              17,
+              17,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 330,
+            "move": 4,
+            "destination": [
+              18,
+              18,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 330,
+            "move": 5,
+            "destination": [
+              16,
+              18,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -2
+          },
+          {
+            "cube_id": 332,
+            "move": 0,
+            "destination": [
+              26,
+              37,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 332,
+            "move": 1,
+            "destination": [
+              26,
+              39,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 332,
+            "move": 4,
+            "destination": [
+              27,
+              38,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 332,
+            "move": 5,
+            "destination": [
+              26,
+              38,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 386,
+            "move": 2,
+            "destination": [
+              22,
+              11,
+              12
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 386,
+            "move": 3,
+            "destination": [
+              22,
+              9,
+              13
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 386,
+            "move": 4,
+            "destination": [
+              23,
+              10,
+              13
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 386,
+            "move": 5,
+            "destination": [
+              21,
+              10,
+              13
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 422,
+            "move": 2,
+            "destination": [
+              22,
+              21,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 422,
+            "move": 3,
+            "destination": [
+              22,
+              19,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -2
+          },
+          {
+            "cube_id": 422,
+            "move": 4,
+            "destination": [
+              23,
+              20,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 465,
+            "move": 2,
+            "destination": [
+              23,
+              18,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 465,
+            "move": 3,
+            "destination": [
+              23,
+              20,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 473,
+            "move": 0,
+            "destination": [
+              23,
+              15,
+              0
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 473,
+            "move": 2,
+            "destination": [
+              22,
+              16,
+              -1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 473,
+            "move": 3,
+            "destination": [
+              22,
+              14,
+              0
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 473,
+            "move": 4,
+            "destination": [
+              23,
+              15,
+              0
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 473,
+            "move": 5,
+            "destination": [
+              21,
+              15,
+              0
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 494,
+            "move": 2,
+            "destination": [
+              19,
+              16,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 494,
+            "move": 3,
+            "destination": [
+              19,
+              18,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 494,
+            "move": 4,
+            "destination": [
+              18,
+              17,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 494,
+            "move": 5,
+            "destination": [
+              20,
+              17,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 503,
+            "move": 0,
+            "destination": [
+              22,
+              15,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 503,
+            "move": 1,
+            "destination": [
+              20,
+              16,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 541,
+            "move": 3,
+            "destination": [
+              22,
+              8,
+              1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 541,
+            "move": 4,
+            "destination": [
+              21,
+              7,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 541,
+            "move": 5,
+            "destination": [
+              23,
+              7,
+              1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 547,
+            "move": 0,
+            "destination": [
+              8,
+              12,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 547,
+            "move": 1,
+            "destination": [
+              8,
+              14,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 547,
+            "move": 4,
+            "destination": [
+              8,
+              13,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 547,
+            "move": 5,
+            "destination": [
+              8,
+              13,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 552,
+            "move": 0,
+            "destination": [
+              25,
+              31,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 552,
+            "move": 1,
+            "destination": [
+              25,
+              29,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 552,
+            "move": 4,
+            "destination": [
+              25,
+              30,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 552,
+            "move": 5,
+            "destination": [
+              25,
+              30,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 572,
+            "move": 0,
+            "destination": [
+              19,
+              29,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 572,
+            "move": 1,
+            "destination": [
+              19,
+              31,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 572,
+            "move": 4,
+            "destination": [
+              20,
+              30,
+              5
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -2
+          },
+          {
+            "cube_id": 572,
+            "move": 5,
+            "destination": [
+              20,
+              30,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 574,
+            "move": 0,
+            "destination": [
+              24,
+              15,
+              1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 574,
+            "move": 1,
+            "destination": [
+              22,
+              13,
+              1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 574,
+            "move": 2,
+            "destination": [
+              23,
+              15,
+              0
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 574,
+            "move": 3,
+            "destination": [
+              23,
+              13,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 574,
+            "move": 4,
+            "destination": [
+              24,
+              14,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 574,
+            "move": 5,
+            "destination": [
+              22,
+              14,
+              0
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 587,
+            "move": 0,
+            "destination": [
+              30,
+              31,
+              14
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 587,
+            "move": 1,
+            "destination": [
+              29,
+              29,
+              14
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 587,
+            "move": 4,
+            "destination": [
+              29,
+              30,
+              15
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 587,
+            "move": 5,
+            "destination": [
+              29,
+              30,
+              13
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -2
+          },
+          {
+            "cube_id": 611,
+            "move": 0,
+            "destination": [
+              14,
+              21,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 611,
+            "move": 1,
+            "destination": [
+              12,
+              22,
+              7
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 611,
+            "move": 2,
+            "destination": [
+              13,
+              22,
+              6
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 611,
+            "move": 3,
+            "destination": [
+              13,
+              22,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -2
+          },
+          {
+            "cube_id": 612,
+            "move": 1,
+            "destination": [
+              21,
+              8,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 612,
+            "move": 4,
+            "destination": [
+              20,
+              9,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 612,
+            "move": 5,
+            "destination": [
+              20,
+              9,
+              1
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 613,
+            "move": 0,
+            "destination": [
+              21,
+              7,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 613,
+            "move": 1,
+            "destination": [
+              21,
+              5,
+              3
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          },
+          {
+            "cube_id": 613,
+            "move": 4,
+            "destination": [
+              21,
+              6,
+              4
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 613,
+            "move": 5,
+            "destination": [
+              21,
+              6,
+              2
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 619,
+            "move": 0,
+            "destination": [
+              18,
+              25,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 1
+          },
+          {
+            "cube_id": 619,
+            "move": 1,
+            "destination": [
+              18,
+              23,
+              9
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": -1
+          },
+          {
+            "cube_id": 619,
+            "move": 4,
+            "destination": [
+              17,
+              24,
+              10
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 2
+          },
+          {
+            "cube_id": 619,
+            "move": 5,
+            "destination": [
+              17,
+              24,
+              8
+            ],
+            "placements_after_two_moves": 1236,
+            "distance_delta": 0
+          }
+        ],
+        "target_progress_actions": [
+          {
+            "cube_id": 43,
+            "move": 1,
+            "destination": [
+              20,
+              20,
+              6
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 59,
+            "move": 5,
+            "destination": [
+              16,
+              11,
+              5
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 62,
+            "move": 4,
+            "destination": [
+              27,
+              11,
+              11
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 83,
+            "move": 3,
+            "destination": [
+              21,
+              20,
+              4
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 330,
+            "move": 2,
+            "destination": [
+              17,
+              19,
+              7
+            ],
+            "distance_delta": -2,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 330,
+            "move": 5,
+            "destination": [
+              16,
+              18,
+              7
+            ],
+            "distance_delta": -2,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 332,
+            "move": 0,
+            "destination": [
+              26,
+              37,
+              8
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 332,
+            "move": 5,
+            "destination": [
+              26,
+              38,
+              9
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 422,
+            "move": 3,
+            "destination": [
+              22,
+              19,
+              4
+            ],
+            "distance_delta": -2,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 473,
+            "move": 0,
+            "destination": [
+              23,
+              15,
+              0
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 473,
+            "move": 4,
+            "destination": [
+              23,
+              15,
+              0
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 494,
+            "move": 3,
+            "destination": [
+              19,
+              18,
+              9
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 494,
+            "move": 4,
+            "destination": [
+              18,
+              17,
+              9
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 572,
+            "move": 0,
+            "destination": [
+              19,
+              29,
+              6
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 572,
+            "move": 4,
+            "destination": [
+              20,
+              30,
+              5
+            ],
+            "distance_delta": -2,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 574,
+            "move": 0,
+            "destination": [
+              24,
+              15,
+              1
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 574,
+            "move": 4,
+            "destination": [
+              24,
+              14,
+              2
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 587,
+            "move": 1,
+            "destination": [
+              29,
+              29,
+              14
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 587,
+            "move": 5,
+            "destination": [
+              29,
+              30,
+              13
+            ],
+            "distance_delta": -2,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 611,
+            "move": 0,
+            "destination": [
+              14,
+              21,
+              7
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 611,
+            "move": 3,
+            "destination": [
+              13,
+              22,
+              8
+            ],
+            "distance_delta": -2,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 613,
+            "move": 4,
+            "destination": [
+              21,
+              6,
+              4
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          },
+          {
+            "cube_id": 619,
+            "move": 1,
+            "destination": [
+              18,
+              23,
+              9
+            ],
+            "distance_delta": -1,
+            "placements_after_two_moves": 1236,
+            "scaffold_action": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "scaffold_action": {
+          "action": [
+            17,
+            3
+          ],
+          "cube_was_initially_correct": true,
+          "cube_was_articulation": false,
+          "face_graph_components": 1,
+          "articulation_count": 198,
+          "articulation_delta": 0,
+          "cycle_rank": 1075,
+          "cycle_rank_delta": 1,
+          "placements_after_first_move": 1236,
+          "placement_delta_after_first_move": 0,
+          "exact_inverse_restored": true,
+          "destination": [
+            28,
+            13,
+            7
+          ],
+          "pattern_id": 4
+        },
+        "newly_legal_actions": [],
+        "target_progress_actions": []
+      }
+    ],
+    "route_followups": [
+      {
+        "prefix": [
+          [
+            3,
+            4
+          ]
+        ],
+        "focus_cube": 330,
+        "promising_move_hint": [
+          330,
+          2
+        ],
+        "placements_after_prefix": 1236,
+        "distance_delta": -2,
+        "empty_compatible_targets": 17,
+        "effective_route_depth_limit": 8,
+        "route_elapsed_seconds": 1.797479699831456,
+        "route_stats": {
+          "expanded": 16,
+          "legal_transitions": 62,
+          "rejected_transitions": 31,
+          "unique_positions": 28,
+          "stop_reason": "time_limit"
+        },
+        "stop_reason": "time_limit"
+      }
+    ],
+    "elapsed_seconds": 8.009478330612183,
+    "hard_wall_elapsed_seconds": 8.009478330612183,
+    "monotonic_elapsed_seconds": 8.0,
+    "search_elapsed_seconds": 6.945480599999428,
+    "stop_reason": "time_limit"
+  },
+  "best_verified_candidate": null
+}

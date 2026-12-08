@@ -1,0 +1,9 @@
+iteration,proposals,legal,rejected,destroy_operator,repair_operator,group_size,macro_accepted_moves,current_matches,best_matches,current_blockers,best_blockers,assignment_cost,temperature,annealing_accepted,new_global_best,destroy_weight,repair_weight,archive_size
+1,390,164,226,regional_cluster,target_frontier,13,42,122,122,2,2,147,1.8,0,0,0.813,0.813,3
+2,852,278,574,blocker_cluster,assignment_batch,14,30,122,122,2,2,155,1.333473,0,0,0.813,0.813,4
+3,1230,423,807,random_cluster,assignment_batch,10,38,122,122,2,2,146,0.987861,0,0,0.813,0.66714,5
+4,1542,514,1028,random_cluster,cross_zone,12,22,122,122,2,2,149,0.731825,0,0,0.66714,0.813,6
+5,1920,590,1330,blocker_cluster,target_frontier,13,24,121,122,2,2,160,1.8,0,0,0.66714,0.66714,7
+6,2388,713,1675,regional_cluster,cross_zone,14,34,121,122,2,2,150,1.333473,0,0,0.66714,0.66714,8
+7,2724,871,1853,regional_cluster,cross_zone,4,39,120,122,2,2,149,0.987861,1,0,0.696369,0.696369,9
+8,3000,947,2053,regional_cluster,assignment_batch,11,21,120,122,2,2,150,0.987861,0,0,0.576168,0.553369,10

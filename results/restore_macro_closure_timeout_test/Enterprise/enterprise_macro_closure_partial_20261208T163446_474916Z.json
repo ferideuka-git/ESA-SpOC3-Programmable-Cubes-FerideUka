@@ -1,0 +1,12 @@
+{
+  "algorithm": "complete restoration closure after target macro",
+  "scenario": "Enterprise",
+  "source_result": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\exact_target_placement\\Enterprise\\macro_search\\enterprise_1236_verified_20261207T154728_685599Z.json",
+  "cooperative_restore_report": "C:\\Users\\Lenovo\\Desktop\\AlgoritmeProjekti\\results\\extreme_optimization_campaign_20261207\\cooperative_restore_smoke\\Enterprise\\enterprise_cooperative_restore_summary_20261208T162707_328679Z.json",
+  "status": "TIME_LIMIT_DURING_WARM_START_REPLAY",
+  "warm_start_commands": 4536,
+  "warm_start_commands_replayed": 0,
+  "elapsed_seconds": 0.07380127906799316,
+  "monotonic_elapsed_seconds": 0.07799999974668026,
+  "time_limit_seconds": 0.01
+}
